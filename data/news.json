@@ -1,813 +1,814 @@
 {
-  "generatedAt": "2026-12-01T10:32:51.959Z",
+  "generatedAt": "2026-12-02T10:26:33.949Z",
   "stats": {
-    "total": 77,
+    "total": 91,
     "shown": 50,
-    "chinese": 10,
-    "english": 67,
-    "today": 11
+    "chinese": 29,
+    "english": 62,
+    "today": 18
   },
   "articles": [
     {
-      "id": "cWJpdGFpOmh0dHBz",
-      "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
-      "link": "https://www.qbitai.com/2026/12/514193.html",
-      "snippet": "用更少的Token，兑现更强的智能。",
-      "pubDate": "Tue, 01 Dec 2026 09:39:13 +0000",
-      "sourceName": "量子位",
-      "sourceId": "qbitai",
+      "id": "bWl0LXRyOmh0dHBz",
+      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "link": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+      "snippet": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in",
+      "pubDate": "Wed, 02 Dec 2026 10:00:00 +0000",
+      "sourceName": "MIT Tech Review",
+      "sourceId": "mit-tr",
+      "lang": "en",
+      "category": "学术",
+      "creator": "MIT Technology Review",
+      "fetchedAt": "2026-12-02T10:17:44.818Z",
+      "tags": [
+        "综合"
+      ]
+    },
+    {
+      "id": "bWFya3RlY2hwb3N0",
+      "title": "Prior Labs Releases TabPFN-4: A Tabular Foundation Model That Uses 10M Rows as Context in One Forward Pass",
+      "link": "https://www.marktechpost.com/2026/12/02/prior-labs-tabpfn-4-tabular-foundation-model-10-million-rows/",
+      "snippet": "Prior Labs released TabPFN-4, a tabular foundation model that uses up to 10 million rows as context in a single forward pass. It is live through the P",
+      "pubDate": "Wed, 02 Dec 2026 08:38:21 +0000",
+      "sourceName": "MarkTechPost",
+      "sourceId": "marktechpost",
+      "lang": "en",
+      "category": "学术",
+      "creator": "Asif Razzaq",
+      "fetchedAt": "2026-12-02T10:17:46.287Z",
+      "tags": [
+        "大模型"
+      ]
+    },
+    {
+      "id": "bWFya3RlY2hwb3N0",
+      "title": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response",
+      "link": "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/",
+      "snippet": "Google DeepMind released CellGemma, an Apache 2.0 model built on Gemma 4 E4B that predicts how human cells respond to drugs, cytokines and CRISPR edit",
+      "pubDate": "Wed, 02 Dec 2026 06:54:35 +0000",
+      "sourceName": "MarkTechPost",
+      "sourceId": "marktechpost",
+      "lang": "en",
+      "category": "学术",
+      "creator": "Asif Razzaq",
+      "fetchedAt": "2026-12-02T10:17:46.287Z",
+      "tags": [
+        "AI应用"
+      ]
+    },
+    {
+      "id": "bGVpcGhvbmU6aHR0",
+      "title": "从一只手机壳看东南亚3C消费：Shopee卖家如何找到品类机会？",
+      "link": "https://www.leiphone.com/category/industrynews/YwNCXYKa5txM54k8.html",
+      "snippet": "早高峰的地铁上，有人用手机导航，有人回消息，还有人举起手机记录街景。手机早已不只是通讯工具，而是工作、购物、娱乐和社交的随身入口。手机壳也不再只是防刮防摔的“保护套”：它既要合手、耐用，也要能表达审美，甚至满足支架、磁吸等具体使用需求。 对在Shopee经营东南亚市场的卖家来说，这个小配件背后连接着",
+      "pubDate": "Wed, 02 Dec 2026 14:53:00 +0800",
+      "sourceName": "雷锋网",
+      "sourceId": "leiphone",
       "lang": "zh",
       "category": "综合",
-      "creator": "Jay",
-      "fetchedAt": "2026-12-01T10:25:59.679Z",
+      "creator": "",
+      "fetchedAt": "2026-12-02T10:17:43.991Z",
+      "tags": [
+        "AI应用"
+      ]
+    },
+    {
+      "id": "bWFya3RlY2hwb3N0",
+      "title": "Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding",
+      "link": "https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/",
+      "snippet": "Amazon released Ergo, a 1.1T-parameter open-weight MoE model with 55B active parameters and a 1M-token context, built for agentic coding. It scores 74",
+      "pubDate": "Wed, 02 Dec 2026 06:25:46 +0000",
+      "sourceName": "MarkTechPost",
+      "sourceId": "marktechpost",
+      "lang": "en",
+      "category": "学术",
+      "creator": "Asif Razzaq",
+      "fetchedAt": "2026-12-02T10:17:46.287Z",
       "tags": [
         "AI应用"
       ]
     },
     {
       "id": "cWJpdGFpOmh0dHBz",
-      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
-      "link": "https://www.qbitai.com/2026/12/514133.html",
-      "snippet": "梗图、论文、CAD工程图全能重绘，还能拆开改",
-      "pubDate": "Tue, 01 Dec 2026 09:25:58 +0000",
+      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+      "link": "https://www.qbitai.com/2026/12/514404.html",
+      "snippet": "万亿参数，2200 Token/s",
+      "pubDate": "Wed, 02 Dec 2026 06:22:10 +0000",
       "sourceName": "量子位",
       "sourceId": "qbitai",
       "lang": "zh",
       "category": "综合",
-      "creator": "一水",
-      "fetchedAt": "2026-12-01T10:25:59.679Z",
+      "creator": "十三",
+      "fetchedAt": "2026-12-02T10:17:38.778Z",
       "tags": [
-        "大模型"
-      ]
-    },
-    {
-      "id": "dGVjaGNydW5jaC1h",
-      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-      "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-      "snippet": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
-      "pubDate": "Tue, 01 Dec 2026 08:30:00 +0000",
-      "sourceName": "TechCrunch",
-      "sourceId": "techcrunch-ai",
-      "lang": "en",
-      "category": "商业",
-      "creator": "Jagmeet Singh",
-      "fetchedAt": "2026-12-01T10:26:10.128Z",
-      "tags": [
-        "商业融资"
-      ]
-    },
-    {
-      "id": "dGVjaGNydW5jaC1h",
-      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-      "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-      "snippet": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
-      "pubDate": "Tue, 01 Dec 2026 08:00:00 +0000",
-      "sourceName": "TechCrunch",
-      "sourceId": "techcrunch-ai",
-      "lang": "en",
-      "category": "商业",
-      "creator": "Marina Temkin",
-      "fetchedAt": "2026-12-01T10:26:10.128Z",
-      "tags": [
-        "商业融资",
-        "开源工具"
-      ]
-    },
-    {
-      "id": "bWFya3RlY2hwb3N0",
-      "title": "DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway",
-      "link": "https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/",
-      "snippet": "DoorDash Decoupled Search Grounding moves web search out of the model API and behind a shared MCP gateway. In production, it matched native search acc",
-      "pubDate": "Tue, 01 Dec 2026 07:23:55 +0000",
-      "sourceName": "MarkTechPost",
-      "sourceId": "marktechpost",
-      "lang": "en",
-      "category": "学术",
-      "creator": "Asif Razzaq",
-      "fetchedAt": "2026-12-01T10:26:12.330Z",
-      "tags": [
-        "大模型"
-      ]
-    },
-    {
-      "id": "bWFya3RlY2hwb3N0",
-      "title": "Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code",
-      "link": "https://www.marktechpost.com/2026/11/30/elementalsoul-claude-bughunter-bug-bounty-skills-claude-code/",
-      "snippet": "Claude-BugHunter is an open-source skill bundle that gives Claude Code 85 bug bounty and external red-team skills, 16 slash commands, a scope-enforcin",
-      "pubDate": "Tue, 01 Dec 2026 06:15:49 +0000",
-      "sourceName": "MarkTechPost",
-      "sourceId": "marktechpost",
-      "lang": "en",
-      "category": "学术",
-      "creator": "Asif Razzaq",
-      "fetchedAt": "2026-12-01T10:26:12.330Z",
-      "tags": [
+        "开源工具",
         "大模型"
       ]
     },
     {
       "id": "cWJpdGFpOmh0dHBz",
-      "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
-      "link": "https://www.qbitai.com/2026/12/514127.html",
-      "snippet": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
-      "pubDate": "Tue, 01 Dec 2026 05:02:59 +0000",
+      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+      "link": "https://www.qbitai.com/2026/12/514400.html",
+      "snippet": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
+      "pubDate": "Wed, 02 Dec 2026 06:04:44 +0000",
       "sourceName": "量子位",
       "sourceId": "qbitai",
       "lang": "zh",
       "category": "综合",
       "creator": "量子位的朋友们",
-      "fetchedAt": "2026-12-01T10:25:59.679Z",
+      "fetchedAt": "2026-12-02T10:17:38.778Z",
       "tags": [
-        "开源工具",
+        "AI应用"
+      ]
+    },
+    {
+      "id": "bGVpcGhvbmU6aHR0",
+      "title": "零跑连续5个月交付破10万辆，为什么还要认真做一台小车？",
+      "link": "https://www.leiphone.com/category/transportation/yzlMjBtan9KPFoaC.html",
+      "snippet": "孙羽翔原本没打算买一辆两厢车。他每天通勤几十公里，周末还要带孩子出门，家里长辈也劝他，既然换新能源车，不如买一辆大点的。进了零跑门店，他先被一辆Lafa5的宽体造型和无框车门吸引，试驾后又拿它和其他车型反复比较。真正改变家人看法的是一次送机：一家老小四个大人、一个孩子，连同几个大行李箱，一起装进了这",
+      "pubDate": "Wed, 02 Dec 2026 12:51:00 +0800",
+      "sourceName": "雷锋网",
+      "sourceId": "leiphone",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "",
+      "fetchedAt": "2026-12-02T10:17:43.991Z",
+      "tags": [
+        "综合"
+      ]
+    },
+    {
+      "id": "bWFya3RlY2hwb3N0",
+      "title": "10 Best AI Gateways in 2026: Bifrost, Portkey, LiteLLM, Kong, Nexos AI and 5 More Ranked",
+      "link": "https://www.marktechpost.com/2026/12/01/10-best-ai-gateways/",
+      "snippet": "Marktechpost ranks the 10 best AI gateways for 2026. We compare Bifrost, Portkey, LiteLLM, Kong, TrueFoundry, Cloudflare, Vercel, OpenRouter and Orq.a",
+      "pubDate": "Wed, 02 Dec 2026 04:34:56 +0000",
+      "sourceName": "MarkTechPost",
+      "sourceId": "marktechpost",
+      "lang": "en",
+      "category": "学术",
+      "creator": "Asif Razzaq",
+      "fetchedAt": "2026-12-02T10:17:46.287Z",
+      "tags": [
+        "大模型"
+      ]
+    },
+    {
+      "id": "bGVpcGhvbmU6aHR0",
+      "title": "李斌谈蔚来2027年增长：ES8一年多卖了17万辆之后，下一个增长点在哪？",
+      "link": "https://www.leiphone.com/category/transportation/TDiKNwXL1iqY92W3.html",
+      "snippet": "11月27日，蔚来、乐道和萤火虫首次同台亮相广州车展。发布会后的沟通会上，李斌给出了一个比同台展出更具体的计划：蔚来希望在2027年部署接近200家三品牌共店，重点覆盖三四线城市。目前已经试点几十家，部分由原保时捷、宝马、奔驰、奥迪门店与蔚来合作改造。  这项计划提出之际，蔚来的产品结构已经发生变化",
+      "pubDate": "Wed, 02 Dec 2026 12:23:00 +0800",
+      "sourceName": "雷锋网",
+      "sourceId": "leiphone",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "",
+      "fetchedAt": "2026-12-02T10:17:43.991Z",
+      "tags": [
+        "AI应用",
+        "开源工具"
+      ]
+    },
+    {
+      "id": "bGVpcGhvbmU6aHR0",
+      "title": "刚刚，安谋科技与清华AIR战略合作启航，聚焦视觉感知前沿技术",
+      "link": "https://www.leiphone.com/category/industrynews/UV8FlYNBTzdrV2ph.html",
+      "snippet": "12月1日，安谋科技（中国）有限公司（以下简称“安谋科技”）正式宣布与清华大学智能产业研究院（AIR）达成战略合作。双方将围绕视觉感知模型、AI计算、AI Agent等关键技术方向展开合作，深化产学研协同创新，推动前沿技术突破与产业应用融合，加速AI技术向具身智能等物理世界应用场景延伸。  安谋科技",
+      "pubDate": "Wed, 02 Dec 2026 11:53:00 +0800",
+      "sourceName": "雷锋网",
+      "sourceId": "leiphone",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "",
+      "fetchedAt": "2026-12-02T10:17:43.991Z",
+      "tags": [
         "AI应用"
       ]
     },
     {
       "id": "cWJpdGFpOmh0dHBz",
-      "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
-      "link": "https://www.qbitai.com/2026/12/514115.html",
-      "snippet": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题",
-      "pubDate": "Tue, 01 Dec 2026 04:01:15 +0000",
+      "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
+      "link": "https://www.qbitai.com/2026/12/514391.html",
+      "snippet": "12月9日，锁定MEET2027智能未来大会",
+      "pubDate": "Wed, 02 Dec 2026 03:17:08 +0000",
       "sourceName": "量子位",
       "sourceId": "qbitai",
       "lang": "zh",
       "category": "综合",
-      "creator": "梦晨",
-      "fetchedAt": "2026-12-01T10:25:59.679Z",
-      "tags": [
-        "大模型"
-      ]
-    },
-    {
-      "id": "cWJpdGFpOmh0dHBz",
-      "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
-      "link": "https://www.qbitai.com/2026/12/514071.html",
-      "snippet": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场",
-      "pubDate": "Tue, 01 Dec 2026 03:45:57 +0000",
-      "sourceName": "量子位",
-      "sourceId": "qbitai",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "思邈",
-      "fetchedAt": "2026-12-01T10:25:59.679Z",
-      "tags": [
-        "大模型"
-      ]
-    },
-    {
-      "id": "cWJpdGFpOmh0dHBz",
-      "title": "赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前…",
-      "link": "https://www.qbitai.com/2026/12/514038.html",
-      "snippet": "不必从头训模型",
-      "pubDate": "Tue, 01 Dec 2026 00:40:23 +0000",
-      "sourceName": "量子位",
-      "sourceId": "qbitai",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "梦瑶",
-      "fetchedAt": "2026-12-01T10:25:59.679Z",
+      "creator": "量子位的朋友们",
+      "fetchedAt": "2026-12-02T10:17:38.778Z",
       "tags": [
         "综合"
       ]
     },
     {
-      "id": "cWJpdGFpOmh0dHBz",
-      "title": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向",
-      "link": "https://www.qbitai.com/2026/12/514008.html",
-      "snippet": "全球AI前沿研究，又盯上了游戏",
-      "pubDate": "Tue, 01 Dec 2026 00:33:12 +0000",
-      "sourceName": "量子位",
-      "sourceId": "qbitai",
+      "id": "bGVpcGhvbmU6aHR0",
+      "title": "Astra 冲击下具身需要什么数据？自变量：只堆数量做不出好模型",
+      "link": "https://www.leiphone.com/category/ai/CibWe2P4OqaoAw6A.html",
+      "snippet": "从黑客松到高校共建，自变量撕开具身智能落地真相。          作者丨邓哲敏      编辑丨齐铖湧",
+      "pubDate": "Wed, 02 Dec 2026 10:48:00 +0800",
+      "sourceName": "雷锋网",
+      "sourceId": "leiphone",
       "lang": "zh",
       "category": "综合",
-      "creator": "闻乐",
-      "fetchedAt": "2026-12-01T10:25:59.679Z",
-      "tags": [
-        "学术研究"
-      ]
-    },
-    {
-      "id": "dGhldmVyZ2UtYWk6",
-      "title": "Anthropic says its AI hasn’t broken current encryption standards",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-      "snippet": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Gro",
-      "pubDate": "2026-11-30T23:06:28.000Z",
-      "sourceName": "The Verge",
-      "sourceId": "theverge-ai",
-      "lang": "en",
-      "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-01T10:26:10.438Z",
+      "fetchedAt": "2026-12-02T10:17:43.991Z",
+      "tags": [
+        "AI应用"
+      ]
+    },
+    {
+      "id": "bGVpcGhvbmU6aHR0",
+      "title": "买得到模型，管不好数据：AI时代存储厂商的新生意",
+      "link": "https://www.leiphone.com/category/chips/o7OMLoO2TSz75QHi.html",
+      "snippet": "作者 | 陈悦琳 编辑 | 包永刚   在最近一次客户拜访中，联想凌拓首席执行官杨旭发现，对方的存储设备已经使用了十年，至今仍保持每天24小时运行。   过去，一套设备能稳定运行十年，是存储厂商交付能力最好的证明。但随着Agent进入企业业务流程，仅仅把数据存好，已经很难满足企业的新需求。那些过去可",
+      "pubDate": "Wed, 02 Dec 2026 10:47:00 +0800",
+      "sourceName": "雷锋网",
+      "sourceId": "leiphone",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "",
+      "fetchedAt": "2026-12-02T10:17:43.991Z",
+      "tags": [
+        "AI应用"
+      ]
+    },
+    {
+      "id": "bGVpcGhvbmU6aHR0",
+      "title": "携程发布2026年第三季度财报，入境游预订同比增长高双位数",
+      "link": "https://www.leiphone.com/category/industrynews/FplZYOjtgz6zyhaN.html",
+      "snippet": "12月2日，携程集团公布2026年第三季度未经审计的财务业绩。第三季度，集团实现净营业收入人民币193亿元，同比增长5%。经调整EBITDA为人民币63亿元，与上年同期基本持平。 本季度，集团净利润为49亿元，上年同期为199亿元。上年同期净利润包含部分处置投资所得收益，同比比较基数较高。 分业务来",
+      "pubDate": "Wed, 02 Dec 2026 10:29:00 +0800",
+      "sourceName": "雷锋网",
+      "sourceId": "leiphone",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "",
+      "fetchedAt": "2026-12-02T10:17:43.991Z",
+      "tags": [
+        "AI应用"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿",
+      "link": "https://www.qbitai.com/2026/12/514369.html",
+      "snippet": "李斌：蔚来在国内还有翻倍空间",
+      "pubDate": "Wed, 02 Dec 2026 02:10:47 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "杰西卡",
+      "fetchedAt": "2026-12-02T10:17:38.778Z",
+      "tags": [
+        "商业融资"
+      ]
+    },
+    {
+      "id": "bGVpcGhvbmU6aHR0",
+      "title": "娃哈哈再起风波！核心基地停工17天，有员工称月薪只剩400元；黄仁勋回应和黄乐等一系列调查指控；曝DeepSeek招聘具身智能人才",
+      "link": "https://www.leiphone.com/category/zaobao/5NByaRPzSO5SqzoO.html",
+      "snippet": "要闻提示      1.英伟达 CEO 黄仁勋：公司遵守美国出口管制，承诺 Megaspeed 未向中国转运芯片 2.宗馥莉接手娃哈哈后再起风波！核心基地停工17天，有员工称月薪到手只剩400元 3.梁文锋加快布局物理 AI，DeepSeek 被曝小规模招聘具身智能人才 4.宇树科技称正在评估“部分",
+      "pubDate": "Wed, 02 Dec 2026 09:20:00 +0800",
+      "sourceName": "雷锋网",
+      "sourceId": "leiphone",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "",
+      "fetchedAt": "2026-12-02T10:17:43.991Z",
       "tags": [
         "综合"
       ]
     },
     {
-      "id": "YXJzdGVjaG5pY2Et",
-      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-      "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-      "snippet": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
-      "pubDate": "Mon, 30 Nov 2026 22:19:21 +0000",
-      "sourceName": "Ars Technica",
-      "sourceId": "arstechnica-ai",
-      "lang": "en",
-      "category": "科技",
-      "creator": "\n                    Kyle Orland\n                ",
-      "fetchedAt": "2026-12-01T10:26:11.577Z",
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+      "link": "https://www.qbitai.com/2026/12/514331.html",
+      "snippet": "明年要把72颗Rubin送进太空",
+      "pubDate": "Wed, 02 Dec 2026 00:05:16 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "衡宇",
+      "fetchedAt": "2026-12-02T10:17:38.778Z",
       "tags": [
-        "综合"
-      ]
-    },
-    {
-      "id": "YXJzdGVjaG5pY2Et",
-      "title": "China’s new export rules may block US access to robotics hardware",
-      "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-      "snippet": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
-      "pubDate": "Mon, 30 Nov 2026 22:07:30 +0000",
-      "sourceName": "Ars Technica",
-      "sourceId": "arstechnica-ai",
-      "lang": "en",
-      "category": "科技",
-      "creator": "\n                    Jeremy Hsu\n                ",
-      "fetchedAt": "2026-12-01T10:26:11.577Z",
-      "tags": [
-        "综合"
+        "开源工具"
       ]
     },
     {
       "id": "dGVjaGNydW5jaC1h",
-      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-      "snippet": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but",
-      "pubDate": "Mon, 30 Nov 2026 21:17:40 +0000",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "snippet": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "pubDate": "Tue, 01 Dec 2026 23:45:58 +0000",
       "sourceName": "TechCrunch",
       "sourceId": "techcrunch-ai",
       "lang": "en",
       "category": "商业",
-      "creator": "Rebecca Bellan",
-      "fetchedAt": "2026-12-01T10:26:10.128Z",
-      "tags": [
-        "政策监管"
-      ]
-    },
-    {
-      "id": "dGhldmVyZ2UtYWk6",
-      "title": "The College Board says SAT test taker data was breached with help from AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-      "snippet": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its S",
-      "pubDate": "2026-11-30T20:32:52.000Z",
-      "sourceName": "The Verge",
-      "sourceId": "theverge-ai",
-      "lang": "en",
-      "category": "科技",
-      "creator": "",
-      "fetchedAt": "2026-12-01T10:26:10.438Z",
+      "creator": "Amanda Silberling",
+      "fetchedAt": "2026-12-02T10:17:44.248Z",
       "tags": [
         "综合"
       ]
     },
     {
-      "id": "YXJzdGVjaG5pY2Et",
-      "title": "Amazon takes another shot at productivity software, this time with AI agents",
-      "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-      "snippet": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-      "pubDate": "Mon, 30 Nov 2026 20:13:36 +0000",
-      "sourceName": "Ars Technica",
-      "sourceId": "arstechnica-ai",
+      "id": "dGVjaGNydW5jaC1h",
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "snippet": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+      "pubDate": "Tue, 01 Dec 2026 23:25:16 +0000",
+      "sourceName": "TechCrunch",
+      "sourceId": "techcrunch-ai",
+      "lang": "en",
+      "category": "商业",
+      "creator": "Lucas Ropek",
+      "fetchedAt": "2026-12-02T10:17:44.248Z",
+      "tags": [
+        "大模型"
+      ]
+    },
+    {
+      "id": "dGhldmVyZ2UtYWk6",
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "snippet": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as repor",
+      "pubDate": "2026-12-01T22:15:33.000Z",
+      "sourceName": "The Verge",
+      "sourceId": "theverge-ai",
       "lang": "en",
       "category": "科技",
-      "creator": "\n                    Scharon Harding\n                ",
-      "fetchedAt": "2026-12-01T10:26:11.577Z",
+      "creator": "",
+      "fetchedAt": "2026-12-02T10:17:44.544Z",
       "tags": [
-        "AI应用"
+        "综合"
       ]
     },
     {
       "id": "dGVjaGNydW5jaC1h",
-      "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
-      "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-      "snippet": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-      "pubDate": "Mon, 30 Nov 2026 20:09:28 +0000",
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "snippet": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+      "pubDate": "Tue, 01 Dec 2026 21:31:12 +0000",
       "sourceName": "TechCrunch",
       "sourceId": "techcrunch-ai",
       "lang": "en",
       "category": "商业",
       "creator": "Tim Fernholz",
-      "fetchedAt": "2026-12-01T10:26:10.128Z",
-      "tags": [
-        "综合"
-      ]
-    },
-    {
-      "id": "dGhldmVyZ2UtYWk6",
-      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-      "snippet": "I think we’ve heard this one before. | Image: Cath Virginia / The Verge, Getty Images\t  Apple sued OpenAI for allegedly stealing trade secrets a few m",
-      "pubDate": "2026-11-30T19:14:07.000Z",
-      "sourceName": "The Verge",
-      "sourceId": "theverge-ai",
-      "lang": "en",
-      "category": "科技",
-      "creator": "",
-      "fetchedAt": "2026-12-01T10:26:10.438Z",
+      "fetchedAt": "2026-12-02T10:17:44.248Z",
       "tags": [
         "AI应用"
       ]
     },
     {
-      "id": "bWl0LXRyOmh0dHBz",
-      "title": "AI has helped crack the No. 1 problem in math. What now?",
-      "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-      "snippet": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a confere",
-      "pubDate": "Mon, 30 Nov 2026 18:19:07 +0000",
-      "sourceName": "MIT Tech Review",
-      "sourceId": "mit-tr",
-      "lang": "en",
-      "category": "学术",
-      "creator": "Will Douglas Heaven",
-      "fetchedAt": "2026-12-01T10:26:10.750Z",
-      "tags": [
-        "AI应用"
-      ]
-    },
-    {
-      "id": "YXJzdGVjaG5pY2Et",
-      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-      "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-      "snippet": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
-      "pubDate": "Mon, 30 Nov 2026 17:22:08 +0000",
-      "sourceName": "Ars Technica",
-      "sourceId": "arstechnica-ai",
-      "lang": "en",
-      "category": "科技",
-      "creator": "\n                    Kyle Orland\n                ",
-      "fetchedAt": "2026-12-01T10:26:11.577Z",
-      "tags": [
-        "综合"
-      ]
-    },
-    {
       "id": "dGVjaGNydW5jaC1h",
-      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-      "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-      "snippet": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend every",
-      "pubDate": "Mon, 30 Nov 2026 17:00:00 +0000",
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "snippet": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatb",
+      "pubDate": "Tue, 01 Dec 2026 21:21:29 +0000",
       "sourceName": "TechCrunch",
       "sourceId": "techcrunch-ai",
       "lang": "en",
       "category": "商业",
-      "creator": "Tim De Chant",
-      "fetchedAt": "2026-12-01T10:26:10.128Z",
-      "tags": [
-        "综合"
-      ]
-    },
-    {
-      "id": "dGVjaGNydW5jaC1h",
-      "title": "Google backtracks on controversial AI training policy",
-      "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-      "snippet": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
-      "pubDate": "Mon, 30 Nov 2026 16:44:41 +0000",
-      "sourceName": "TechCrunch",
-      "sourceId": "techcrunch-ai",
-      "lang": "en",
-      "category": "商业",
-      "creator": "Sarah Perez",
-      "fetchedAt": "2026-12-01T10:26:10.128Z",
+      "creator": "Amanda Silberling",
+      "fetchedAt": "2026-12-02T10:17:44.248Z",
       "tags": [
         "政策监管"
       ]
     },
     {
-      "id": "bWl0LXRyOmh0dHBz",
-      "title": "Here’s what you need to know about AI’s potential threat to encryption",
-      "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-      "snippet": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next.",
-      "pubDate": "Mon, 30 Nov 2026 16:40:30 +0000",
-      "sourceName": "MIT Tech Review",
-      "sourceId": "mit-tr",
+      "id": "dGhldmVyZ2UtYWk6",
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "snippet": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as",
+      "pubDate": "2026-12-01T21:07:43.000Z",
+      "sourceName": "The Verge",
+      "sourceId": "theverge-ai",
       "lang": "en",
-      "category": "学术",
-      "creator": "Amit Katwala",
-      "fetchedAt": "2026-12-01T10:26:10.750Z",
+      "category": "科技",
+      "creator": "",
+      "fetchedAt": "2026-12-02T10:17:44.544Z",
       "tags": [
-        "综合"
+        "政策监管"
       ]
     },
     {
       "id": "dGVjaGNydW5jaC1h",
-      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-      "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-      "snippet": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
-      "pubDate": "Mon, 30 Nov 2026 16:15:45 +0000",
+      "title": "There’s a lot of open-source robotics data all of a sudden",
+      "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "snippet": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+      "pubDate": "Tue, 01 Dec 2026 20:50:04 +0000",
       "sourceName": "TechCrunch",
       "sourceId": "techcrunch-ai",
       "lang": "en",
       "category": "商业",
       "creator": "Russell Brandom",
-      "fetchedAt": "2026-12-01T10:26:10.128Z",
+      "fetchedAt": "2026-12-02T10:17:44.248Z",
+      "tags": [
+        "开源工具"
+      ]
+    },
+    {
+      "id": "dGhldmVyZ2UtYWk6",
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "snippet": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from",
+      "pubDate": "2026-12-01T20:45:10.000Z",
+      "sourceName": "The Verge",
+      "sourceId": "theverge-ai",
+      "lang": "en",
+      "category": "科技",
+      "creator": "",
+      "fetchedAt": "2026-12-02T10:17:44.544Z",
       "tags": [
         "综合"
       ]
     },
     {
       "id": "dGVjaGNydW5jaC1h",
-      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-      "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-      "snippet": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
-      "pubDate": "Mon, 30 Nov 2026 15:59:45 +0000",
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "snippet": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+      "pubDate": "Tue, 01 Dec 2026 20:16:23 +0000",
       "sourceName": "TechCrunch",
       "sourceId": "techcrunch-ai",
       "lang": "en",
       "category": "商业",
-      "creator": "Rebecca Bellan",
-      "fetchedAt": "2026-12-01T10:26:10.128Z",
+      "creator": "Tim De Chant",
+      "fetchedAt": "2026-12-02T10:17:44.248Z",
       "tags": [
         "政策监管"
       ]
     },
     {
       "id": "dGVjaGNydW5jaC1h",
-      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-      "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-      "snippet": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
-      "pubDate": "Mon, 30 Nov 2026 15:45:19 +0000",
+      "title": "Meta’s Muse Charm is officially on sale",
+      "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "snippet": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+      "pubDate": "Tue, 01 Dec 2026 20:11:18 +0000",
       "sourceName": "TechCrunch",
       "sourceId": "techcrunch-ai",
       "lang": "en",
       "category": "商业",
-      "creator": "Kate Park",
-      "fetchedAt": "2026-12-01T10:26:10.128Z",
-      "tags": [
-        "综合"
-      ]
-    },
-    {
-      "id": "dGhldmVyZ2UtYWk6",
-      "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
-      "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
-      "snippet": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal",
-      "pubDate": "2026-11-30T15:15:41.000Z",
-      "sourceName": "The Verge",
-      "sourceId": "theverge-ai",
-      "lang": "en",
-      "category": "科技",
-      "creator": "",
-      "fetchedAt": "2026-12-01T10:26:10.438Z",
-      "tags": [
-        "AI应用"
-      ]
-    },
-    {
-      "id": "dGhldmVyZ2UtYWk6",
-      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
-      "snippet": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a s",
-      "pubDate": "2026-11-30T15:10:04.000Z",
-      "sourceName": "The Verge",
-      "sourceId": "theverge-ai",
-      "lang": "en",
-      "category": "科技",
-      "creator": "",
-      "fetchedAt": "2026-12-01T10:26:10.438Z",
-      "tags": [
-        "AI应用"
-      ]
-    },
-    {
-      "id": "dGVjaGNydW5jaC1h",
-      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-      "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-      "snippet": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
-      "pubDate": "Mon, 30 Nov 2026 15:05:53 +0000",
-      "sourceName": "TechCrunch",
-      "sourceId": "techcrunch-ai",
-      "lang": "en",
-      "category": "商业",
-      "creator": "Sarah Perez",
-      "fetchedAt": "2026-12-01T10:26:10.128Z",
-      "tags": [
-        "AI应用"
-      ]
-    },
-    {
-      "id": "dGhldmVyZ2UtYWk6",
-      "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
-      "snippet": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop",
-      "pubDate": "2026-11-30T15:03:11.000Z",
-      "sourceName": "The Verge",
-      "sourceId": "theverge-ai",
-      "lang": "en",
-      "category": "科技",
-      "creator": "",
-      "fetchedAt": "2026-12-01T10:26:10.438Z",
-      "tags": [
-        "综合"
-      ]
-    },
-    {
-      "id": "cWJpdGFpOmh0dHBz",
-      "title": "请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕",
-      "link": "https://www.qbitai.com/2026/11/513962.html",
-      "snippet": "11月28日，WISE2026商业之王大会在北京亦庄收官。",
-      "pubDate": "Mon, 30 Nov 2026 14:43:33 +0000",
-      "sourceName": "量子位",
-      "sourceId": "qbitai",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "量子位的朋友们",
-      "fetchedAt": "2026-12-01T10:25:59.679Z",
+      "creator": "Lucas Ropek",
+      "fetchedAt": "2026-12-02T10:17:44.248Z",
       "tags": [
         "综合"
       ]
     },
     {
       "id": "YXJzdGVjaG5pY2Et",
-      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
-      "link": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
-      "snippet": "The former AI partners are trading accusations as they prepare to compete in hardware.",
-      "pubDate": "Mon, 30 Nov 2026 14:40:03 +0000",
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "snippet": "New algorithm is wildly impractical. Here's why it matters anyway.",
+      "pubDate": "Tue, 01 Dec 2026 19:17:08 +0000",
       "sourceName": "Ars Technica",
       "sourceId": "arstechnica-ai",
       "lang": "en",
       "category": "科技",
-      "creator": "\n                    Tim Bradshaw, Financial Times\n                ",
-      "fetchedAt": "2026-12-01T10:26:11.577Z",
+      "creator": "\n                    Dan Goodin\n                ",
+      "fetchedAt": "2026-12-02T10:17:45.551Z",
       "tags": [
-        "AI应用"
+        "学术研究"
       ]
     },
     {
       "id": "dGVjaGNydW5jaC1h",
-      "title": "This startup uses AI to predict building and bridge collapses from space",
-      "link": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-      "snippet": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
-      "pubDate": "Mon, 30 Nov 2026 14:23:06 +0000",
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "snippet": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent rel",
+      "pubDate": "Tue, 01 Dec 2026 18:59:25 +0000",
       "sourceName": "TechCrunch",
       "sourceId": "techcrunch-ai",
       "lang": "en",
       "category": "商业",
-      "creator": "Marina Temkin",
-      "fetchedAt": "2026-12-01T10:26:10.128Z",
-      "tags": [
-        "商业融资"
-      ]
-    },
-    {
-      "id": "dGVjaGNydW5jaC1h",
-      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-      "link": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-      "snippet": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
-      "pubDate": "Mon, 30 Nov 2026 14:11:43 +0000",
-      "sourceName": "TechCrunch",
-      "sourceId": "techcrunch-ai",
-      "lang": "en",
-      "category": "商业",
-      "creator": "Marina Temkin",
-      "fetchedAt": "2026-12-01T10:26:10.128Z",
+      "creator": "Rebecca Bellan",
+      "fetchedAt": "2026-12-02T10:17:44.248Z",
       "tags": [
         "商业融资"
       ]
     },
     {
       "id": "dGVjaGNydW5jaC1h",
-      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-      "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-      "snippet": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
-      "pubDate": "Mon, 30 Nov 2026 13:47:50 +0000",
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "snippet": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their pr",
+      "pubDate": "Tue, 01 Dec 2026 17:45:00 +0000",
       "sourceName": "TechCrunch",
       "sourceId": "techcrunch-ai",
       "lang": "en",
       "category": "商业",
-      "creator": "Lauren Forristal",
-      "fetchedAt": "2026-12-01T10:26:10.128Z",
+      "creator": "Julie Bort",
+      "fetchedAt": "2026-12-02T10:17:44.248Z",
       "tags": [
         "AI应用"
       ]
     },
     {
       "id": "dGhldmVyZ2UtYWk6",
-      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
-      "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-      "snippet": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Googl",
-      "pubDate": "2026-11-30T13:14:30.000Z",
+      "title": "Muse Charm launches this week, and it’s going on sale today",
+      "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+      "snippet": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's",
+      "pubDate": "2026-12-01T17:34:13.000Z",
       "sourceName": "The Verge",
       "sourceId": "theverge-ai",
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-01T10:26:10.438Z",
+      "fetchedAt": "2026-12-02T10:17:44.544Z",
       "tags": [
         "AI应用"
       ]
     },
     {
-      "id": "bWl0LXRyOmh0dHBz",
-      "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
-      "link": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
-      "snippet": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI learns fr",
-      "pubDate": "Mon, 30 Nov 2026 13:10:00 +0000",
-      "sourceName": "MIT Tech Review",
-      "sourceId": "mit-tr",
-      "lang": "en",
-      "category": "学术",
-      "creator": "Thomas Macaulay",
-      "fetchedAt": "2026-12-01T10:26:10.750Z",
-      "tags": [
-        "综合"
-      ]
-    },
-    {
-      "id": "bWl0LXRyOmh0dHBz",
-      "title": "Greater Zurich: A frontier lab for physical AI",
-      "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-      "snippet": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and H",
-      "pubDate": "Mon, 30 Nov 2026 13:00:00 +0000",
-      "sourceName": "MIT Tech Review",
-      "sourceId": "mit-tr",
-      "lang": "en",
-      "category": "学术",
-      "creator": "Greater Zurich Area",
-      "fetchedAt": "2026-12-01T10:26:10.750Z",
-      "tags": [
-        "商业融资"
-      ]
-    },
-    {
-      "id": "bWl0LXRyOmh0dHBz",
-      "title": "AI learns from us. How can we learn from AI?",
-      "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-      "snippet": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI wa",
-      "pubDate": "Mon, 30 Nov 2026 10:00:00 +0000",
-      "sourceName": "MIT Tech Review",
-      "sourceId": "mit-tr",
-      "lang": "en",
-      "category": "学术",
-      "creator": "Grace Huckins",
-      "fetchedAt": "2026-12-01T10:26:10.750Z",
-      "tags": [
-        "综合"
-      ]
-    },
-    {
-      "id": "cWJpdGFpOmh0dHBz",
-      "title": "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时",
-      "link": "https://www.qbitai.com/2026/11/513919.html",
-      "snippet": "",
-      "pubDate": "Mon, 30 Nov 2026 08:52:41 +0000",
-      "sourceName": "量子位",
-      "sourceId": "qbitai",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "听雨",
-      "fetchedAt": "2026-12-01T10:25:59.679Z",
-      "tags": [
-        "综合"
-      ]
-    },
-    {
-      "id": "cWJpdGFpOmh0dHBz",
-      "title": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级",
-      "link": "https://www.qbitai.com/2026/11/513915.html",
-      "snippet": "覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台，正式迎来核心循证底座模型。",
-      "pubDate": "Mon, 30 Nov 2026 08:37:57 +0000",
-      "sourceName": "量子位",
-      "sourceId": "qbitai",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "量子位的朋友们",
-      "fetchedAt": "2026-12-01T10:25:59.679Z",
-      "tags": [
-        "综合"
-      ]
-    },
-    {
-      "id": "b3BlbmFpLWJsb2c6",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "link": "https://openai.com/business/customer-stories/netomi-2026",
-      "snippet": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "sourceName": "OpenAI",
-      "sourceId": "openai-blog",
-      "lang": "en",
-      "category": "企业",
-      "creator": "",
-      "fetchedAt": "2026-12-01T10:26:12.002Z",
-      "tags": [
-        "综合"
-      ]
-    },
-    {
-      "id": "b3BlbmFpLWJsb2c6",
-      "title": "People must remain in control of the future",
-      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "snippet": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "sourceName": "OpenAI",
-      "sourceId": "openai-blog",
-      "lang": "en",
-      "category": "企业",
-      "creator": "",
-      "fetchedAt": "2026-12-01T10:26:12.002Z",
-      "tags": [
-        "综合"
-      ]
-    },
-    {
-      "id": "b3BlbmFpLWJsb2c6",
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "snippet": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-      "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "sourceName": "OpenAI",
-      "sourceId": "openai-blog",
-      "lang": "en",
-      "category": "企业",
-      "creator": "",
-      "fetchedAt": "2026-12-01T10:26:12.002Z",
-      "tags": [
-        "综合"
-      ]
-    },
-    {
       "id": "dGVjaGNydW5jaC1h",
-      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-      "snippet": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
-      "pubDate": "Sun, 29 Nov 2026 21:54:57 +0000",
+      "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+      "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+      "snippet": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
+      "pubDate": "Tue, 01 Dec 2026 17:15:52 +0000",
       "sourceName": "TechCrunch",
       "sourceId": "techcrunch-ai",
       "lang": "en",
       "category": "商业",
-      "creator": "Kate Park",
-      "fetchedAt": "2026-12-01T10:26:10.128Z",
+      "creator": "Amanda Silberling",
+      "fetchedAt": "2026-12-02T10:17:44.248Z",
       "tags": [
         "政策监管"
       ]
     },
     {
-      "id": "dGhldmVyZ2UtYWk6",
-      "title": "Jensen Huang scheduled to testify before Congress this week",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "snippet": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face que",
-      "pubDate": "2026-11-29T21:43:48.000Z",
-      "sourceName": "The Verge",
-      "sourceId": "theverge-ai",
+      "id": "b3BlbmFpLWJsb2c6",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "link": "https://openai.com/index/openai-aws-reinvent-2026",
+      "snippet": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "pubDate": "Tue, 01 Dec 2026 16:30:00 GMT",
+      "sourceName": "OpenAI",
+      "sourceId": "openai-blog",
       "lang": "en",
-      "category": "科技",
+      "category": "企业",
       "creator": "",
-      "fetchedAt": "2026-12-01T10:26:10.438Z",
+      "fetchedAt": "2026-12-02T10:17:45.954Z",
       "tags": [
-        "综合"
-      ]
-    },
-    {
-      "id": "dGVjaGNydW5jaC1h",
-      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-      "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-      "snippet": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
-      "pubDate": "Sun, 29 Nov 2026 21:29:31 +0000",
-      "sourceName": "TechCrunch",
-      "sourceId": "techcrunch-ai",
-      "lang": "en",
-      "category": "商业",
-      "creator": "Anthony Ha",
-      "fetchedAt": "2026-12-01T10:26:10.128Z",
-      "tags": [
-        "综合"
-      ]
-    },
-    {
-      "id": "dGVjaGNydW5jaC1h",
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "snippet": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-      "pubDate": "Sun, 29 Nov 2026 15:36:00 +0000",
-      "sourceName": "TechCrunch",
-      "sourceId": "techcrunch-ai",
-      "lang": "en",
-      "category": "商业",
-      "creator": "Jagmeet Singh",
-      "fetchedAt": "2026-12-01T10:26:10.128Z",
-      "tags": [
-        "商业融资"
+        "AI应用"
       ]
     },
     {
       "id": "bWFya3RlY2hwb3N0",
-      "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
-      "link": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
-      "snippet": "LlamaIndex released OCRia-nano-1, an 8.1M-parameter open-weights OCR model that runs inside LiteParse on CPU. It reads text, rebuilds tables and recov",
-      "pubDate": "Sun, 29 Nov 2026 05:22:39 +0000",
+      "title": "Mistral AI Releases Mistral Multimodal Embed, a 1.2B Open Embedder",
+      "link": "https://www.marktechpost.com/2026/12/01/mistral-ai-releases-mistral-multimodal-embed-clipstral/",
+      "snippet": "Mistral AI released Mistral Multimodal Embed (Clipstral), a 1.24B open-weight model that maps images, videos and multilingual text into one 1,024-dime",
+      "pubDate": "Tue, 01 Dec 2026 16:09:13 +0000",
       "sourceName": "MarkTechPost",
       "sourceId": "marktechpost",
       "lang": "en",
       "category": "学术",
       "creator": "Asif Razzaq",
-      "fetchedAt": "2026-12-01T10:26:12.330Z",
+      "fetchedAt": "2026-12-02T10:17:46.287Z",
       "tags": [
         "AI应用"
+      ]
+    },
+    {
+      "id": "dGVjaGNydW5jaC1h",
+      "title": "Google expands its tools for publishers as search traffic dries up",
+      "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+      "snippet": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
+      "pubDate": "Tue, 01 Dec 2026 16:01:24 +0000",
+      "sourceName": "TechCrunch",
+      "sourceId": "techcrunch-ai",
+      "lang": "en",
+      "category": "商业",
+      "creator": "Sarah Perez",
+      "fetchedAt": "2026-12-02T10:17:44.248Z",
+      "tags": [
+        "AI应用"
+      ]
+    },
+    {
+      "id": "dGhldmVyZ2UtYWk6",
+      "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+      "link": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+      "snippet": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the openin",
+      "pubDate": "2026-12-01T15:21:28.000Z",
+      "sourceName": "The Verge",
+      "sourceId": "theverge-ai",
+      "lang": "en",
+      "category": "科技",
+      "creator": "",
+      "fetchedAt": "2026-12-02T10:17:44.544Z",
+      "tags": [
+        "综合"
+      ]
+    },
+    {
+      "id": "dGVjaGNydW5jaC1h",
+      "title": "Huang defends China chip strategy, denies national security violations",
+      "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "snippet": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationsh",
+      "pubDate": "Tue, 01 Dec 2026 15:10:22 +0000",
+      "sourceName": "TechCrunch",
+      "sourceId": "techcrunch-ai",
+      "lang": "en",
+      "category": "商业",
+      "creator": "Rebecca Bellan",
+      "fetchedAt": "2026-12-02T10:17:44.248Z",
+      "tags": [
+        "综合"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
+      "link": "https://www.qbitai.com/2026/12/514312.html",
+      "snippet": "“造车不是主要瓶颈了”",
+      "pubDate": "Tue, 01 Dec 2026 15:03:19 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "杰西卡",
+      "fetchedAt": "2026-12-02T10:17:38.778Z",
+      "tags": [
+        "综合"
+      ]
+    },
+    {
+      "id": "bWl0LXRyOmh0dHBz",
+      "title": "Building the next cognitive network",
+      "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "snippet": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precis",
+      "pubDate": "Tue, 01 Dec 2026 15:00:00 +0000",
+      "sourceName": "MIT Tech Review",
+      "sourceId": "mit-tr",
+      "lang": "en",
+      "category": "学术",
+      "creator": "MIT Technology Review Insights",
+      "fetchedAt": "2026-12-02T10:17:44.818Z",
+      "tags": [
+        "综合"
+      ]
+    },
+    {
+      "id": "dGhldmVyZ2UtYWk6",
+      "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+      "link": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+      "snippet": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. The",
+      "pubDate": "2026-12-01T14:55:32.000Z",
+      "sourceName": "The Verge",
+      "sourceId": "theverge-ai",
+      "lang": "en",
+      "category": "科技",
+      "creator": "",
+      "fetchedAt": "2026-12-02T10:17:44.544Z",
+      "tags": [
+        "AI应用"
+      ]
+    },
+    {
+      "id": "bGVpcGhvbmU6aHR0",
+      "title": "乐道沈斐：买车不该只因为换电，明年要让更多人喜欢乐道",
+      "link": "https://www.leiphone.com/category/industrynews/AkeSp3hpvgeZgqc6.html",
+      "snippet": "\"用户买车，不应该因为换电来买这辆车。\" 说这话的沈斐，在蔚来能源体系做了十多年换电，亲手在欧洲建过六十多座换电站，如今他的身份是蔚来公司高级副总裁、乐道汽车总裁。  11月27日，2026广州车展期间，乐道品牌举行了一场群访。放在一年前，外界抛给乐道的问题多半围绕\"为什么卖不动\"；而这一次，话题变",
+      "pubDate": "Tue, 01 Dec 2026 22:32:00 +0800",
+      "sourceName": "雷锋网",
+      "sourceId": "leiphone",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "",
+      "fetchedAt": "2026-12-02T10:17:43.991Z",
+      "tags": [
+        "综合"
+      ]
+    },
+    {
+      "id": "dGVjaGNydW5jaC1h",
+      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+      "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+      "snippet": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with",
+      "pubDate": "Tue, 01 Dec 2026 14:00:00 +0000",
+      "sourceName": "TechCrunch",
+      "sourceId": "techcrunch-ai",
+      "lang": "en",
+      "category": "商业",
+      "creator": "Aisha Malik",
+      "fetchedAt": "2026-12-02T10:17:44.248Z",
+      "tags": [
+        "商业融资",
+        "AI应用"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
+      "link": "https://www.qbitai.com/2026/12/514272.html",
+      "snippet": "技术红利正在向建模之外的制作链条扩散。",
+      "pubDate": "Tue, 01 Dec 2026 13:33:08 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "衡宇",
+      "fetchedAt": "2026-12-02T10:17:38.778Z",
+      "tags": [
+        "综合"
+      ]
+    },
+    {
+      "id": "bWl0LXRyOmh0dHBz",
+      "title": "The Download: AI’s impacts on cryptography and medicine",
+      "link": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+      "snippet": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s",
+      "pubDate": "Tue, 01 Dec 2026 13:10:00 +0000",
+      "sourceName": "MIT Tech Review",
+      "sourceId": "mit-tr",
+      "lang": "en",
+      "category": "学术",
+      "creator": "Thomas Macaulay",
+      "fetchedAt": "2026-12-02T10:17:44.818Z",
+      "tags": [
+        "综合"
+      ]
+    },
+    {
+      "id": "bWl0LXRyOmh0dHBz",
+      "title": "Securing the enterprise with AI detection and response",
+      "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "snippet": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and em",
+      "pubDate": "Tue, 01 Dec 2026 13:00:00 +0000",
+      "sourceName": "MIT Tech Review",
+      "sourceId": "mit-tr",
+      "lang": "en",
+      "category": "学术",
+      "creator": "MIT Technology Review Insights",
+      "fetchedAt": "2026-12-02T10:17:44.818Z",
+      "tags": [
+        "综合"
+      ]
+    },
+    {
+      "id": "bWl0LXRyOmh0dHBz",
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "snippet": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest sourc",
+      "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+      "sourceName": "MIT Tech Review",
+      "sourceId": "mit-tr",
+      "lang": "en",
+      "category": "学术",
+      "creator": "MIT Technology Review Insights",
+      "fetchedAt": "2026-12-02T10:17:44.818Z",
+      "tags": [
+        "综合"
+      ]
+    },
+    {
+      "id": "dGhldmVyZ2UtYWk6",
+      "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+      "link": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+      "snippet": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and r",
+      "pubDate": "2026-12-01T11:48:41.000Z",
+      "sourceName": "The Verge",
+      "sourceId": "theverge-ai",
+      "lang": "en",
+      "category": "科技",
+      "creator": "",
+      "fetchedAt": "2026-12-02T10:17:44.544Z",
+      "tags": [
+        "综合"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+      "link": "https://www.qbitai.com/2026/12/514239.html",
+      "snippet": "车上做决定和车下改模型，可以沿着同一条记录往回查",
+      "pubDate": "Tue, 01 Dec 2026 10:30:08 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "量子位的朋友们",
+      "fetchedAt": "2026-12-02T10:17:38.778Z",
+      "tags": [
+        "大模型"
+      ]
+    },
+    {
+      "id": "bGVpcGhvbmU6aHR0",
+      "title": "既做智能体又造机器人，树根科技在下一盘什么棋？",
+      "link": "https://www.leiphone.com/category/industrynews/ar4D2DhEJUfWqH1T.html",
+      "snippet": "图注：树根科技平衡重无人叉车亮相上海宝马展 好家伙，这么猛了吗？ 走进三一重起宁乡产业园的起重机臂架焊接车间，弧光闪烁、火花四溅，几台机械臂正忙着焊接大型金属构件。 这可是个技术活儿。以往，老师傅得穿着厚重的防护装备，紧盯熔池，凭借多年积累的经验不断调整手上的动作。 如今，机器人也练出了这套本事，能",
+      "pubDate": "Tue, 01 Dec 2026 18:30:00 +0800",
+      "sourceName": "雷锋网",
+      "sourceId": "leiphone",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "",
+      "fetchedAt": "2026-12-02T10:17:43.991Z",
+      "tags": [
+        "综合"
       ]
     }
   ]
