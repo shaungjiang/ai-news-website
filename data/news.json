@@ -1,13 +1,173 @@
 {
-  "generatedAt": "2026-12-05T02:24:29.775Z",
+  "generatedAt": "2026-12-05T13:06:22.174Z",
   "stats": {
-    "total": 105,
+    "total": 106,
     "shown": 50,
-    "chinese": 28,
+    "chinese": 29,
     "english": 77,
-    "today": 2
+    "today": 12
   },
   "articles": [
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+      "link": "https://www.qbitai.com/2026/12/515552.html",
+      "snippet": "循环放进编码器，真的更有用吗？",
+      "pubDate": "Sat, 05 Dec 2026 09:22:59 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "梦瑶",
+      "fetchedAt": "2026-12-05T12:59:35.650Z",
+      "tags": [
+        "大模型"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+      "link": "https://www.qbitai.com/2026/12/515539.html",
+      "snippet": "Anthropic公开历代Claude训练底牌",
+      "pubDate": "Sat, 05 Dec 2026 09:19:34 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "梦瑶",
+      "fetchedAt": "2026-12-05T12:59:35.650Z",
+      "tags": [
+        "大模型"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+      "link": "https://www.qbitai.com/2026/12/515519.html",
+      "snippet": "1999年，Agent就得有记忆了",
+      "pubDate": "Sat, 05 Dec 2026 09:13:19 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "梦瑶",
+      "fetchedAt": "2026-12-05T12:59:35.650Z",
+      "tags": [
+        "学术研究"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+      "link": "https://www.qbitai.com/2026/12/515507.html",
+      "snippet": "两条技术路线，寻找四维空间的反例",
+      "pubDate": "Sat, 05 Dec 2026 09:05:18 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "梦瑶",
+      "fetchedAt": "2026-12-05T12:59:35.650Z",
+      "tags": [
+        "综合"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+      "link": "https://www.qbitai.com/2026/12/515458.html",
+      "snippet": "MiniCPM5-15B-A2.5B，了解一下~",
+      "pubDate": "Sat, 05 Dec 2026 07:43:14 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "十三",
+      "fetchedAt": "2026-12-05T12:59:35.650Z",
+      "tags": [
+        "开源工具"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "最新研究：失眠怕不是缺维D了",
+      "link": "https://www.qbitai.com/2026/12/515422.html",
+      "snippet": "想睡个好觉，原来咱还得关心下维D补的够不够。",
+      "pubDate": "Sat, 05 Dec 2026 05:18:55 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "田, 晏林",
+      "fetchedAt": "2026-12-05T12:59:35.650Z",
+      "tags": [
+        "学术研究"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "Claude之父：黄仁勋是个贪婪的人",
+      "link": "https://www.qbitai.com/2026/12/515393.html",
+      "snippet": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。",
+      "pubDate": "Sat, 05 Dec 2026 05:16:43 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "田, 晏林",
+      "fetchedAt": "2026-12-05T12:59:35.650Z",
+      "tags": [
+        "大模型"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
+      "link": "https://www.qbitai.com/2026/12/515122.html",
+      "snippet": "机器的身体可以被丢进火炉，但本事得留下来。",
+      "pubDate": "Sat, 05 Dec 2026 05:13:53 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "田, 晏林",
+      "fetchedAt": "2026-12-05T12:59:35.650Z",
+      "tags": [
+        "综合"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "克雷数学研究所：糟了，当初也妹说这100万难题大奖必须发给人啊",
+      "link": "https://www.qbitai.com/2026/12/515109.html",
+      "snippet": "AI解题就像直接抄答案",
+      "pubDate": "Sat, 05 Dec 2026 02:55:22 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "梦瑶",
+      "fetchedAt": "2026-12-05T12:59:35.650Z",
+      "tags": [
+        "学术研究"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
+      "link": "https://www.qbitai.com/2026/12/515097.html",
+      "snippet": "同一块英伟达板子，开源手搓反杀官方TensorRT？",
+      "pubDate": "Sat, 05 Dec 2026 02:22:46 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "梦瑶",
+      "fetchedAt": "2026-12-05T12:59:35.650Z",
+      "tags": [
+        "开源工具"
+      ]
+    },
     {
       "id": "dGVjaGNydW5jaC1h",
       "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
@@ -19,7 +179,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Julie Bort",
-      "fetchedAt": "2026-12-05T02:17:47.727Z",
+      "fetchedAt": "2026-12-05T12:59:40.445Z",
       "tags": [
         "综合"
       ]
@@ -35,7 +195,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Julie Bort",
-      "fetchedAt": "2026-12-05T02:17:47.727Z",
+      "fetchedAt": "2026-12-05T12:59:40.445Z",
       "tags": [
         "综合"
       ]
@@ -51,7 +211,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Kirsten Korosec",
-      "fetchedAt": "2026-12-05T02:17:47.727Z",
+      "fetchedAt": "2026-12-05T12:59:40.445Z",
       "tags": [
         "商业融资"
       ]
@@ -67,7 +227,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Tim Fernholz",
-      "fetchedAt": "2026-12-05T02:17:47.727Z",
+      "fetchedAt": "2026-12-05T12:59:40.445Z",
       "tags": [
         "学术研究"
       ]
@@ -83,7 +243,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "\n                    Jeremy Hsu\n                ",
-      "fetchedAt": "2026-12-05T02:17:49.368Z",
+      "fetchedAt": "2026-12-05T12:59:41.785Z",
       "tags": [
         "政策监管"
       ]
@@ -99,7 +259,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "\n                    John Timmer\n                ",
-      "fetchedAt": "2026-12-05T02:17:49.368Z",
+      "fetchedAt": "2026-12-05T12:59:41.785Z",
       "tags": [
         "综合"
       ]
@@ -115,7 +275,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Russell Brandom",
-      "fetchedAt": "2026-12-05T02:17:47.727Z",
+      "fetchedAt": "2026-12-05T12:59:40.445Z",
       "tags": [
         "开源工具"
       ]
@@ -131,7 +291,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-05T02:17:48.042Z",
+      "fetchedAt": "2026-12-05T12:59:40.673Z",
       "tags": [
         "综合"
       ]
@@ -147,7 +307,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Asif Razzaq",
-      "fetchedAt": "2026-12-05T02:17:50.227Z",
+      "fetchedAt": "2026-12-05T12:59:42.475Z",
       "tags": [
         "大模型"
       ]
@@ -163,7 +323,7 @@
       "lang": "en",
       "category": "企业",
       "creator": "",
-      "fetchedAt": "2026-12-05T02:17:49.882Z",
+      "fetchedAt": "2026-12-05T12:59:42.144Z",
       "tags": [
         "大模型"
       ]
@@ -179,7 +339,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-05T02:17:47.437Z",
+      "fetchedAt": "2026-12-05T12:59:40.141Z",
       "tags": [
         "商业融资"
       ]
@@ -195,7 +355,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-05T02:17:48.042Z",
+      "fetchedAt": "2026-12-05T12:59:40.673Z",
       "tags": [
         "开源工具"
       ]
@@ -211,7 +371,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Thomas Macaulay",
-      "fetchedAt": "2026-12-05T02:17:48.469Z",
+      "fetchedAt": "2026-12-05T12:59:40.980Z",
       "tags": [
         "综合"
       ]
@@ -227,7 +387,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Aditya Mehta",
-      "fetchedAt": "2026-12-05T02:17:47.727Z",
+      "fetchedAt": "2026-12-05T12:59:40.445Z",
       "tags": [
         "学术研究"
       ]
@@ -243,7 +403,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-05T02:17:48.042Z",
+      "fetchedAt": "2026-12-05T12:59:40.673Z",
       "tags": [
         "综合"
       ]
@@ -259,7 +419,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Asif Razzaq",
-      "fetchedAt": "2026-12-05T02:17:50.227Z",
+      "fetchedAt": "2026-12-05T12:59:42.475Z",
       "tags": [
         "AI应用"
       ]
@@ -275,7 +435,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-05T02:17:47.437Z",
+      "fetchedAt": "2026-12-05T12:59:40.141Z",
       "tags": [
         "综合"
       ]
@@ -291,7 +451,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Antonio Regalado",
-      "fetchedAt": "2026-12-05T02:17:48.469Z",
+      "fetchedAt": "2026-12-05T12:59:40.980Z",
       "tags": [
         "综合"
       ]
@@ -307,7 +467,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "David Hambling",
-      "fetchedAt": "2026-12-05T02:17:48.469Z",
+      "fetchedAt": "2026-12-05T12:59:40.980Z",
       "tags": [
         "综合"
       ]
@@ -323,7 +483,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-05T02:17:47.437Z",
+      "fetchedAt": "2026-12-05T12:59:40.141Z",
       "tags": [
         "大模型"
       ]
@@ -339,7 +499,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-05T02:17:47.437Z",
+      "fetchedAt": "2026-12-05T12:59:40.141Z",
       "tags": [
         "商业融资"
       ]
@@ -355,7 +515,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-05T02:17:47.437Z",
+      "fetchedAt": "2026-12-05T12:59:40.141Z",
       "tags": [
         "AI应用",
         "商业融资"
@@ -372,7 +532,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-05T02:17:47.437Z",
+      "fetchedAt": "2026-12-05T12:59:40.141Z",
       "tags": [
         "综合"
       ]
@@ -388,7 +548,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Asif Razzaq",
-      "fetchedAt": "2026-12-05T02:17:50.227Z",
+      "fetchedAt": "2026-12-05T12:59:42.475Z",
       "tags": [
         "AI应用"
       ]
@@ -404,7 +564,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-05T02:17:47.437Z",
+      "fetchedAt": "2026-12-05T12:59:40.141Z",
       "tags": [
         "AI应用"
       ]
@@ -420,7 +580,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-05T02:17:47.437Z",
+      "fetchedAt": "2026-12-05T12:59:40.141Z",
       "tags": [
         "AI应用"
       ]
@@ -436,9 +596,25 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-05T02:17:47.437Z",
+      "fetchedAt": "2026-12-05T12:59:40.141Z",
       "tags": [
         "综合"
+      ]
+    },
+    {
+      "id": "bGVpcGhvbmU6aHR0",
+      "title": "面壁智能周树峰：密度定律推动智能从云端走向端侧",
+      "link": "https://www.leiphone.com/category/industrynews/zsTsif3G5uJLZLse.html",
+      "snippet": "12月1日至4日，由新华社品牌工作办公室、新华网、新华社海南分社主办的2026企业家博鳌论坛系列活动在海南博鳌举行。作为系列活动之一，以“AI赋能 质效双升”为主题的2026人工智能与产业数字化创新论坛于2日举行。论坛期间，面壁智能副总裁周树峰接受新华网专访。周树峰认为，密度定律推动智能从云端走向端",
+      "pubDate": "Fri, 04 Dec 2026 15:40:00 +0800",
+      "sourceName": "雷锋网",
+      "sourceId": "leiphone",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "",
+      "fetchedAt": "2026-12-05T12:59:40.141Z",
+      "tags": [
+        "商业融资"
       ]
     },
     {
@@ -452,7 +628,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-05T02:17:47.437Z",
+      "fetchedAt": "2026-12-05T12:59:40.141Z",
       "tags": [
         "AI应用"
       ]
@@ -468,71 +644,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-05T02:17:47.437Z",
-      "tags": [
-        "综合"
-      ]
-    },
-    {
-      "id": "cWJpdGFpOmh0dHBz",
-      "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
-      "link": "https://www.qbitai.com/2026/12/515018.html",
-      "snippet": "",
-      "pubDate": "Fri, 04 Dec 2026 06:37:47 +0000",
-      "sourceName": "量子位",
-      "sourceId": "qbitai",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "听雨",
-      "fetchedAt": "2026-12-05T02:17:43.837Z",
-      "tags": [
-        "大模型"
-      ]
-    },
-    {
-      "id": "cWJpdGFpOmh0dHBz",
-      "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
-      "link": "https://www.qbitai.com/2026/12/514978.html",
-      "snippet": "全组共用一个AI同事，超丝滑！",
-      "pubDate": "Fri, 04 Dec 2026 06:30:35 +0000",
-      "sourceName": "量子位",
-      "sourceId": "qbitai",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "听雨",
-      "fetchedAt": "2026-12-05T02:17:43.837Z",
-      "tags": [
-        "综合"
-      ]
-    },
-    {
-      "id": "cWJpdGFpOmh0dHBz",
-      "title": "SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇",
-      "link": "https://www.qbitai.com/2026/12/514970.html",
-      "snippet": "12月2-3日，由清科控股（01945.HK）、投资界主办的SuperLink 2026在北京举行",
-      "pubDate": "Fri, 04 Dec 2026 06:29:50 +0000",
-      "sourceName": "量子位",
-      "sourceId": "qbitai",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "量子位的朋友们",
-      "fetchedAt": "2026-12-05T02:17:43.837Z",
-      "tags": [
-        "商业融资"
-      ]
-    },
-    {
-      "id": "cWJpdGFpOmh0dHBz",
-      "title": "面壁智能周树峰：密度定律推动智能从云端走向端侧",
-      "link": "https://www.qbitai.com/2026/12/514935.html",
-      "snippet": "2026企业家博鳌论坛系列活动在海南博鳌举行",
-      "pubDate": "Fri, 04 Dec 2026 06:24:02 +0000",
-      "sourceName": "量子位",
-      "sourceId": "qbitai",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "量子位的朋友们",
-      "fetchedAt": "2026-12-05T02:17:43.837Z",
+      "fetchedAt": "2026-12-05T12:59:40.141Z",
       "tags": [
         "综合"
       ]
@@ -548,26 +660,9 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-05T02:17:47.437Z",
+      "fetchedAt": "2026-12-05T12:59:40.141Z",
       "tags": [
         "AI应用"
-      ]
-    },
-    {
-      "id": "cWJpdGFpOmh0dHBz",
-      "title": "开源中国D轮融资完成 穿越周期筑牢开发者底座",
-      "link": "https://www.qbitai.com/2026/12/514932.html",
-      "snippet": "近日，国内头部科技创新基础设施服务商开源中国完成D轮融资",
-      "pubDate": "Fri, 04 Dec 2026 06:17:48 +0000",
-      "sourceName": "量子位",
-      "sourceId": "qbitai",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "量子位的朋友们",
-      "fetchedAt": "2026-12-05T02:17:43.837Z",
-      "tags": [
-        "商业融资",
-        "开源工具"
       ]
     },
     {
@@ -581,23 +676,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Asif Razzaq",
-      "fetchedAt": "2026-12-05T02:17:50.227Z",
-      "tags": [
-        "AI应用"
-      ]
-    },
-    {
-      "id": "cWJpdGFpOmh0dHBz",
-      "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
-      "link": "https://www.qbitai.com/2026/12/514926.html",
-      "snippet": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图",
-      "pubDate": "Fri, 04 Dec 2026 03:57:24 +0000",
-      "sourceName": "量子位",
-      "sourceId": "qbitai",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "量子位的朋友们",
-      "fetchedAt": "2026-12-05T02:17:43.837Z",
+      "fetchedAt": "2026-12-05T12:59:42.475Z",
       "tags": [
         "AI应用"
       ]
@@ -613,25 +692,9 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-05T02:17:47.437Z",
+      "fetchedAt": "2026-12-05T12:59:40.141Z",
       "tags": [
         "大模型"
-      ]
-    },
-    {
-      "id": "cWJpdGFpOmh0dHBz",
-      "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
-      "link": "https://www.qbitai.com/2026/12/514914.html",
-      "snippet": "许华哲创业最新交卷",
-      "pubDate": "Fri, 04 Dec 2026 03:23:36 +0000",
-      "sourceName": "量子位",
-      "sourceId": "qbitai",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "思邈",
-      "fetchedAt": "2026-12-05T02:17:43.837Z",
-      "tags": [
-        "商业融资"
       ]
     },
     {
@@ -645,7 +708,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-05T02:17:47.437Z",
+      "fetchedAt": "2026-12-05T12:59:40.141Z",
       "tags": [
         "AI应用"
       ]
@@ -661,7 +724,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-05T02:17:47.437Z",
+      "fetchedAt": "2026-12-05T12:59:40.141Z",
       "tags": [
         "综合"
       ]
@@ -677,7 +740,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-05T02:17:47.437Z",
+      "fetchedAt": "2026-12-05T12:59:40.141Z",
       "tags": [
         "AI应用"
       ]
@@ -693,7 +756,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-05T02:17:47.437Z",
+      "fetchedAt": "2026-12-05T12:59:40.141Z",
       "tags": [
         "综合"
       ]
@@ -709,25 +772,9 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-05T02:17:47.437Z",
+      "fetchedAt": "2026-12-05T12:59:40.141Z",
       "tags": [
         "综合"
-      ]
-    },
-    {
-      "id": "cWJpdGFpOmh0dHBz",
-      "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
-      "link": "https://www.qbitai.com/2026/12/514888.html",
-      "snippet": "让认知与“感知行动”高效协作",
-      "pubDate": "Fri, 04 Dec 2026 01:39:44 +0000",
-      "sourceName": "量子位",
-      "sourceId": "qbitai",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "思邈",
-      "fetchedAt": "2026-12-05T02:17:43.837Z",
-      "tags": [
-        "AI应用"
       ]
     },
     {
@@ -741,7 +788,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Rebecca Bellan",
-      "fetchedAt": "2026-12-05T02:17:47.727Z",
+      "fetchedAt": "2026-12-05T12:59:40.445Z",
       "tags": [
         "综合"
       ]
@@ -757,57 +804,9 @@
       "lang": "en",
       "category": "商业",
       "creator": "Tim Fernholz",
-      "fetchedAt": "2026-12-05T02:17:47.727Z",
+      "fetchedAt": "2026-12-05T12:59:40.445Z",
       "tags": [
         "政策监管"
-      ]
-    },
-    {
-      "id": "b3BlbmFpLWJsb2c6",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "snippet": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "pubDate": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "sourceName": "OpenAI",
-      "sourceId": "openai-blog",
-      "lang": "en",
-      "category": "企业",
-      "creator": "",
-      "fetchedAt": "2026-12-05T02:17:49.882Z",
-      "tags": [
-        "综合"
-      ]
-    },
-    {
-      "id": "dGhldmVyZ2UtYWk6",
-      "title": "Silicon Valley, is this your king?",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-      "snippet": "This guy is a genius? Him? | Bloomberg via Getty Images\t  You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius,",
-      "pubDate": "2026-12-03T23:15:00.000Z",
-      "sourceName": "The Verge",
-      "sourceId": "theverge-ai",
-      "lang": "en",
-      "category": "科技",
-      "creator": "",
-      "fetchedAt": "2026-12-05T02:17:48.042Z",
-      "tags": [
-        "综合"
-      ]
-    },
-    {
-      "id": "dGhldmVyZ2UtYWk6",
-      "title": "Rumors of the encryption AI apocalypse keep coming",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-      "snippet": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over",
-      "pubDate": "2026-12-03T22:59:14.000Z",
-      "sourceName": "The Verge",
-      "sourceId": "theverge-ai",
-      "lang": "en",
-      "category": "科技",
-      "creator": "",
-      "fetchedAt": "2026-12-05T02:17:48.042Z",
-      "tags": [
-        "综合"
       ]
     }
   ]
