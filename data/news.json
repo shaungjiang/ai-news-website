@@ -1,13 +1,110 @@
 {
-  "generatedAt": "2026-12-05T13:06:22.174Z",
+  "generatedAt": "2026-12-05T21:55:00.940Z",
   "stats": {
-    "total": 106,
+    "total": 107,
     "shown": 50,
     "chinese": 29,
-    "english": 77,
-    "today": 12
+    "english": 78,
+    "today": 19
   },
   "articles": [
+    {
+      "id": "dGVjaGNydW5jaC1h",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "snippet": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "pubDate": "Sat, 05 Dec 2026 20:22:40 +0000",
+      "sourceName": "TechCrunch",
+      "sourceId": "techcrunch-ai",
+      "lang": "en",
+      "category": "商业",
+      "creator": "Anthony Ha",
+      "fetchedAt": "2026-12-05T21:45:06.506Z",
+      "tags": [
+        "AI应用",
+        "学术研究"
+      ]
+    },
+    {
+      "id": "dGhldmVyZ2UtYWk6",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "snippet": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security.",
+      "pubDate": "2026-12-05T19:49:32.000Z",
+      "sourceName": "The Verge",
+      "sourceId": "theverge-ai",
+      "lang": "en",
+      "category": "科技",
+      "creator": "",
+      "fetchedAt": "2026-12-05T21:45:06.757Z",
+      "tags": [
+        "AI应用"
+      ]
+    },
+    {
+      "id": "dGVjaGNydW5jaC1h",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "snippet": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "pubDate": "Sat, 05 Dec 2026 18:51:03 +0000",
+      "sourceName": "TechCrunch",
+      "sourceId": "techcrunch-ai",
+      "lang": "en",
+      "category": "商业",
+      "creator": "Anthony Ha",
+      "fetchedAt": "2026-12-05T21:45:06.506Z",
+      "tags": [
+        "综合"
+      ]
+    },
+    {
+      "id": "dGVjaGNydW5jaC1h",
+      "title": "Jensen Huang does not recall",
+      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "snippet": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "pubDate": "Sat, 05 Dec 2026 16:45:11 +0000",
+      "sourceName": "TechCrunch",
+      "sourceId": "techcrunch-ai",
+      "lang": "en",
+      "category": "商业",
+      "creator": "Anthony Ha",
+      "fetchedAt": "2026-12-05T21:45:06.506Z",
+      "tags": [
+        "综合"
+      ]
+    },
+    {
+      "id": "bWFya3RlY2hwb3N0",
+      "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+      "link": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+      "snippet": "Sakana AI and 4 universities introduced HilbNets, a geometric deep learning framework where every point can carry a whole function. GCNs, sheaf and ga",
+      "pubDate": "Sat, 05 Dec 2026 15:18:20 +0000",
+      "sourceName": "MarkTechPost",
+      "sourceId": "marktechpost",
+      "lang": "en",
+      "category": "学术",
+      "creator": "Asif Razzaq",
+      "fetchedAt": "2026-12-05T21:45:08.425Z",
+      "tags": [
+        "开源工具"
+      ]
+    },
+    {
+      "id": "dGhldmVyZ2UtYWk6",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "snippet": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI comp",
+      "pubDate": "2026-12-05T15:00:00.000Z",
+      "sourceName": "The Verge",
+      "sourceId": "theverge-ai",
+      "lang": "en",
+      "category": "科技",
+      "creator": "",
+      "fetchedAt": "2026-12-05T21:45:06.757Z",
+      "tags": [
+        "学术研究"
+      ]
+    },
     {
       "id": "cWJpdGFpOmh0dHBz",
       "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
@@ -19,7 +116,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "梦瑶",
-      "fetchedAt": "2026-12-05T12:59:35.650Z",
+      "fetchedAt": "2026-12-05T21:45:02.710Z",
       "tags": [
         "大模型"
       ]
@@ -35,7 +132,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "梦瑶",
-      "fetchedAt": "2026-12-05T12:59:35.650Z",
+      "fetchedAt": "2026-12-05T21:45:02.710Z",
       "tags": [
         "大模型"
       ]
@@ -51,7 +148,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "梦瑶",
-      "fetchedAt": "2026-12-05T12:59:35.650Z",
+      "fetchedAt": "2026-12-05T21:45:02.710Z",
       "tags": [
         "学术研究"
       ]
@@ -67,7 +164,23 @@
       "lang": "zh",
       "category": "综合",
       "creator": "梦瑶",
-      "fetchedAt": "2026-12-05T12:59:35.650Z",
+      "fetchedAt": "2026-12-05T21:45:02.710Z",
+      "tags": [
+        "综合"
+      ]
+    },
+    {
+      "id": "b3BlbmFpLWJsb2c6",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "snippet": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffe",
+      "pubDate": "Sat, 05 Dec 2026 09:00:00 GMT",
+      "sourceName": "OpenAI",
+      "sourceId": "openai-blog",
+      "lang": "en",
+      "category": "企业",
+      "creator": "",
+      "fetchedAt": "2026-12-05T21:45:08.116Z",
       "tags": [
         "综合"
       ]
@@ -83,7 +196,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "十三",
-      "fetchedAt": "2026-12-05T12:59:35.650Z",
+      "fetchedAt": "2026-12-05T21:45:02.710Z",
       "tags": [
         "开源工具"
       ]
@@ -99,7 +212,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "田, 晏林",
-      "fetchedAt": "2026-12-05T12:59:35.650Z",
+      "fetchedAt": "2026-12-05T21:45:02.710Z",
       "tags": [
         "学术研究"
       ]
@@ -115,7 +228,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "田, 晏林",
-      "fetchedAt": "2026-12-05T12:59:35.650Z",
+      "fetchedAt": "2026-12-05T21:45:02.710Z",
       "tags": [
         "大模型"
       ]
@@ -131,7 +244,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "田, 晏林",
-      "fetchedAt": "2026-12-05T12:59:35.650Z",
+      "fetchedAt": "2026-12-05T21:45:02.710Z",
       "tags": [
         "综合"
       ]
@@ -147,7 +260,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "梦瑶",
-      "fetchedAt": "2026-12-05T12:59:35.650Z",
+      "fetchedAt": "2026-12-05T21:45:02.710Z",
       "tags": [
         "学术研究"
       ]
@@ -163,7 +276,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "梦瑶",
-      "fetchedAt": "2026-12-05T12:59:35.650Z",
+      "fetchedAt": "2026-12-05T21:45:02.710Z",
       "tags": [
         "开源工具"
       ]
@@ -179,7 +292,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Julie Bort",
-      "fetchedAt": "2026-12-05T12:59:40.445Z",
+      "fetchedAt": "2026-12-05T21:45:06.506Z",
       "tags": [
         "综合"
       ]
@@ -195,7 +308,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Julie Bort",
-      "fetchedAt": "2026-12-05T12:59:40.445Z",
+      "fetchedAt": "2026-12-05T21:45:06.506Z",
       "tags": [
         "综合"
       ]
@@ -211,7 +324,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Kirsten Korosec",
-      "fetchedAt": "2026-12-05T12:59:40.445Z",
+      "fetchedAt": "2026-12-05T21:45:06.506Z",
       "tags": [
         "商业融资"
       ]
@@ -227,7 +340,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Tim Fernholz",
-      "fetchedAt": "2026-12-05T12:59:40.445Z",
+      "fetchedAt": "2026-12-05T21:45:06.506Z",
       "tags": [
         "学术研究"
       ]
@@ -243,7 +356,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "\n                    Jeremy Hsu\n                ",
-      "fetchedAt": "2026-12-05T12:59:41.785Z",
+      "fetchedAt": "2026-12-05T21:45:07.732Z",
       "tags": [
         "政策监管"
       ]
@@ -259,7 +372,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "\n                    John Timmer\n                ",
-      "fetchedAt": "2026-12-05T12:59:41.785Z",
+      "fetchedAt": "2026-12-05T21:45:07.732Z",
       "tags": [
         "综合"
       ]
@@ -275,7 +388,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Russell Brandom",
-      "fetchedAt": "2026-12-05T12:59:40.445Z",
+      "fetchedAt": "2026-12-05T21:45:06.506Z",
       "tags": [
         "开源工具"
       ]
@@ -291,7 +404,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-05T12:59:40.673Z",
+      "fetchedAt": "2026-12-05T21:45:06.757Z",
       "tags": [
         "综合"
       ]
@@ -307,7 +420,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Asif Razzaq",
-      "fetchedAt": "2026-12-05T12:59:42.475Z",
+      "fetchedAt": "2026-12-05T21:45:08.425Z",
       "tags": [
         "大模型"
       ]
@@ -323,7 +436,7 @@
       "lang": "en",
       "category": "企业",
       "creator": "",
-      "fetchedAt": "2026-12-05T12:59:42.144Z",
+      "fetchedAt": "2026-12-05T21:45:08.116Z",
       "tags": [
         "大模型"
       ]
@@ -339,7 +452,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-05T12:59:40.141Z",
+      "fetchedAt": "2026-12-05T21:45:06.261Z",
       "tags": [
         "商业融资"
       ]
@@ -355,7 +468,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-05T12:59:40.673Z",
+      "fetchedAt": "2026-12-05T21:45:06.757Z",
       "tags": [
         "开源工具"
       ]
@@ -371,7 +484,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Thomas Macaulay",
-      "fetchedAt": "2026-12-05T12:59:40.980Z",
+      "fetchedAt": "2026-12-05T21:45:07.028Z",
       "tags": [
         "综合"
       ]
@@ -387,7 +500,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Aditya Mehta",
-      "fetchedAt": "2026-12-05T12:59:40.445Z",
+      "fetchedAt": "2026-12-05T21:45:06.506Z",
       "tags": [
         "学术研究"
       ]
@@ -403,7 +516,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-05T12:59:40.673Z",
+      "fetchedAt": "2026-12-05T21:45:06.757Z",
       "tags": [
         "综合"
       ]
@@ -419,7 +532,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Asif Razzaq",
-      "fetchedAt": "2026-12-05T12:59:42.475Z",
+      "fetchedAt": "2026-12-05T21:45:08.425Z",
       "tags": [
         "AI应用"
       ]
@@ -435,7 +548,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-05T12:59:40.141Z",
+      "fetchedAt": "2026-12-05T21:45:06.261Z",
       "tags": [
         "综合"
       ]
@@ -451,7 +564,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Antonio Regalado",
-      "fetchedAt": "2026-12-05T12:59:40.980Z",
+      "fetchedAt": "2026-12-05T21:45:07.028Z",
       "tags": [
         "综合"
       ]
@@ -467,7 +580,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "David Hambling",
-      "fetchedAt": "2026-12-05T12:59:40.980Z",
+      "fetchedAt": "2026-12-05T21:45:07.028Z",
       "tags": [
         "综合"
       ]
@@ -483,7 +596,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-05T12:59:40.141Z",
+      "fetchedAt": "2026-12-05T21:45:06.261Z",
       "tags": [
         "大模型"
       ]
@@ -499,7 +612,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-05T12:59:40.141Z",
+      "fetchedAt": "2026-12-05T21:45:06.261Z",
       "tags": [
         "商业融资"
       ]
@@ -515,7 +628,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-05T12:59:40.141Z",
+      "fetchedAt": "2026-12-05T21:45:06.261Z",
       "tags": [
         "AI应用",
         "商业融资"
@@ -532,7 +645,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-05T12:59:40.141Z",
+      "fetchedAt": "2026-12-05T21:45:06.261Z",
       "tags": [
         "综合"
       ]
@@ -548,7 +661,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Asif Razzaq",
-      "fetchedAt": "2026-12-05T12:59:42.475Z",
+      "fetchedAt": "2026-12-05T21:45:08.425Z",
       "tags": [
         "AI应用"
       ]
@@ -564,7 +677,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-05T12:59:40.141Z",
+      "fetchedAt": "2026-12-05T21:45:06.261Z",
       "tags": [
         "AI应用"
       ]
@@ -580,7 +693,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-05T12:59:40.141Z",
+      "fetchedAt": "2026-12-05T21:45:06.261Z",
       "tags": [
         "AI应用"
       ]
@@ -596,7 +709,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-05T12:59:40.141Z",
+      "fetchedAt": "2026-12-05T21:45:06.261Z",
       "tags": [
         "综合"
       ]
@@ -612,7 +725,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-05T12:59:40.141Z",
+      "fetchedAt": "2026-12-05T21:45:06.261Z",
       "tags": [
         "商业融资"
       ]
@@ -628,7 +741,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-05T12:59:40.141Z",
+      "fetchedAt": "2026-12-05T21:45:06.261Z",
       "tags": [
         "AI应用"
       ]
@@ -644,7 +757,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-05T12:59:40.141Z",
+      "fetchedAt": "2026-12-05T21:45:06.261Z",
       "tags": [
         "综合"
       ]
@@ -660,7 +773,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-05T12:59:40.141Z",
+      "fetchedAt": "2026-12-05T21:45:06.261Z",
       "tags": [
         "AI应用"
       ]
@@ -676,7 +789,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Asif Razzaq",
-      "fetchedAt": "2026-12-05T12:59:42.475Z",
+      "fetchedAt": "2026-12-05T21:45:08.425Z",
       "tags": [
         "AI应用"
       ]
@@ -692,121 +805,9 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-05T12:59:40.141Z",
+      "fetchedAt": "2026-12-05T21:45:06.261Z",
       "tags": [
         "大模型"
-      ]
-    },
-    {
-      "id": "bGVpcGhvbmU6aHR0",
-      "title": "2026广州车展：小米HAD新版本发布，小米澎程系列累计交付超6万台",
-      "link": "https://www.leiphone.com/category/industrynews/DGjJ7zcxRoG5AOf1.html",
-      "snippet": "11月27日，第二十四届广州国际汽车展览会在广交会展馆拉开帷幕。小米汽车在D区17号馆 · 17202设展，并在发布会上正式发布小米辅助驾驶（Xiaomi HAD）最新版本，小米澎程N70以「智能可变大五座SUV」亮相，成为展台核心车型。  自上市以来，小米澎程全系市场表现持续强劲，截至11月26日",
-      "pubDate": "Fri, 04 Dec 2026 10:38:00 +0800",
-      "sourceName": "雷锋网",
-      "sourceId": "leiphone",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "",
-      "fetchedAt": "2026-12-05T12:59:40.141Z",
-      "tags": [
-        "AI应用"
-      ]
-    },
-    {
-      "id": "bGVpcGhvbmU6aHR0",
-      "title": "碳硅道统｜Getty诉Stability AI案复盘：当“术”的狂奔撞上“道”的滞后",
-      "link": "https://www.leiphone.com/category/industrynews/46v8mlUJh2xUU6JG.html",
-      "snippet": "2025年11月4日英国高等法院就Getty Images诉Stability-AI知识产权纠纷作出一审判决（基于英国高等法院2025年11月一审判决）。Getty Images在审判阶段主动放弃训练与开发、输出侵权及数据库权利侵权等多项主张；法院驳回了Getty“模型权重构成版权法意义上侵权复制品",
-      "pubDate": "Fri, 04 Dec 2026 10:20:00 +0800",
-      "sourceName": "雷锋网",
-      "sourceId": "leiphone",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "",
-      "fetchedAt": "2026-12-05T12:59:40.141Z",
-      "tags": [
-        "综合"
-      ]
-    },
-    {
-      "id": "bGVpcGhvbmU6aHR0",
-      "title": "巴菲特千亿美元遗产交给子女管理！73岁女儿：不知道怎么分，不确定生前能否分完；DeepSeek发布AI风险管理政策；特斯拉叫停车载AI芯片项目",
-      "link": "https://www.leiphone.com/category/zaobao/Z8Rail9XTv1SvjOA.html",
-      "snippet": "要闻提示      1.巴菲特千亿美元遗产交给子女管理！73岁女儿：不知道怎么分，不确定生前能否分完 2.DeepSeek发布AI系统性风险管理政策 3.微信正式适配iPhone Duo！苹果折叠屏公摊大黑边消失 4.MiniMax、月之暗面开始招聘具身智能人才 5.安克创新回应3C证书暂停：系标识",
-      "pubDate": "Fri, 04 Dec 2026 10:12:00 +0800",
-      "sourceName": "雷锋网",
-      "sourceId": "leiphone",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "",
-      "fetchedAt": "2026-12-05T12:59:40.141Z",
-      "tags": [
-        "AI应用"
-      ]
-    },
-    {
-      "id": "bGVpcGhvbmU6aHR0",
-      "title": "碳硅道统案例库｜Air Canada案：自动化系统的规则失守与校验启示",
-      "link": "https://www.leiphone.com/category/industrynews/3URytRMcNPiXdWNF.html",
-      "snippet": "一个聊天机器人，让航空公司赔了812加元，也赔上了信任。 这是碳硅道统案例库首篇标杆复盘，我们用“道术错位”框架，拆解这起AI事故的深层逻辑。 2022年11月，加拿大乘客杰克·莫法特的祖母离世，他需要安排丧亲出行，于是在加拿大航空官网咨询丧亲优惠票价，与网站内置聊天机器人展开交互。这款机器人是官网",
-      "pubDate": "Fri, 04 Dec 2026 10:11:00 +0800",
-      "sourceName": "雷锋网",
-      "sourceId": "leiphone",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "",
-      "fetchedAt": "2026-12-05T12:59:40.141Z",
-      "tags": [
-        "综合"
-      ]
-    },
-    {
-      "id": "bGVpcGhvbmU6aHR0",
-      "title": "碳硅道统｜Uber亚利桑那州自动驾驶致死案：当算法在生死边缘“犹豫”",
-      "link": "https://www.leiphone.com/category/industrynews/5xVeYD1DMCTrdIpn.html",
-      "snippet": "2018年3月18日，美国亚利桑那州坦佩市。夜色中，一名推着自行车的行人横穿马路，被一台搭载Uber开发阶段自动驾驶系统的测试SUV撞击，行人当场死亡。 依据NTSB调查报告记录：碰撞发生前5.6秒传感器已经探测到该行人，但系统始终未能将其准确识别为行人，也无法可靠预测行进轨迹；直至碰撞前约1.2秒",
-      "pubDate": "Fri, 04 Dec 2026 10:03:00 +0800",
-      "sourceName": "雷锋网",
-      "sourceId": "leiphone",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "",
-      "fetchedAt": "2026-12-05T12:59:40.141Z",
-      "tags": [
-        "综合"
-      ]
-    },
-    {
-      "id": "dGVjaGNydW5jaC1h",
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "snippet": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and",
-      "pubDate": "Fri, 04 Dec 2026 00:35:52 +0000",
-      "sourceName": "TechCrunch",
-      "sourceId": "techcrunch-ai",
-      "lang": "en",
-      "category": "商业",
-      "creator": "Rebecca Bellan",
-      "fetchedAt": "2026-12-05T12:59:40.445Z",
-      "tags": [
-        "综合"
-      ]
-    },
-    {
-      "id": "dGVjaGNydW5jaC1h",
-      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-      "snippet": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal",
-      "pubDate": "Fri, 04 Dec 2026 00:14:12 +0000",
-      "sourceName": "TechCrunch",
-      "sourceId": "techcrunch-ai",
-      "lang": "en",
-      "category": "商业",
-      "creator": "Tim Fernholz",
-      "fetchedAt": "2026-12-05T12:59:40.445Z",
-      "tags": [
-        "政策监管"
       ]
     }
   ]
