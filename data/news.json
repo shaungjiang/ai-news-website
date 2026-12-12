@@ -1,13 +1,141 @@
 {
-  "generatedAt": "2026-12-11T17:51:13.325Z",
+  "generatedAt": "2026-12-12T09:19:36.324Z",
   "stats": {
-    "total": 105,
+    "total": 104,
     "shown": 50,
     "chinese": 30,
-    "english": 75,
-    "today": 43
+    "english": 74,
+    "today": 3
   },
   "articles": [
+    {
+      "id": "bGVpcGhvbmU6aHR0",
+      "title": "打造具身智能的“图灵测试”，蚂蚁ATEC2026让机器人上山“越野”",
+      "link": "https://www.leiphone.com/category/industrynews/kM16be2KGkCaqXrP.html",
+      "snippet": "香港麦理浩径起点附近，一条约1公里的山地环线成为机器人的考场。越野行进、垃圾拾取与分类投放、复杂地形越障，三项任务连续完成，限时60分钟。 12月12日，2026年度ATEC科技精英赛（以下简称“ATEC2026”）线下决赛在中国香港开幕。本届大赛以“AI and Robotics Real-Wor",
+      "pubDate": "Sat, 12 Dec 2026 14:02:00 +0800",
+      "sourceName": "雷锋网",
+      "sourceId": "leiphone",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "",
+      "fetchedAt": "2026-12-12T09:12:54.275Z",
+      "tags": [
+        "综合"
+      ]
+    },
+    {
+      "id": "bWFya3RlY2hwb3N0",
+      "title": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model",
+      "link": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/",
+      "snippet": "Thinking Machines Lab released Inkling 2 Mini Base, the pretrained checkpoint behind Inkling 2 Mini. The 26.4B looped MoE ships under Apache 2.0 on Hu",
+      "pubDate": "Sat, 12 Dec 2026 00:56:45 +0000",
+      "sourceName": "MarkTechPost",
+      "sourceId": "marktechpost",
+      "lang": "en",
+      "category": "学术",
+      "creator": "Asif Razzaq",
+      "fetchedAt": "2026-12-12T09:12:56.687Z",
+      "tags": [
+        "AI应用"
+      ]
+    },
+    {
+      "id": "dGVjaGNydW5jaC1h",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "snippet": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "pubDate": "Sat, 12 Dec 2026 00:11:21 +0000",
+      "sourceName": "TechCrunch",
+      "sourceId": "techcrunch-ai",
+      "lang": "en",
+      "category": "商业",
+      "creator": "Lucas Ropek",
+      "fetchedAt": "2026-12-12T09:12:54.537Z",
+      "tags": [
+        "综合"
+      ]
+    },
+    {
+      "id": "dGhldmVyZ2UtYWk6",
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "snippet": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background o",
+      "pubDate": "2026-12-11T23:13:05.000Z",
+      "sourceName": "The Verge",
+      "sourceId": "theverge-ai",
+      "lang": "en",
+      "category": "科技",
+      "creator": "",
+      "fetchedAt": "2026-12-12T09:12:54.866Z",
+      "tags": [
+        "综合"
+      ]
+    },
+    {
+      "id": "dGVjaGNydW5jaC1h",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "snippet": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "pubDate": "Fri, 11 Dec 2026 20:57:05 +0000",
+      "sourceName": "TechCrunch",
+      "sourceId": "techcrunch-ai",
+      "lang": "en",
+      "category": "商业",
+      "creator": "Tim De Chant",
+      "fetchedAt": "2026-12-12T09:12:54.537Z",
+      "tags": [
+        "政策监管"
+      ]
+    },
+    {
+      "id": "dGhldmVyZ2UtYWk6",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "snippet": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the fir",
+      "pubDate": "2026-12-11T19:00:00.000Z",
+      "sourceName": "The Verge",
+      "sourceId": "theverge-ai",
+      "lang": "en",
+      "category": "科技",
+      "creator": "",
+      "fetchedAt": "2026-12-12T09:12:54.866Z",
+      "tags": [
+        "大模型"
+      ]
+    },
+    {
+      "id": "b3BlbmFpLWJsb2c6",
+      "title": "Introducing GPT‑6.3 Astra",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "snippet": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "pubDate": "Fri, 11 Dec 2026 19:00:00 GMT",
+      "sourceName": "OpenAI",
+      "sourceId": "openai-blog",
+      "lang": "en",
+      "category": "企业",
+      "creator": "",
+      "fetchedAt": "2026-12-12T09:12:56.373Z",
+      "tags": [
+        "大模型"
+      ]
+    },
+    {
+      "id": "bWl0LXRyOmh0dHBz",
+      "title": "Why dim software factories are the way forward",
+      "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "snippet": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly li",
+      "pubDate": "Fri, 11 Dec 2026 18:23:07 +0000",
+      "sourceName": "MIT Tech Review",
+      "sourceId": "mit-tr",
+      "lang": "en",
+      "category": "学术",
+      "creator": "Tariq Shaukat",
+      "fetchedAt": "2026-12-12T09:12:55.192Z",
+      "tags": [
+        "综合"
+      ]
+    },
     {
       "id": "dGVjaGNydW5jaC1h",
       "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
@@ -19,7 +147,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Tim De Chant",
-      "fetchedAt": "2026-12-11T17:44:31.380Z",
+      "fetchedAt": "2026-12-12T09:12:54.537Z",
       "tags": [
         "商业融资"
       ]
@@ -35,7 +163,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Rebecca Bellan",
-      "fetchedAt": "2026-12-11T17:44:31.380Z",
+      "fetchedAt": "2026-12-12T09:12:54.537Z",
       "tags": [
         "综合"
       ]
@@ -44,14 +172,14 @@
       "id": "dGVjaGNydW5jaC1h",
       "title": "Jensen Huang had another bad day in Congress",
       "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-      "snippet": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+      "snippet": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
       "pubDate": "Fri, 11 Dec 2026 15:59:27 +0000",
       "sourceName": "TechCrunch",
       "sourceId": "techcrunch-ai",
       "lang": "en",
       "category": "商业",
       "creator": "Russell Brandom",
-      "fetchedAt": "2026-12-11T17:44:31.380Z",
+      "fetchedAt": "2026-12-12T09:12:54.537Z",
       "tags": [
         "综合"
       ]
@@ -67,7 +195,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-11T17:44:31.763Z",
+      "fetchedAt": "2026-12-12T09:12:54.866Z",
       "tags": [
         "综合"
       ]
@@ -83,7 +211,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "henry",
-      "fetchedAt": "2026-12-11T17:44:24.964Z",
+      "fetchedAt": "2026-12-12T09:12:48.856Z",
       "tags": [
         "AI应用"
       ]
@@ -99,7 +227,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "十三",
-      "fetchedAt": "2026-12-11T17:44:24.964Z",
+      "fetchedAt": "2026-12-12T09:12:48.856Z",
       "tags": [
         "综合"
       ]
@@ -115,7 +243,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-11T17:44:31.052Z",
+      "fetchedAt": "2026-12-12T09:12:54.275Z",
       "tags": [
         "综合"
       ]
@@ -131,7 +259,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Thomas Macaulay",
-      "fetchedAt": "2026-12-11T17:44:32.109Z",
+      "fetchedAt": "2026-12-12T09:12:55.192Z",
       "tags": [
         "综合"
       ]
@@ -147,7 +275,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-11T17:44:31.052Z",
+      "fetchedAt": "2026-12-12T09:12:54.275Z",
       "tags": [
         "AI应用",
         "开源工具"
@@ -164,7 +292,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-11T17:44:31.763Z",
+      "fetchedAt": "2026-12-12T09:12:54.866Z",
       "tags": [
         "综合"
       ]
@@ -180,7 +308,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-11T17:44:31.763Z",
+      "fetchedAt": "2026-12-12T09:12:54.866Z",
       "tags": [
         "政策监管"
       ]
@@ -196,7 +324,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-11T17:44:31.052Z",
+      "fetchedAt": "2026-12-12T09:12:54.275Z",
       "tags": [
         "AI应用"
       ]
@@ -212,7 +340,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Asif Razzaq",
-      "fetchedAt": "2026-12-11T17:44:33.857Z",
+      "fetchedAt": "2026-12-12T09:12:56.687Z",
       "tags": [
         "大模型"
       ]
@@ -228,7 +356,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-11T17:44:31.052Z",
+      "fetchedAt": "2026-12-12T09:12:54.275Z",
       "tags": [
         "AI应用",
         "开源工具"
@@ -245,7 +373,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "衡宇",
-      "fetchedAt": "2026-12-11T17:44:24.964Z",
+      "fetchedAt": "2026-12-12T09:12:48.857Z",
       "tags": [
         "学术研究"
       ]
@@ -261,7 +389,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-11T17:44:31.052Z",
+      "fetchedAt": "2026-12-12T09:12:54.276Z",
       "tags": [
         "综合"
       ]
@@ -277,7 +405,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-11T17:44:31.052Z",
+      "fetchedAt": "2026-12-12T09:12:54.276Z",
       "tags": [
         "开源工具"
       ]
@@ -293,7 +421,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Amy Nordrum",
-      "fetchedAt": "2026-12-11T17:44:32.109Z",
+      "fetchedAt": "2026-12-12T09:12:55.192Z",
       "tags": [
         "综合"
       ]
@@ -309,7 +437,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Jessica Hamzelou",
-      "fetchedAt": "2026-12-11T17:44:32.109Z",
+      "fetchedAt": "2026-12-12T09:12:55.192Z",
       "tags": [
         "开源工具",
         "AI应用"
@@ -326,7 +454,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-11T17:44:31.763Z",
+      "fetchedAt": "2026-12-12T09:12:54.866Z",
       "tags": [
         "综合"
       ]
@@ -342,7 +470,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-11T17:44:31.052Z",
+      "fetchedAt": "2026-12-12T09:12:54.276Z",
       "tags": [
         "大模型"
       ]
@@ -358,7 +486,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-11T17:44:31.052Z",
+      "fetchedAt": "2026-12-12T09:12:54.276Z",
       "tags": [
         "综合"
       ]
@@ -374,7 +502,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "量子位的朋友们",
-      "fetchedAt": "2026-12-11T17:44:24.964Z",
+      "fetchedAt": "2026-12-12T09:12:48.857Z",
       "tags": [
         "综合"
       ]
@@ -390,7 +518,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "量子位的朋友们",
-      "fetchedAt": "2026-12-11T17:44:24.964Z",
+      "fetchedAt": "2026-12-12T09:12:48.857Z",
       "tags": [
         "政策监管",
         "AI应用"
@@ -407,7 +535,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Ivan Mehta",
-      "fetchedAt": "2026-12-11T17:44:31.380Z",
+      "fetchedAt": "2026-12-12T09:12:54.537Z",
       "tags": [
         "AI应用"
       ]
@@ -423,7 +551,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-11T17:44:31.052Z",
+      "fetchedAt": "2026-12-12T09:12:54.276Z",
       "tags": [
         "AI应用"
       ]
@@ -439,7 +567,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-11T17:44:31.052Z",
+      "fetchedAt": "2026-12-12T09:12:54.276Z",
       "tags": [
         "大模型"
       ]
@@ -455,7 +583,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-11T17:44:31.052Z",
+      "fetchedAt": "2026-12-12T09:12:54.276Z",
       "tags": [
         "商业融资"
       ]
@@ -471,7 +599,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "henry",
-      "fetchedAt": "2026-12-11T17:44:24.964Z",
+      "fetchedAt": "2026-12-12T09:12:48.857Z",
       "tags": [
         "综合"
       ]
@@ -487,7 +615,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-11T17:44:31.052Z",
+      "fetchedAt": "2026-12-12T09:12:54.276Z",
       "tags": [
         "AI应用"
       ]
@@ -503,7 +631,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Asif Razzaq",
-      "fetchedAt": "2026-12-11T17:44:33.857Z",
+      "fetchedAt": "2026-12-12T09:12:56.687Z",
       "tags": [
         "AI应用"
       ]
@@ -519,7 +647,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-11T17:44:31.052Z",
+      "fetchedAt": "2026-12-12T09:12:54.276Z",
       "tags": [
         "商业融资"
       ]
@@ -535,7 +663,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-11T17:44:31.052Z",
+      "fetchedAt": "2026-12-12T09:12:54.276Z",
       "tags": [
         "AI应用"
       ]
@@ -551,7 +679,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-11T17:44:31.052Z",
+      "fetchedAt": "2026-12-12T09:12:54.276Z",
       "tags": [
         "AI应用",
         "商业融资"
@@ -568,7 +696,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "Jay",
-      "fetchedAt": "2026-12-11T17:44:24.964Z",
+      "fetchedAt": "2026-12-12T09:12:48.857Z",
       "tags": [
         "大模型"
       ]
@@ -584,7 +712,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "量子位的朋友们",
-      "fetchedAt": "2026-12-11T17:44:24.964Z",
+      "fetchedAt": "2026-12-12T09:12:48.857Z",
       "tags": [
         "综合"
       ]
@@ -600,7 +728,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-11T17:44:31.052Z",
+      "fetchedAt": "2026-12-12T09:12:54.276Z",
       "tags": [
         "学术研究",
         "商业融资"
@@ -617,7 +745,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-11T17:44:31.052Z",
+      "fetchedAt": "2026-12-12T09:12:54.276Z",
       "tags": [
         "综合"
       ]
@@ -633,7 +761,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "杰西卡",
-      "fetchedAt": "2026-12-11T17:44:24.964Z",
+      "fetchedAt": "2026-12-12T09:12:48.857Z",
       "tags": [
         "综合"
       ]
@@ -649,7 +777,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "梦瑶",
-      "fetchedAt": "2026-12-11T17:44:24.964Z",
+      "fetchedAt": "2026-12-12T09:12:48.857Z",
       "tags": [
         "综合"
       ]
@@ -665,7 +793,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-11T17:44:31.052Z",
+      "fetchedAt": "2026-12-12T09:12:54.276Z",
       "tags": [
         "商业融资"
       ]
@@ -674,146 +802,16 @@
       "id": "dGVjaGNydW5jaC1h",
       "title": "Nvidia’s stock gives back its Huang bump entirely",
       "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-      "snippet": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came wit",
+      "snippet": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came",
       "pubDate": "Fri, 11 Dec 2026 00:55:42 +0000",
       "sourceName": "TechCrunch",
       "sourceId": "techcrunch-ai",
       "lang": "en",
       "category": "商业",
       "creator": "Connie Loizos",
-      "fetchedAt": "2026-12-11T17:44:31.380Z",
+      "fetchedAt": "2026-12-12T09:12:54.537Z",
       "tags": [
         "综合"
-      ]
-    },
-    {
-      "id": "b3BlbmFpLWJsb2c6",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "snippet": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes",
-      "pubDate": "Fri, 11 Dec 2026 00:00:00 GMT",
-      "sourceName": "OpenAI",
-      "sourceId": "openai-blog",
-      "lang": "en",
-      "category": "企业",
-      "creator": "",
-      "fetchedAt": "2026-12-11T17:44:33.415Z",
-      "tags": [
-        "大模型"
-      ]
-    },
-    {
-      "id": "dGhldmVyZ2UtYWk6",
-      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "snippet": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launc",
-      "pubDate": "2026-12-10T21:59:56.000Z",
-      "sourceName": "The Verge",
-      "sourceId": "theverge-ai",
-      "lang": "en",
-      "category": "科技",
-      "creator": "",
-      "fetchedAt": "2026-12-11T17:44:31.763Z",
-      "tags": [
-        "大模型",
-        "AI应用"
-      ]
-    },
-    {
-      "id": "dGhldmVyZ2UtYWk6",
-      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "snippet": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a cl",
-      "pubDate": "2026-12-10T21:28:16.000Z",
-      "sourceName": "The Verge",
-      "sourceId": "theverge-ai",
-      "lang": "en",
-      "category": "科技",
-      "creator": "",
-      "fetchedAt": "2026-12-11T17:44:31.763Z",
-      "tags": [
-        "政策监管"
-      ]
-    },
-    {
-      "id": "dGVjaGNydW5jaC1h",
-      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-      "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "snippet": "The embattled Nvidia CEO testified in Congress for the third time this month.",
-      "pubDate": "Thu, 10 Dec 2026 21:20:03 +0000",
-      "sourceName": "TechCrunch",
-      "sourceId": "techcrunch-ai",
-      "lang": "en",
-      "category": "商业",
-      "creator": "Amanda Silberling",
-      "fetchedAt": "2026-12-11T17:44:31.380Z",
-      "tags": [
-        "综合"
-      ]
-    },
-    {
-      "id": "dGVjaGNydW5jaC1h",
-      "title": "Google engineer resigns over ‘reckless pace of AI development’",
-      "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "snippet": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless",
-      "pubDate": "Thu, 10 Dec 2026 21:14:59 +0000",
-      "sourceName": "TechCrunch",
-      "sourceId": "techcrunch-ai",
-      "lang": "en",
-      "category": "商业",
-      "creator": "Rebecca Bellan",
-      "fetchedAt": "2026-12-11T17:44:31.380Z",
-      "tags": [
-        "综合"
-      ]
-    },
-    {
-      "id": "YXJzdGVjaG5pY2Et",
-      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-      "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-      "snippet": "Panos Panay hints at smart glasses and various form factors.",
-      "pubDate": "Thu, 10 Dec 2026 19:48:22 +0000",
-      "sourceName": "Ars Technica",
-      "sourceId": "arstechnica-ai",
-      "lang": "en",
-      "category": "科技",
-      "creator": "\n                    Scharon Harding\n                ",
-      "fetchedAt": "2026-12-11T17:44:32.936Z",
-      "tags": [
-        "AI应用"
-      ]
-    },
-    {
-      "id": "dGhldmVyZ2UtYWk6",
-      "title": "Google’s new Gemini transcription models are built right into the app",
-      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "snippet": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Ge",
-      "pubDate": "2026-12-10T19:29:32.000Z",
-      "sourceName": "The Verge",
-      "sourceId": "theverge-ai",
-      "lang": "en",
-      "category": "科技",
-      "creator": "",
-      "fetchedAt": "2026-12-11T17:44:31.763Z",
-      "tags": [
-        "AI应用",
-        "大模型"
-      ]
-    },
-    {
-      "id": "dGVjaGNydW5jaC1h",
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "snippet": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-      "pubDate": "Thu, 10 Dec 2026 18:49:39 +0000",
-      "sourceName": "TechCrunch",
-      "sourceId": "techcrunch-ai",
-      "lang": "en",
-      "category": "商业",
-      "creator": "Aisha Malik",
-      "fetchedAt": "2026-12-11T17:44:31.380Z",
-      "tags": [
-        "大模型"
       ]
     }
   ]
