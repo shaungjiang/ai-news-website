@@ -1,13 +1,109 @@
 {
-  "generatedAt": "2026-12-19T16:46:51.992Z",
+  "generatedAt": "2026-12-19T21:05:52.460Z",
   "stats": {
     "total": 115,
     "shown": 50,
     "chinese": 29,
     "english": 86,
-    "today": 8
+    "today": 18
   },
   "articles": [
+    {
+      "id": "dGVjaGNydW5jaC1h",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "snippet": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his col",
+      "pubDate": "Sat, 19 Dec 2026 20:43:28 +0000",
+      "sourceName": "TechCrunch",
+      "sourceId": "techcrunch-ai",
+      "lang": "en",
+      "category": "商业",
+      "creator": "Anthony Ha",
+      "fetchedAt": "2026-12-19T20:57:02.810Z",
+      "tags": [
+        "AI应用"
+      ]
+    },
+    {
+      "id": "dGVjaGNydW5jaC1h",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "snippet": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "pubDate": "Sat, 19 Dec 2026 20:05:57 +0000",
+      "sourceName": "TechCrunch",
+      "sourceId": "techcrunch-ai",
+      "lang": "en",
+      "category": "商业",
+      "creator": "Anthony Ha",
+      "fetchedAt": "2026-12-19T20:57:02.810Z",
+      "tags": [
+        "AI应用"
+      ]
+    },
+    {
+      "id": "bWFya3RlY2hwb3N0",
+      "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
+      "link": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
+      "snippet": "A complete guide to mixture of experts (MoE). Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1.1T parameters per",
+      "pubDate": "Sat, 19 Dec 2026 19:11:05 +0000",
+      "sourceName": "MarkTechPost",
+      "sourceId": "marktechpost",
+      "lang": "en",
+      "category": "学术",
+      "creator": "Asif Razzaq",
+      "fetchedAt": "2026-12-19T20:57:04.818Z",
+      "tags": [
+        "综合"
+      ]
+    },
+    {
+      "id": "bWFya3RlY2hwb3N0",
+      "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
+      "link": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
+      "snippet": "Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn det",
+      "pubDate": "Sat, 19 Dec 2026 18:34:00 +0000",
+      "sourceName": "MarkTechPost",
+      "sourceId": "marktechpost",
+      "lang": "en",
+      "category": "学术",
+      "creator": "Asif Razzaq",
+      "fetchedAt": "2026-12-19T20:57:04.818Z",
+      "tags": [
+        "AI应用"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+      "link": "https://www.qbitai.com/2026/12/518011.html",
+      "snippet": "想成为死前发财的游戏界梵高。",
+      "pubDate": "Sat, 19 Dec 2026 15:59:08 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "Jay",
+      "fetchedAt": "2026-12-19T20:56:58.211Z",
+      "tags": [
+        "综合"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+      "link": "https://www.qbitai.com/2026/12/518009.html",
+      "snippet": "没拍到的东西，也能被AI猜出来了！",
+      "pubDate": "Sat, 19 Dec 2026 15:56:44 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "Jay",
+      "fetchedAt": "2026-12-19T20:56:58.211Z",
+      "tags": [
+        "大模型"
+      ]
+    },
     {
       "id": "dGhldmVyZ2UtYWk6",
       "title": "The year AI got better, and the backlash got worse",
@@ -19,7 +115,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-19T16:38:02.522Z",
+      "fetchedAt": "2026-12-19T20:57:03.083Z",
       "tags": [
         "综合"
       ]
@@ -35,7 +131,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-19T16:38:02.522Z",
+      "fetchedAt": "2026-12-19T20:57:03.083Z",
       "tags": [
         "综合"
       ]
@@ -51,7 +147,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-19T16:38:01.952Z",
+      "fetchedAt": "2026-12-19T20:57:02.543Z",
       "tags": [
         "综合"
       ]
@@ -67,7 +163,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-19T16:38:02.522Z",
+      "fetchedAt": "2026-12-19T20:57:03.083Z",
       "tags": [
         "综合"
       ]
@@ -83,9 +179,25 @@
       "lang": "en",
       "category": "学术",
       "creator": "Asif Razzaq",
-      "fetchedAt": "2026-12-19T16:38:04.522Z",
+      "fetchedAt": "2026-12-19T20:57:04.818Z",
       "tags": [
         "AI应用"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+      "link": "https://www.qbitai.com/2026/12/517999.html",
+      "snippet": "",
+      "pubDate": "Sat, 19 Dec 2026 07:39:59 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "程浅",
+      "fetchedAt": "2026-12-19T20:56:58.211Z",
+      "tags": [
+        "综合"
       ]
     },
     {
@@ -99,7 +211,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-19T16:38:01.952Z",
+      "fetchedAt": "2026-12-19T20:57:02.543Z",
       "tags": [
         "AI应用"
       ]
@@ -115,7 +227,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-19T16:38:01.952Z",
+      "fetchedAt": "2026-12-19T20:57:02.543Z",
       "tags": [
         "AI应用"
       ]
@@ -131,9 +243,57 @@
       "lang": "en",
       "category": "学术",
       "creator": "Asif Razzaq",
-      "fetchedAt": "2026-12-19T16:38:04.522Z",
+      "fetchedAt": "2026-12-19T20:57:04.818Z",
       "tags": [
         "AI应用"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
+      "link": "https://www.qbitai.com/2026/12/517993.html",
+      "snippet": "从预测结构到设计功能，生命科学迎来关键跃迁",
+      "pubDate": "Sat, 19 Dec 2026 00:48:24 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "一水",
+      "fetchedAt": "2026-12-19T20:56:58.211Z",
+      "tags": [
+        "综合"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+      "link": "https://www.qbitai.com/2026/12/517995.html",
+      "snippet": "未来数学论文的价值更多体现在叙事上",
+      "pubDate": "Sat, 19 Dec 2026 00:44:48 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "Jay",
+      "fetchedAt": "2026-12-19T20:56:58.211Z",
+      "tags": [
+        "学术研究"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+      "link": "https://www.qbitai.com/2026/12/517989.html",
+      "snippet": "编程成本暴降30%",
+      "pubDate": "Sat, 19 Dec 2026 00:38:55 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "Jay",
+      "fetchedAt": "2026-12-19T20:56:58.211Z",
+      "tags": [
+        "大模型"
       ]
     },
     {
@@ -147,7 +307,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Julie Bort",
-      "fetchedAt": "2026-12-19T16:38:02.252Z",
+      "fetchedAt": "2026-12-19T20:57:02.810Z",
       "tags": [
         "综合"
       ]
@@ -163,7 +323,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-19T16:38:02.522Z",
+      "fetchedAt": "2026-12-19T20:57:03.083Z",
       "tags": [
         "大模型",
         "AI应用"
@@ -180,7 +340,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-19T16:38:02.522Z",
+      "fetchedAt": "2026-12-19T20:57:03.083Z",
       "tags": [
         "商业融资"
       ]
@@ -196,7 +356,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Sarah Perez",
-      "fetchedAt": "2026-12-19T16:38:02.252Z",
+      "fetchedAt": "2026-12-19T20:57:02.810Z",
       "tags": [
         "AI应用"
       ]
@@ -212,7 +372,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "\n                    Cyrus Farivar\n                ",
-      "fetchedAt": "2026-12-19T16:38:03.726Z",
+      "fetchedAt": "2026-12-19T20:57:04.035Z",
       "tags": [
         "大模型"
       ]
@@ -228,7 +388,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Rebecca Bellan",
-      "fetchedAt": "2026-12-19T16:38:02.252Z",
+      "fetchedAt": "2026-12-19T20:57:02.810Z",
       "tags": [
         "政策监管"
       ]
@@ -244,7 +404,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "\n                    Jeremy Hsu\n                ",
-      "fetchedAt": "2026-12-19T16:38:03.726Z",
+      "fetchedAt": "2026-12-19T20:57:04.035Z",
       "tags": [
         "综合"
       ]
@@ -260,7 +420,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "\n                    Emily Mullin, Wired.com\n                ",
-      "fetchedAt": "2026-12-19T16:38:03.726Z",
+      "fetchedAt": "2026-12-19T20:57:04.035Z",
       "tags": [
         "大模型"
       ]
@@ -276,7 +436,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "\n                    Ryan Whitwam\n                ",
-      "fetchedAt": "2026-12-19T16:38:03.726Z",
+      "fetchedAt": "2026-12-19T20:57:04.035Z",
       "tags": [
         "大模型"
       ]
@@ -292,7 +452,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Ivan Mehta",
-      "fetchedAt": "2026-12-19T16:38:02.252Z",
+      "fetchedAt": "2026-12-19T20:57:02.810Z",
       "tags": [
         "大模型"
       ]
@@ -308,7 +468,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Asif Razzaq",
-      "fetchedAt": "2026-12-19T16:38:04.522Z",
+      "fetchedAt": "2026-12-19T20:57:04.818Z",
       "tags": [
         "AI应用"
       ]
@@ -324,7 +484,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "量子位的朋友们",
-      "fetchedAt": "2026-12-19T16:37:58.082Z",
+      "fetchedAt": "2026-12-19T20:56:58.211Z",
       "tags": [
         "商业融资"
       ]
@@ -340,7 +500,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "Jay",
-      "fetchedAt": "2026-12-19T16:37:58.083Z",
+      "fetchedAt": "2026-12-19T20:56:58.211Z",
       "tags": [
         "AI应用"
       ]
@@ -356,7 +516,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Thomas Macaulay",
-      "fetchedAt": "2026-12-19T16:38:02.831Z",
+      "fetchedAt": "2026-12-19T20:57:03.358Z",
       "tags": [
         "综合"
       ]
@@ -372,7 +532,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-19T16:38:02.522Z",
+      "fetchedAt": "2026-12-19T20:57:03.083Z",
       "tags": [
         "大模型"
       ]
@@ -388,7 +548,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Michal Sutter",
-      "fetchedAt": "2026-12-19T16:38:04.522Z",
+      "fetchedAt": "2026-12-19T20:57:04.818Z",
       "tags": [
         "综合"
       ]
@@ -404,7 +564,7 @@
       "lang": "en",
       "category": "企业",
       "creator": "",
-      "fetchedAt": "2026-12-19T16:38:04.169Z",
+      "fetchedAt": "2026-12-19T20:57:04.476Z",
       "tags": [
         "学术研究"
       ]
@@ -420,7 +580,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-19T16:38:01.952Z",
+      "fetchedAt": "2026-12-19T20:57:02.543Z",
       "tags": [
         "综合"
       ]
@@ -436,7 +596,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-19T16:38:01.952Z",
+      "fetchedAt": "2026-12-19T20:57:02.543Z",
       "tags": [
         "AI应用"
       ]
@@ -452,7 +612,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Jessica Hamzelou",
-      "fetchedAt": "2026-12-19T16:38:02.831Z",
+      "fetchedAt": "2026-12-19T20:57:03.358Z",
       "tags": [
         "学术研究"
       ]
@@ -468,7 +628,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "James Temple",
-      "fetchedAt": "2026-12-19T16:38:02.831Z",
+      "fetchedAt": "2026-12-19T20:57:03.358Z",
       "tags": [
         "综合"
       ]
@@ -484,7 +644,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "衡宇",
-      "fetchedAt": "2026-12-19T16:37:58.083Z",
+      "fetchedAt": "2026-12-19T20:56:58.211Z",
       "tags": [
         "商业融资"
       ]
@@ -500,7 +660,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "程浅",
-      "fetchedAt": "2026-12-19T16:37:58.083Z",
+      "fetchedAt": "2026-12-19T20:56:58.211Z",
       "tags": [
         "综合"
       ]
@@ -516,23 +676,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-19T16:38:01.952Z",
-      "tags": [
-        "综合"
-      ]
-    },
-    {
-      "id": "cWJpdGFpOmh0dHBz",
-      "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
-      "link": "https://www.qbitai.com/2026/12/517864.html",
-      "snippet": "还是算力的问题",
-      "pubDate": "Fri, 18 Dec 2026 09:32:41 +0000",
-      "sourceName": "量子位",
-      "sourceId": "qbitai",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "听雨",
-      "fetchedAt": "2026-12-19T16:37:58.083Z",
+      "fetchedAt": "2026-12-19T20:57:02.543Z",
       "tags": [
         "综合"
       ]
@@ -548,7 +692,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-19T16:38:01.952Z",
+      "fetchedAt": "2026-12-19T20:57:02.543Z",
       "tags": [
         "商业融资"
       ]
@@ -564,7 +708,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-19T16:38:01.952Z",
+      "fetchedAt": "2026-12-19T20:57:02.543Z",
       "tags": [
         "综合"
       ]
@@ -580,7 +724,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Asif Razzaq",
-      "fetchedAt": "2026-12-19T16:38:04.522Z",
+      "fetchedAt": "2026-12-19T20:57:04.818Z",
       "tags": [
         "AI应用"
       ]
@@ -596,7 +740,7 @@
       "lang": "en",
       "category": "企业",
       "creator": "",
-      "fetchedAt": "2026-12-19T16:38:04.169Z",
+      "fetchedAt": "2026-12-19T20:57:04.476Z",
       "tags": [
         "大模型"
       ]
@@ -612,7 +756,7 @@
       "lang": "en",
       "category": "企业",
       "creator": "",
-      "fetchedAt": "2026-12-19T16:38:04.169Z",
+      "fetchedAt": "2026-12-19T20:57:04.476Z",
       "tags": [
         "大模型",
         "开源工具"
@@ -629,7 +773,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-19T16:38:01.952Z",
+      "fetchedAt": "2026-12-19T20:57:02.543Z",
       "tags": [
         "综合"
       ]
@@ -645,7 +789,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-19T16:38:01.952Z",
+      "fetchedAt": "2026-12-19T20:57:02.543Z",
       "tags": [
         "综合"
       ]
@@ -661,153 +805,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "",
-      "fetchedAt": "2026-12-19T16:38:01.952Z",
-      "tags": [
-        "综合"
-      ]
-    },
-    {
-      "id": "bWFya3RlY2hwb3N0",
-      "title": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises",
-      "link": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
-      "snippet": "CopilotKit released OpenBot, an open-source agent workspace where every Bot gets its own sandboxed computer. Teams can self-host it on Kubernetes, bri",
-      "pubDate": "Fri, 18 Dec 2026 02:26:21 +0000",
-      "sourceName": "MarkTechPost",
-      "sourceId": "marktechpost",
-      "lang": "en",
-      "category": "学术",
-      "creator": "Asif Razzaq",
-      "fetchedAt": "2026-12-19T16:38:04.522Z",
-      "tags": [
-        "AI应用"
-      ]
-    },
-    {
-      "id": "dGhldmVyZ2UtYWk6",
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "snippet": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious examp",
-      "pubDate": "2026-12-18T02:01:55.000Z",
-      "sourceName": "The Verge",
-      "sourceId": "theverge-ai",
-      "lang": "en",
-      "category": "科技",
-      "creator": "",
-      "fetchedAt": "2026-12-19T16:38:02.522Z",
-      "tags": [
-        "政策监管"
-      ]
-    },
-    {
-      "id": "dGVjaGNydW5jaC1h",
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "snippet": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-      "pubDate": "Fri, 18 Dec 2026 01:32:25 +0000",
-      "sourceName": "TechCrunch",
-      "sourceId": "techcrunch-ai",
-      "lang": "en",
-      "category": "商业",
-      "creator": "Connie Loizos",
-      "fetchedAt": "2026-12-19T16:38:02.252Z",
-      "tags": [
-        "AI应用"
-      ]
-    },
-    {
-      "id": "dGVjaGNydW5jaC1h",
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "snippet": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-      "pubDate": "Fri, 18 Dec 2026 01:02:00 +0000",
-      "sourceName": "TechCrunch",
-      "sourceId": "techcrunch-ai",
-      "lang": "en",
-      "category": "商业",
-      "creator": "Jagmeet Singh",
-      "fetchedAt": "2026-12-19T16:38:02.252Z",
-      "tags": [
-        "AI应用"
-      ]
-    },
-    {
-      "id": "cWJpdGFpOmh0dHBz",
-      "title": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
-      "link": "https://www.qbitai.com/2026/12/517852.html",
-      "snippet": "还能兼容92号汽油",
-      "pubDate": "Fri, 18 Dec 2026 00:55:23 +0000",
-      "sourceName": "量子位",
-      "sourceId": "qbitai",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "杰西卡",
-      "fetchedAt": "2026-12-19T16:37:58.083Z",
-      "tags": [
-        "开源工具"
-      ]
-    },
-    {
-      "id": "b3BlbmFpLWJsb2c6",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "snippet": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "pubDate": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "sourceName": "OpenAI",
-      "sourceId": "openai-blog",
-      "lang": "en",
-      "category": "企业",
-      "creator": "",
-      "fetchedAt": "2026-12-19T16:38:04.169Z",
-      "tags": [
-        "大模型",
-        "学术研究"
-      ]
-    },
-    {
-      "id": "b3BlbmFpLWJsb2c6",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "link": "https://openai.com/business/customer-stories/qodo",
-      "snippet": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "pubDate": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "sourceName": "OpenAI",
-      "sourceId": "openai-blog",
-      "lang": "en",
-      "category": "企业",
-      "creator": "",
-      "fetchedAt": "2026-12-19T16:38:04.169Z",
-      "tags": [
-        "大模型"
-      ]
-    },
-    {
-      "id": "b3BlbmFpLWJsb2c6",
-      "title": "Market beyond your means",
-      "link": "https://openai.com/index/market-beyond-your-means",
-      "snippet": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "pubDate": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "sourceName": "OpenAI",
-      "sourceId": "openai-blog",
-      "lang": "en",
-      "category": "企业",
-      "creator": "",
-      "fetchedAt": "2026-12-19T16:38:04.169Z",
-      "tags": [
-        "大模型",
-        "学术研究"
-      ]
-    },
-    {
-      "id": "b3BlbmFpLWJsb2c6",
-      "title": "From better models to faster inference with Etched",
-      "link": "https://openai.com/index/faster-inference-with-etched",
-      "snippet": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceil",
-      "pubDate": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "sourceName": "OpenAI",
-      "sourceId": "openai-blog",
-      "lang": "en",
-      "category": "企业",
-      "creator": "",
-      "fetchedAt": "2026-12-19T16:38:04.169Z",
+      "fetchedAt": "2026-12-19T20:57:02.543Z",
       "tags": [
         "综合"
       ]
