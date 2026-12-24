@@ -1,13 +1,29 @@
 {
-  "generatedAt": "2026-12-23T22:48:37.361Z",
+  "generatedAt": "2026-12-24T05:20:44.703Z",
   "stats": {
-    "total": 103,
+    "total": 93,
     "shown": 50,
-    "chinese": 20,
+    "chinese": 10,
     "english": 83,
-    "today": 31
+    "today": 1
   },
   "articles": [
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
+      "link": "https://www.qbitai.com/2026/12/519077.html",
+      "snippet": "通用AI的工业化改造",
+      "pubDate": "Thu, 24 Dec 2026 04:05:53 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "克雷西",
+      "fetchedAt": "2026-12-24T05:11:45.265Z",
+      "tags": [
+        "综合"
+      ]
+    },
     {
       "id": "dGVjaGNydW5jaC1h",
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -19,7 +35,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Amanda Silberling",
-      "fetchedAt": "2026-12-23T22:38:54.534Z",
+      "fetchedAt": "2026-12-24T05:11:55.089Z",
       "tags": [
         "政策监管"
       ]
@@ -35,7 +51,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Tim Fernholz",
-      "fetchedAt": "2026-12-23T22:38:54.534Z",
+      "fetchedAt": "2026-12-24T05:11:55.089Z",
       "tags": [
         "综合"
       ]
@@ -51,9 +67,25 @@
       "lang": "en",
       "category": "科技",
       "creator": "\n                    Nate Anderson\n                ",
-      "fetchedAt": "2026-12-23T22:38:55.817Z",
+      "fetchedAt": "2026-12-24T05:11:56.305Z",
       "tags": [
         "综合"
+      ]
+    },
+    {
+      "id": "dGVjaGNydW5jaC1h",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "snippet": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "pubDate": "Wed, 23 Dec 2026 18:12:10 +0000",
+      "sourceName": "TechCrunch",
+      "sourceId": "techcrunch-ai",
+      "lang": "en",
+      "category": "商业",
+      "creator": "Zack Whittaker",
+      "fetchedAt": "2026-12-24T05:11:55.089Z",
+      "tags": [
+        "政策监管"
       ]
     },
     {
@@ -67,7 +99,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "\n                    Ashley Belanger\n                ",
-      "fetchedAt": "2026-12-23T22:38:55.817Z",
+      "fetchedAt": "2026-12-24T05:11:56.305Z",
       "tags": [
         "AI应用"
       ]
@@ -83,7 +115,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Casey Crownhart",
-      "fetchedAt": "2026-12-23T22:38:55.177Z",
+      "fetchedAt": "2026-12-24T05:11:55.651Z",
       "tags": [
         "综合"
       ]
@@ -99,7 +131,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "James O'Donnell",
-      "fetchedAt": "2026-12-23T22:38:55.177Z",
+      "fetchedAt": "2026-12-24T05:11:55.651Z",
       "tags": [
         "综合"
       ]
@@ -115,7 +147,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Lillian Perlmutter, James O'Donnell",
-      "fetchedAt": "2026-12-23T22:38:55.177Z",
+      "fetchedAt": "2026-12-24T05:11:55.651Z",
       "tags": [
         "综合"
       ]
@@ -131,7 +163,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Sarah Perez",
-      "fetchedAt": "2026-12-23T22:38:54.534Z",
+      "fetchedAt": "2026-12-24T05:11:55.089Z",
       "tags": [
         "开源工具"
       ]
@@ -147,7 +179,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-23T22:38:54.876Z",
+      "fetchedAt": "2026-12-24T05:11:55.388Z",
       "tags": [
         "学术研究"
       ]
@@ -163,7 +195,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "\n                    John Timmer\n                ",
-      "fetchedAt": "2026-12-23T22:38:55.817Z",
+      "fetchedAt": "2026-12-24T05:11:56.305Z",
       "tags": [
         "政策监管"
       ]
@@ -179,9 +211,25 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-23T22:38:54.876Z",
+      "fetchedAt": "2026-12-24T05:11:55.388Z",
       "tags": [
         "大模型"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+      "link": "https://www.qbitai.com/2026/12/519073.html",
+      "snippet": "从数据基座到统一训练，让具身模型更快跑起来",
+      "pubDate": "Wed, 23 Dec 2026 14:10:35 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "听雨",
+      "fetchedAt": "2026-12-24T05:11:45.265Z",
+      "tags": [
+        "AI应用"
       ]
     },
     {
@@ -195,7 +243,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-23T22:38:54.876Z",
+      "fetchedAt": "2026-12-24T05:11:55.388Z",
       "tags": [
         "AI应用"
       ]
@@ -211,7 +259,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Thomas Macaulay",
-      "fetchedAt": "2026-12-23T22:38:55.177Z",
+      "fetchedAt": "2026-12-24T05:11:55.651Z",
       "tags": [
         "综合"
       ]
@@ -227,7 +275,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-23T22:38:54.876Z",
+      "fetchedAt": "2026-12-24T05:11:55.388Z",
       "tags": [
         "政策监管"
       ]
@@ -243,7 +291,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-23T22:38:54.877Z",
+      "fetchedAt": "2026-12-24T05:11:55.388Z",
       "tags": [
         "AI应用"
       ]
@@ -259,7 +307,23 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-23T22:38:54.877Z",
+      "fetchedAt": "2026-12-24T05:11:55.388Z",
+      "tags": [
+        "AI应用"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+      "link": "https://www.qbitai.com/2026/12/519067.html",
+      "snippet": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
+      "pubDate": "Wed, 23 Dec 2026 10:32:35 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "量子位的朋友们",
+      "fetchedAt": "2026-12-24T05:11:45.265Z",
       "tags": [
         "AI应用"
       ]
@@ -275,221 +339,121 @@
       "lang": "en",
       "category": "学术",
       "creator": "Jonathan O'Callaghan",
-      "fetchedAt": "2026-12-23T22:38:55.177Z",
+      "fetchedAt": "2026-12-24T05:11:55.651Z",
       "tags": [
         "综合"
       ]
     },
     {
-      "id": "bGVpcGhvbmU6aHR0",
-      "title": "火山引擎 FORCE 观察：从好莱坞片场到中国农场，AI 落地的几笔经济账",
-      "link": "https://www.leiphone.com/category/industrynews/0x00iT69rM6gUiTf.html",
-      "snippet": "这两天，2026 火山引擎 FORCE 原动力大会上，火山引擎披露了一组数据，2026 年，平台上年消耗超过万亿 Token 的企业已超过 500 家，是上一年的 5 倍。 为什么要用万亿 Token 来衡量企业 AI 的落地程度？ 在会后的群访中，火山引擎总裁谭待解释，单看 Token 消耗总量，",
-      "pubDate": "Wed, 23 Dec 2026 17:56:00 +0800",
-      "sourceName": "雷锋网",
-      "sourceId": "leiphone",
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
+      "link": "https://www.qbitai.com/2026/12/519046.html",
+      "snippet": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+      "pubDate": "Wed, 23 Dec 2026 06:35:16 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
       "lang": "zh",
       "category": "综合",
-      "creator": "",
-      "fetchedAt": "2026-12-23T22:38:54.249Z",
+      "creator": "思邈",
+      "fetchedAt": "2026-12-24T05:11:45.265Z",
       "tags": [
         "AI应用"
       ]
     },
     {
-      "id": "bGVpcGhvbmU6aHR0",
-      "title": "雪中送炭！京东宣布向追觅注资，俞浩：感谢东哥；3C跨境大卖被曝裁员，涉及研发营销等多个部门；小红书被曝即将上线众筹功能丨雷峰早报",
-      "link": "https://www.leiphone.com/category/zaobao/uJG3G51FekyGhwXa.html",
-      "snippet": "要闻提示      1.雪中送炭！京东宣布向追觅注资，俞浩感谢刘强东：不辜负每一份信任 2.3C跨境大卖被曝裁员，涉及营销研发等多个部门！刚入职校招生也收到通知 3.小红书被曝即将上线众筹功能！首期招募科技硬件、独立游戏项目 4.微博CEO王高飞：Claude这家公司真是太坏了！ 5.董明珠透露自己",
-      "pubDate": "Wed, 23 Dec 2026 17:37:00 +0800",
-      "sourceName": "雷锋网",
-      "sourceId": "leiphone",
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
+      "link": "https://www.qbitai.com/2026/12/519021.html",
+      "snippet": "李开复2027最新AI认知分享。",
+      "pubDate": "Wed, 23 Dec 2026 05:52:33 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
       "lang": "zh",
       "category": "综合",
-      "creator": "",
-      "fetchedAt": "2026-12-23T22:38:54.249Z",
-      "tags": [
-        "大模型"
-      ]
-    },
-    {
-      "id": "bGVpcGhvbmU6aHR0",
-      "title": "盘点2026年国产大模型十大进展：月更迭代 加速创新",
-      "link": "https://www.leiphone.com/category/industrynews/DcelyTf7XUpk9XFl.html",
-      "snippet": "2026年，人工智能技术加速演进，大模型正从知识问答走向复杂推理、多模态理解和智能体执行。从年初到年末，国产大模型产品几乎月月更新，技术创新不断涌现，模型能力和应用边界持续拓展。   这一年，阿里巴巴（千问）、百度（文心）、字节跳动（豆包）、腾讯（混元）、小米（MiMo）等科技大厂，以及深度求索（D",
-      "pubDate": "Wed, 23 Dec 2026 17:26:00 +0800",
-      "sourceName": "雷锋网",
-      "sourceId": "leiphone",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "",
-      "fetchedAt": "2026-12-23T22:38:54.249Z",
-      "tags": [
-        "AI应用",
-        "大模型"
-      ]
-    },
-    {
-      "id": "bGVpcGhvbmU6aHR0",
-      "title": "独家丨港理港科硕博团队创业智能骨盆带，完成天使及天使+轮",
-      "link": "https://www.leiphone.com/category/weiwu/llK5AuC4svdpzsXQ.html",
-      "snippet": "MOMEWELL 获李泽湘、松禾投资，首款骨盆带将亮相 CES。  作者丨黄艳冰  编辑丨姚单          雷峰网·鲸犀独家获悉，可穿戴运动康复硬件公司 MOMEWELL 已先后完成天使轮及天使+轮融资，分别由清水湾基金和松禾资本投资。其首款产品即将正式上市，并计划于 2027 年 1 月 C",
-      "pubDate": "Wed, 23 Dec 2026 17:19:00 +0800",
-      "sourceName": "雷锋网",
-      "sourceId": "leiphone",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "",
-      "fetchedAt": "2026-12-23T22:38:54.249Z",
-      "tags": [
-        "商业融资",
-        "AI应用"
-      ]
-    },
-    {
-      "id": "bGVpcGhvbmU6aHR0",
-      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
-      "link": "https://www.leiphone.com/category/industrynews/SnglVzdmhInusNy0.html",
-      "snippet": "12 月 21 日，OpenAI 发布 GPT-Ada，从芯片设计到整机建模，前沿大模型正加速走向工业研发。随着 AI 自主设计能力不断增强，如何快速、准确地验证设计方案在真实物理环境中的表现，正成为工业 AI 发展的关键命题。 早在 2024 年，TensorWorld 物原科技创始团队在行业共识",
-      "pubDate": "Wed, 23 Dec 2026 15:49:00 +0800",
-      "sourceName": "雷锋网",
-      "sourceId": "leiphone",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "",
-      "fetchedAt": "2026-12-23T22:38:54.249Z",
-      "tags": [
-        "大模型",
-        "AI应用"
-      ]
-    },
-    {
-      "id": "bGVpcGhvbmU6aHR0",
-      "title": "迈特芯余浩：端侧跑大模型，主控芯片还缺什么？| GAIR 2026",
-      "link": "https://www.leiphone.com/category/chips/XBd5WjGJVnw7KWyG.html",
-      "snippet": "2026年12月18日，由雷峰网、AI科技评论主办的「第九届GAIR全球人工智能与机器人大会」在深圳前海开幕。  当天下午，几位教授刚在主论坛上聊完如何当好企业的首席科学家，迈特芯科技创始人、南方科技大学深港微电子学院创院副院长余浩接过话题，讲起了自己创业做AI芯片的经历。 按余浩的测算，端侧大模型",
-      "pubDate": "Wed, 23 Dec 2026 15:48:00 +0800",
-      "sourceName": "雷锋网",
-      "sourceId": "leiphone",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "",
-      "fetchedAt": "2026-12-23T22:38:54.249Z",
-      "tags": [
-        "大模型"
-      ]
-    },
-    {
-      "id": "bGVpcGhvbmU6aHR0",
-      "title": "凌迪科技升级Newton仿真求解器，让机器人在仿真中学会对付柔软物体",
-      "link": "https://www.leiphone.com/category/industrynews/J1mJ1VcyYEcJftVh.html",
-      "snippet": "12月23日，记者获悉，凌迪科技（Style3D）嵌入Newton的物理仿真引擎SolverStyle3D 迎来了重大升级，全面支持机器人场景的仿真——提供了一套全新的刚体-柔体双向耦合的求解器方案。开发者可以在Newton中搭建机器人训练场景，调用凌迪的引擎，计算机器人接触布料、软体等物品时的运动",
-      "pubDate": "Wed, 23 Dec 2026 14:37:00 +0800",
-      "sourceName": "雷锋网",
-      "sourceId": "leiphone",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "",
-      "fetchedAt": "2026-12-23T22:38:54.249Z",
+      "creator": "程浅",
+      "fetchedAt": "2026-12-24T05:11:45.265Z",
       "tags": [
         "综合"
       ]
     },
     {
-      "id": "bGVpcGhvbmU6aHR0",
-      "title": "中金研报：白牌转品牌带动即时零售货盘升级，品牌商加强合作谋求开拓增量",
-      "link": "https://www.leiphone.com/category/industrynews/rhHhFpnuIdYUPEpU.html",
-      "snippet": "中金公司研究部近日发布《即时零售下半场：关注供给，效率致胜》报告（以下简称《报告》），聚焦即时零售市场的发展现状与未来趋势。《报告》指出，即时零售行业正从大规模投入抢份额，转向优化效率、聚焦供应链差异化的精细化运营，增长引擎由开仓与补贴切换为商品力与效率。即时零售平台愈发重视品类与货盘结构升级，品牌",
-      "pubDate": "Wed, 23 Dec 2026 13:00:00 +0800",
-      "sourceName": "雷锋网",
-      "sourceId": "leiphone",
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
+      "link": "https://www.qbitai.com/2026/12/518985.html",
+      "snippet": "",
+      "pubDate": "Wed, 23 Dec 2026 05:39:19 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
       "lang": "zh",
       "category": "综合",
-      "creator": "",
-      "fetchedAt": "2026-12-23T22:38:54.249Z",
+      "creator": "林, 方舟",
+      "fetchedAt": "2026-12-24T05:11:45.265Z",
       "tags": [
-        "AI应用"
+        "综合"
       ]
     },
     {
-      "id": "bGVpcGhvbmU6aHR0",
-      "title": "从拆掉减速器到争夺大模型供应链，本末科技在押注什么？",
-      "link": "https://www.leiphone.com/category/weiwu/xNSAblDJf0Jcle1g.html",
-      "snippet": "“本末科技未来的客户可能不止是人，也会包含一个一个跑在各家平台上的Agent。” 12月17日，本末科技创始人兼CEO张笛提出了一个颇为大胆的设想。 一家研发机器人核心零部件的企业，为什么开始考虑如何向智能体销售产品？ 在张笛看来，随着通用大模型能力不断增强，一个新的产业变化正在酝酿：机器人产业原有",
-      "pubDate": "Wed, 23 Dec 2026 12:23:00 +0800",
-      "sourceName": "雷锋网",
-      "sourceId": "leiphone",
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
+      "link": "https://www.qbitai.com/2026/12/518952.html",
+      "snippet": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+      "pubDate": "Wed, 23 Dec 2026 05:21:23 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
       "lang": "zh",
       "category": "综合",
-      "creator": "",
-      "fetchedAt": "2026-12-23T22:38:54.249Z",
+      "creator": "思邈",
+      "fetchedAt": "2026-12-24T05:11:45.265Z",
       "tags": [
         "大模型"
       ]
     },
     {
-      "id": "bGVpcGhvbmU6aHR0",
-      "title": "断层领先！可灵AI 4.5 Preview模型问鼎Artificial Analysis榜单",
-      "link": "https://www.leiphone.com/category/industrynews/c4FhFhIl7J0dNuV0.html",
-      "snippet": "12月23日，全球权威AI评测机构Artificial Analysis最新榜单显示，可灵AI近期推出的视频生成模型Kling 4.5 Preview在T2V（文生视频）和I2V（图生视频）榜中均位居榜首，Elo评分分别达到1269分和1246分。其中，图生视频表现尤为突出，在榜单上保持断层式领先，",
-      "pubDate": "Wed, 23 Dec 2026 12:23:00 +0800",
-      "sourceName": "雷锋网",
-      "sourceId": "leiphone",
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
+      "link": "https://www.qbitai.com/2026/12/518946.html",
+      "snippet": "虚拟细胞研发的新药正式进入人体试验阶段。",
+      "pubDate": "Wed, 23 Dec 2026 04:53:46 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
       "lang": "zh",
       "category": "综合",
-      "creator": "",
-      "fetchedAt": "2026-12-23T22:38:54.249Z",
-      "tags": [
-        "AI应用"
-      ]
-    },
-    {
-      "id": "bGVpcGhvbmU6aHR0",
-      "title": "360成立APT防御子链生态联盟，多项AI与安全生态成果集中发布",
-      "link": "https://www.leiphone.com/category/industrynews/0QoeZZcrJSXlWlPk.html",
-      "snippet": "12月22日，由中国网络安全产业创新发展联盟指导、360集团主办的AI时代数字安全产业峰会暨“磐石之盾”生态伙伴交流会在北京召开。会上，360牵头成立高级持续威胁（APT）防御子链生态联盟，与中国联通发布基于端网融合的APT发现联合解决方案，并与七家生态伙伴集中签约，发布多项AI与安全联合解决方案，",
-      "pubDate": "Wed, 23 Dec 2026 11:49:00 +0800",
-      "sourceName": "雷锋网",
-      "sourceId": "leiphone",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "",
-      "fetchedAt": "2026-12-23T22:38:54.249Z",
-      "tags": [
-        "政策监管",
-        "AI应用"
-      ]
-    },
-    {
-      "id": "bGVpcGhvbmU6aHR0",
-      "title": "盘点11个机器人操作Benchmark，前沿AI模型要闯过哪些关？",
-      "link": "https://www.leiphone.com/category/academic/4AuZH3KgnpyDQPM5.html",
-      "snippet": "从桌面抓取、双臂协同、灵巧手操作，到真实机器人实测和自主编程，前沿AI模型正在面对越来越复杂的机器人操作考验。          作者丨张岂萍      编辑丨张   驰",
-      "pubDate": "Wed, 23 Dec 2026 11:27:00 +0800",
-      "sourceName": "雷锋网",
-      "sourceId": "leiphone",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "",
-      "fetchedAt": "2026-12-23T22:38:54.249Z",
+      "creator": "量子位的朋友们",
+      "fetchedAt": "2026-12-24T05:11:45.265Z",
       "tags": [
         "综合"
       ]
     },
     {
-      "id": "bGVpcGhvbmU6aHR0",
-      "title": "古茗咖啡供应链、门店运营等接入千问办公，采购流程提效超50%",
-      "link": "https://www.leiphone.com/category/industrynews/PBYTIJ1LifDBqv0k.html",
-      "snippet": "近日，古茗将供应链、门店运营、设备维修等咖啡业务多场景接入千问办公。在云南咖啡产区，古茗采购员借助千问办公，仅用一周便搭建起涵盖供应商报价、样品杯测、加工及入仓跟进等环节的采购工作台，推动采购流程提效超50%；在门店运营端，一线员工可通过智能体助手“小古同学”快速查询饮品配方和制作标准，及时掌握新品",
-      "pubDate": "Wed, 23 Dec 2026 11:08:00 +0800",
-      "sourceName": "雷锋网",
-      "sourceId": "leiphone",
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存",
+      "link": "https://www.qbitai.com/2026/12/518942.html",
+      "snippet": "摩尔线程将于12月29日至30日在北京举行MUSA开发者大会",
+      "pubDate": "Wed, 23 Dec 2026 04:46:10 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
       "lang": "zh",
       "category": "综合",
-      "creator": "",
-      "fetchedAt": "2026-12-23T22:38:54.249Z",
+      "creator": "量子位的朋友们",
+      "fetchedAt": "2026-12-24T05:11:45.265Z",
       "tags": [
         "综合"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+      "link": "https://www.qbitai.com/2026/12/518900.html",
+      "snippet": "“已经一年没手写代码了”",
+      "pubDate": "Wed, 23 Dec 2026 00:07:51 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "Jay",
+      "fetchedAt": "2026-12-24T05:11:45.265Z",
+      "tags": [
+        "大模型"
       ]
     },
     {
@@ -503,7 +467,23 @@
       "lang": "en",
       "category": "企业",
       "creator": "",
-      "fetchedAt": "2026-12-23T22:38:56.303Z",
+      "fetchedAt": "2026-12-24T05:11:56.700Z",
+      "tags": [
+        "综合"
+      ]
+    },
+    {
+      "id": "b3BlbmFpLWJsb2c6",
+      "title": "A Sonnet for Another Machine",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "snippet": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "pubDate": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "sourceName": "OpenAI",
+      "sourceId": "openai-blog",
+      "lang": "en",
+      "category": "企业",
+      "creator": "",
+      "fetchedAt": "2026-12-24T05:11:56.700Z",
       "tags": [
         "综合"
       ]
@@ -519,7 +499,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-23T22:38:54.877Z",
+      "fetchedAt": "2026-12-24T05:11:55.388Z",
       "tags": [
         "AI应用"
       ]
@@ -535,7 +515,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Sarah Perez",
-      "fetchedAt": "2026-12-23T22:38:54.534Z",
+      "fetchedAt": "2026-12-24T05:11:55.089Z",
       "tags": [
         "商业融资"
       ]
@@ -551,7 +531,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Amanda Silberling",
-      "fetchedAt": "2026-12-23T22:38:54.534Z",
+      "fetchedAt": "2026-12-24T05:11:55.089Z",
       "tags": [
         "综合"
       ]
@@ -567,7 +547,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-23T22:38:54.877Z",
+      "fetchedAt": "2026-12-24T05:11:55.388Z",
       "tags": [
         "综合"
       ]
@@ -583,7 +563,7 @@
       "lang": "en",
       "category": "企业",
       "creator": "",
-      "fetchedAt": "2026-12-23T22:38:56.303Z",
+      "fetchedAt": "2026-12-24T05:11:56.700Z",
       "tags": [
         "大模型",
         "开源工具"
@@ -600,7 +580,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "\n                    Ashley Belanger\n                ",
-      "fetchedAt": "2026-12-23T22:38:55.817Z",
+      "fetchedAt": "2026-12-24T05:11:56.305Z",
       "tags": [
         "综合"
       ]
@@ -616,7 +596,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Sarah Perez",
-      "fetchedAt": "2026-12-23T22:38:54.534Z",
+      "fetchedAt": "2026-12-24T05:11:55.089Z",
       "tags": [
         "综合"
       ]
@@ -632,7 +612,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Sarah Perez",
-      "fetchedAt": "2026-12-23T22:38:54.534Z",
+      "fetchedAt": "2026-12-24T05:11:55.089Z",
       "tags": [
         "综合"
       ]
@@ -648,25 +628,9 @@
       "lang": "en",
       "category": "商业",
       "creator": "Lucas Ropek",
-      "fetchedAt": "2026-12-23T22:38:54.534Z",
+      "fetchedAt": "2026-12-24T05:11:55.089Z",
       "tags": [
         "综合"
-      ]
-    },
-    {
-      "id": "bGVpcGhvbmU6aHR0",
-      "title": "征程®6生态版图再拓宽！地平线携手象形机器人打造通用型低速无人车平台",
-      "link": "https://www.leiphone.com/category/transportation/IUmCh0dlkhEQjEeU.html",
-      "snippet": "2026地平线技术生态大会期间，低速自动驾驶技术生态平台象形机器人与地平线正式签署战略合作协议。双方将结合各自在低速自动驾驶与车规级计算领域的长期积累，基于地平线征程®6系列芯片，共同推进L4级低速无人车平台升级，加快低速无人车在多类场景的规模化商业应用。  “算力底座+全栈算法”深度协同，单颗芯片",
-      "pubDate": "Tue, 22 Dec 2026 21:35:00 +0800",
-      "sourceName": "雷锋网",
-      "sourceId": "leiphone",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "",
-      "fetchedAt": "2026-12-23T22:38:54.249Z",
-      "tags": [
-        "AI应用"
       ]
     },
     {
@@ -680,7 +644,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Jagmeet Singh",
-      "fetchedAt": "2026-12-23T22:38:54.534Z",
+      "fetchedAt": "2026-12-24T05:11:55.089Z",
       "tags": [
         "AI应用"
       ]
@@ -696,7 +660,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-23T22:38:54.877Z",
+      "fetchedAt": "2026-12-24T05:11:55.388Z",
       "tags": [
         "AI应用"
       ]
@@ -712,7 +676,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Thomas Macaulay",
-      "fetchedAt": "2026-12-23T22:38:55.177Z",
+      "fetchedAt": "2026-12-24T05:11:55.651Z",
       "tags": [
         "综合"
       ]
@@ -728,42 +692,9 @@
       "lang": "en",
       "category": "企业",
       "creator": "",
-      "fetchedAt": "2026-12-23T22:38:56.303Z",
+      "fetchedAt": "2026-12-24T05:11:56.700Z",
       "tags": [
         "AI应用"
-      ]
-    },
-    {
-      "id": "bGVpcGhvbmU6aHR0",
-      "title": "离谱！买TCL电视送爱奇艺「终身会员」结果12年失效，客服称电视超出「安全使用期限」；DeepSeek将向普通用户收费；黄仁勋向全体员工致歉",
-      "link": "https://www.leiphone.com/category/zaobao/ngK1a9he9WQ7bCc5.html",
-      "snippet": "要闻提示          1.买 TCL 电视送爱奇艺“终身会员”结果 12 年失效，客服称电视超出“安全使用期限” 2.DeepSeek 将首次向普通用户收费，但不是包月 3.美参议院通过史上最严AI芯片出口管制法案，中方回应坚决反对 4.魅族前高管李楠放话：烧几万美元Token就能写出华为鸿蒙",
-      "pubDate": "Tue, 22 Dec 2026 19:20:00 +0800",
-      "sourceName": "雷锋网",
-      "sourceId": "leiphone",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "",
-      "fetchedAt": "2026-12-23T22:38:54.249Z",
-      "tags": [
-        "政策监管",
-        "AI应用"
-      ]
-    },
-    {
-      "id": "bGVpcGhvbmU6aHR0",
-      "title": "元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场",
-      "link": "https://www.leiphone.com/category/transportation/i5QMeo7hWn3XDLOF.html",
-      "snippet": "近日，元戎启行基于量产车辆打造的新一代自动驾驶出租车（Robotaxi）在深圳开启示范运营。这意味着，元戎启行正在将已形成规模的智能辅助驾驶技术与量产经验，进一步延伸至Robotaxi领域，探索从辅助驾驶量产到自动驾驶出行服务的商业化路径。        01   从规模化量产到Robotaxi 技",
-      "pubDate": "Tue, 22 Dec 2026 18:55:00 +0800",
-      "sourceName": "雷锋网",
-      "sourceId": "leiphone",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "",
-      "fetchedAt": "2026-12-23T22:38:54.249Z",
-      "tags": [
-        "综合"
       ]
     },
     {
@@ -777,7 +708,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-23T22:38:54.877Z",
+      "fetchedAt": "2026-12-24T05:11:55.388Z",
       "tags": [
         "综合"
       ]
@@ -793,7 +724,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Daniel Grushkin",
-      "fetchedAt": "2026-12-23T22:38:55.177Z",
+      "fetchedAt": "2026-12-24T05:11:55.651Z",
       "tags": [
         "学术研究"
       ]
@@ -809,9 +740,73 @@
       "lang": "en",
       "category": "学术",
       "creator": "The Editors",
-      "fetchedAt": "2026-12-23T22:38:55.177Z",
+      "fetchedAt": "2026-12-24T05:11:55.651Z",
       "tags": [
         "综合"
+      ]
+    },
+    {
+      "id": "b3BlbmFpLWJsb2c6",
+      "title": "Opening an OpenAI Office in Canada",
+      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "snippet": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "pubDate": "Tue, 22 Dec 2026 00:00:00 GMT",
+      "sourceName": "OpenAI",
+      "sourceId": "openai-blog",
+      "lang": "en",
+      "category": "企业",
+      "creator": "",
+      "fetchedAt": "2026-12-24T05:11:56.700Z",
+      "tags": [
+        "综合"
+      ]
+    },
+    {
+      "id": "dGVjaGNydW5jaC1h",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "snippet": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the cris",
+      "pubDate": "Mon, 21 Dec 2026 21:55:48 +0000",
+      "sourceName": "TechCrunch",
+      "sourceId": "techcrunch-ai",
+      "lang": "en",
+      "category": "商业",
+      "creator": "Julie Bort",
+      "fetchedAt": "2026-12-24T05:11:55.089Z",
+      "tags": [
+        "综合"
+      ]
+    },
+    {
+      "id": "YXJzdGVjaG5pY2Et",
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+      "snippet": "Developers are turning free data export into shareable cards.",
+      "pubDate": "Mon, 21 Dec 2026 21:44:38 +0000",
+      "sourceName": "Ars Technica",
+      "sourceId": "arstechnica-ai",
+      "lang": "en",
+      "category": "科技",
+      "creator": "\n                    Cyrus Farivar\n                ",
+      "fetchedAt": "2026-12-24T05:11:56.305Z",
+      "tags": [
+        "综合"
+      ]
+    },
+    {
+      "id": "dGVjaGNydW5jaC1h",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "snippet": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "pubDate": "Mon, 21 Dec 2026 21:35:40 +0000",
+      "sourceName": "TechCrunch",
+      "sourceId": "techcrunch-ai",
+      "lang": "en",
+      "category": "商业",
+      "creator": "Tim Fernholz",
+      "fetchedAt": "2026-12-24T05:11:55.089Z",
+      "tags": [
+        "AI应用"
       ]
     }
   ]
