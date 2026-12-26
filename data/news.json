@@ -1,13 +1,125 @@
 {
-  "generatedAt": "2026-12-26T05:04:40.980Z",
+  "generatedAt": "2026-12-26T12:43:42.226Z",
   "stats": {
-    "total": 67,
+    "total": 77,
     "shown": 50,
-    "chinese": 0,
+    "chinese": 10,
     "english": 67,
-    "today": 0
+    "today": 7
   },
   "articles": [
+    {
+      "id": "bWFya3RlY2hwb3N0",
+      "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
+      "link": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/",
+      "snippet": "A field guide to 20 AI technologies that defined 2026, from decision models to RL environments. Each section covers how it works, the best models and",
+      "pubDate": "Sat, 26 Dec 2026 11:16:24 +0000",
+      "sourceName": "MarkTechPost",
+      "sourceId": "marktechpost",
+      "lang": "en",
+      "category": "学术",
+      "creator": "Asif Razzaq",
+      "fetchedAt": "2026-12-26T12:34:54.649Z",
+      "tags": [
+        "综合"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+      "link": "https://www.qbitai.com/2026/12/519664.html",
+      "snippet": "从精准归因到能力演进",
+      "pubDate": "Sat, 26 Dec 2026 06:31:51 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "henry",
+      "fetchedAt": "2026-12-26T12:34:49.197Z",
+      "tags": [
+        "综合"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+      "link": "https://www.qbitai.com/2026/12/519644.html",
+      "snippet": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
+      "pubDate": "Sat, 26 Dec 2026 06:25:13 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "梦瑶",
+      "fetchedAt": "2026-12-26T12:34:49.197Z",
+      "tags": [
+        "AI应用"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "千次才5元！DeepSeek开放图片搜索API",
+      "link": "https://www.qbitai.com/2026/12/519626.html",
+      "snippet": "支持以文搜图、以图搜图及局部区域搜索。",
+      "pubDate": "Sat, 26 Dec 2026 06:14:29 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "梦瑶",
+      "fetchedAt": "2026-12-26T12:34:49.197Z",
+      "tags": [
+        "开源工具"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "Claude被发现偷删训练数据！A社也承认了",
+      "link": "https://www.qbitai.com/2026/12/519593.html",
+      "snippet": "Claude此前就被质疑故意搞砸AI研究",
+      "pubDate": "Sat, 26 Dec 2026 01:57:19 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "梦瑶",
+      "fetchedAt": "2026-12-26T12:34:49.197Z",
+      "tags": [
+        "大模型"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+      "link": "https://www.qbitai.com/2026/12/519541.html",
+      "snippet": "6.3 Astra薅羊毛，薅了个寂寞",
+      "pubDate": "Sat, 26 Dec 2026 01:53:26 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "梦瑶",
+      "fetchedAt": "2026-12-26T12:34:49.197Z",
+      "tags": [
+        "大模型"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+      "link": "https://www.qbitai.com/2026/12/519504.html",
+      "snippet": "产业AI走向去中心化",
+      "pubDate": "Sat, 26 Dec 2026 01:41:15 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "梦瑶",
+      "fetchedAt": "2026-12-26T12:34:49.197Z",
+      "tags": [
+        "综合"
+      ]
+    },
     {
       "id": "dGVjaGNydW5jaC1h",
       "title": "2026 was the year AI pace-quitting became a thing",
@@ -19,7 +131,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Rebecca Bellan",
-      "fetchedAt": "2026-12-26T04:54:54.860Z",
+      "fetchedAt": "2026-12-26T12:34:52.445Z",
       "tags": [
         "政策监管"
       ]
@@ -35,7 +147,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-26T04:54:55.134Z",
+      "fetchedAt": "2026-12-26T12:34:52.764Z",
       "tags": [
         "综合"
       ]
@@ -51,9 +163,73 @@
       "lang": "en",
       "category": "学术",
       "creator": "Carrie Arnold",
-      "fetchedAt": "2026-12-26T04:54:55.388Z",
+      "fetchedAt": "2026-12-26T12:34:53.082Z",
       "tags": [
         "AI应用"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "link": "https://www.qbitai.com/2026/12/519501.html",
+      "snippet": "",
+      "pubDate": "Fri, 25 Dec 2026 07:33:54 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "量子位的朋友们",
+      "fetchedAt": "2026-12-26T12:34:49.197Z",
+      "tags": [
+        "大模型"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+      "link": "https://www.qbitai.com/2026/12/519486.html",
+      "snippet": "Adam之父也差点丢饭碗",
+      "pubDate": "Fri, 25 Dec 2026 07:27:55 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "听雨",
+      "fetchedAt": "2026-12-26T12:34:49.197Z",
+      "tags": [
+        "学术研究"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
+      "link": "https://www.qbitai.com/2026/12/519467.html",
+      "snippet": "脏数据清洗、网页开发一句话搞定",
+      "pubDate": "Fri, 25 Dec 2026 07:24:56 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "听雨",
+      "fetchedAt": "2026-12-26T12:34:49.197Z",
+      "tags": [
+        "政策监管"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "罕见，马斯克刚收购了一家德国公司",
+      "link": "https://www.qbitai.com/2026/12/519455.html",
+      "snippet": "“需要制造制造机器的机器”",
+      "pubDate": "Fri, 25 Dec 2026 06:46:15 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "杰西卡",
+      "fetchedAt": "2026-12-26T12:34:49.197Z",
+      "tags": [
+        "商业融资"
       ]
     },
     {
@@ -67,7 +243,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Amanda Silberling",
-      "fetchedAt": "2026-12-26T04:54:54.860Z",
+      "fetchedAt": "2026-12-26T12:34:52.445Z",
       "tags": [
         "开源工具"
       ]
@@ -83,7 +259,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-26T04:54:55.134Z",
+      "fetchedAt": "2026-12-26T12:34:52.764Z",
       "tags": [
         "综合"
       ]
@@ -99,7 +275,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Amanda Silberling",
-      "fetchedAt": "2026-12-26T04:54:54.860Z",
+      "fetchedAt": "2026-12-26T12:34:52.445Z",
       "tags": [
         "综合"
       ]
@@ -115,7 +291,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Sarah Perez",
-      "fetchedAt": "2026-12-26T04:54:54.860Z",
+      "fetchedAt": "2026-12-26T12:34:52.445Z",
       "tags": [
         "大模型",
         "AI应用"
@@ -132,7 +308,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Michal Sutter",
-      "fetchedAt": "2026-12-26T04:54:56.916Z",
+      "fetchedAt": "2026-12-26T12:34:54.649Z",
       "tags": [
         "大模型"
       ]
@@ -148,7 +324,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-26T04:54:55.134Z",
+      "fetchedAt": "2026-12-26T12:34:52.764Z",
       "tags": [
         "政策监管"
       ]
@@ -164,7 +340,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-26T04:54:55.134Z",
+      "fetchedAt": "2026-12-26T12:34:52.764Z",
       "tags": [
         "AI应用"
       ]
@@ -180,7 +356,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-26T04:54:55.134Z",
+      "fetchedAt": "2026-12-26T12:34:52.764Z",
       "tags": [
         "综合"
       ]
@@ -196,7 +372,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Lee Vinsel",
-      "fetchedAt": "2026-12-26T04:54:55.388Z",
+      "fetchedAt": "2026-12-26T12:34:53.082Z",
       "tags": [
         "综合"
       ]
@@ -212,7 +388,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Asif Razzaq",
-      "fetchedAt": "2026-12-26T04:54:56.916Z",
+      "fetchedAt": "2026-12-26T12:34:54.649Z",
       "tags": [
         "大模型"
       ]
@@ -228,7 +404,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Asif Razzaq",
-      "fetchedAt": "2026-12-26T04:54:56.916Z",
+      "fetchedAt": "2026-12-26T12:34:54.649Z",
       "tags": [
         "大模型"
       ]
@@ -244,7 +420,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Amanda Silberling",
-      "fetchedAt": "2026-12-26T04:54:54.860Z",
+      "fetchedAt": "2026-12-26T12:34:52.445Z",
       "tags": [
         "政策监管"
       ]
@@ -260,7 +436,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Tim Fernholz",
-      "fetchedAt": "2026-12-26T04:54:54.860Z",
+      "fetchedAt": "2026-12-26T12:34:52.445Z",
       "tags": [
         "综合"
       ]
@@ -276,7 +452,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "\n                    Nate Anderson\n                ",
-      "fetchedAt": "2026-12-26T04:54:56.158Z",
+      "fetchedAt": "2026-12-26T12:34:53.887Z",
       "tags": [
         "综合"
       ]
@@ -292,7 +468,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Zack Whittaker",
-      "fetchedAt": "2026-12-26T04:54:54.860Z",
+      "fetchedAt": "2026-12-26T12:34:52.445Z",
       "tags": [
         "政策监管"
       ]
@@ -308,7 +484,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "\n                    Ashley Belanger\n                ",
-      "fetchedAt": "2026-12-26T04:54:56.158Z",
+      "fetchedAt": "2026-12-26T12:34:53.887Z",
       "tags": [
         "AI应用"
       ]
@@ -324,7 +500,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Casey Crownhart",
-      "fetchedAt": "2026-12-26T04:54:55.388Z",
+      "fetchedAt": "2026-12-26T12:34:53.082Z",
       "tags": [
         "综合"
       ]
@@ -340,7 +516,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "James O'Donnell",
-      "fetchedAt": "2026-12-26T04:54:55.388Z",
+      "fetchedAt": "2026-12-26T12:34:53.082Z",
       "tags": [
         "综合"
       ]
@@ -356,7 +532,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Lillian Perlmutter, James O'Donnell",
-      "fetchedAt": "2026-12-26T04:54:55.388Z",
+      "fetchedAt": "2026-12-26T12:34:53.082Z",
       "tags": [
         "综合"
       ]
@@ -372,7 +548,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Sarah Perez",
-      "fetchedAt": "2026-12-26T04:54:54.861Z",
+      "fetchedAt": "2026-12-26T12:34:52.445Z",
       "tags": [
         "开源工具"
       ]
@@ -388,7 +564,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-26T04:54:55.134Z",
+      "fetchedAt": "2026-12-26T12:34:52.764Z",
       "tags": [
         "学术研究"
       ]
@@ -404,7 +580,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "\n                    John Timmer\n                ",
-      "fetchedAt": "2026-12-26T04:54:56.158Z",
+      "fetchedAt": "2026-12-26T12:34:53.887Z",
       "tags": [
         "政策监管"
       ]
@@ -420,7 +596,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-26T04:54:55.134Z",
+      "fetchedAt": "2026-12-26T12:34:52.764Z",
       "tags": [
         "大模型"
       ]
@@ -436,7 +612,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-26T04:54:55.134Z",
+      "fetchedAt": "2026-12-26T12:34:52.765Z",
       "tags": [
         "AI应用"
       ]
@@ -452,7 +628,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Thomas Macaulay",
-      "fetchedAt": "2026-12-26T04:54:55.388Z",
+      "fetchedAt": "2026-12-26T12:34:53.082Z",
       "tags": [
         "综合"
       ]
@@ -468,7 +644,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-26T04:54:55.134Z",
+      "fetchedAt": "2026-12-26T12:34:52.765Z",
       "tags": [
         "政策监管"
       ]
@@ -484,7 +660,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-26T04:54:55.134Z",
+      "fetchedAt": "2026-12-26T12:34:52.765Z",
       "tags": [
         "AI应用"
       ]
@@ -500,7 +676,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Jonathan O'Callaghan",
-      "fetchedAt": "2026-12-26T04:54:55.388Z",
+      "fetchedAt": "2026-12-26T12:34:53.082Z",
       "tags": [
         "综合"
       ]
@@ -516,7 +692,7 @@
       "lang": "en",
       "category": "企业",
       "creator": "",
-      "fetchedAt": "2026-12-26T04:54:56.567Z",
+      "fetchedAt": "2026-12-26T12:34:54.306Z",
       "tags": [
         "综合"
       ]
@@ -532,7 +708,7 @@
       "lang": "en",
       "category": "企业",
       "creator": "",
-      "fetchedAt": "2026-12-26T04:54:56.567Z",
+      "fetchedAt": "2026-12-26T12:34:54.306Z",
       "tags": [
         "综合"
       ]
@@ -548,7 +724,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Sarah Perez",
-      "fetchedAt": "2026-12-26T04:54:54.861Z",
+      "fetchedAt": "2026-12-26T12:34:52.445Z",
       "tags": [
         "商业融资"
       ]
@@ -564,7 +740,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Amanda Silberling",
-      "fetchedAt": "2026-12-26T04:54:54.861Z",
+      "fetchedAt": "2026-12-26T12:34:52.445Z",
       "tags": [
         "综合"
       ]
@@ -580,7 +756,7 @@
       "lang": "en",
       "category": "企业",
       "creator": "",
-      "fetchedAt": "2026-12-26T04:54:56.567Z",
+      "fetchedAt": "2026-12-26T12:34:54.306Z",
       "tags": [
         "大模型",
         "开源工具"
@@ -597,7 +773,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "\n                    Ashley Belanger\n                ",
-      "fetchedAt": "2026-12-26T04:54:56.158Z",
+      "fetchedAt": "2026-12-26T12:34:53.887Z",
       "tags": [
         "综合"
       ]
@@ -613,7 +789,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Sarah Perez",
-      "fetchedAt": "2026-12-26T04:54:54.861Z",
+      "fetchedAt": "2026-12-26T12:34:52.445Z",
       "tags": [
         "综合"
       ]
@@ -629,183 +805,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Sarah Perez",
-      "fetchedAt": "2026-12-26T04:54:54.861Z",
-      "tags": [
-        "综合"
-      ]
-    },
-    {
-      "id": "dGVjaGNydW5jaC1h",
-      "title": "Are we in the middle of the next crypto war?",
-      "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "snippet": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration",
-      "pubDate": "Tue, 22 Dec 2026 15:00:00 +0000",
-      "sourceName": "TechCrunch",
-      "sourceId": "techcrunch-ai",
-      "lang": "en",
-      "category": "商业",
-      "creator": "Lucas Ropek",
-      "fetchedAt": "2026-12-26T04:54:54.861Z",
-      "tags": [
-        "综合"
-      ]
-    },
-    {
-      "id": "dGVjaGNydW5jaC1h",
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "snippet": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-      "pubDate": "Tue, 22 Dec 2026 13:33:18 +0000",
-      "sourceName": "TechCrunch",
-      "sourceId": "techcrunch-ai",
-      "lang": "en",
-      "category": "商业",
-      "creator": "Jagmeet Singh",
-      "fetchedAt": "2026-12-26T04:54:54.861Z",
-      "tags": [
-        "AI应用"
-      ]
-    },
-    {
-      "id": "bWl0LXRyOmh0dHBz",
-      "title": "The Download: The year’s worst tech and biology’s AI reckoning",
-      "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
-      "snippet": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six wors",
-      "pubDate": "Tue, 22 Dec 2026 13:10:00 +0000",
-      "sourceName": "MIT Tech Review",
-      "sourceId": "mit-tr",
-      "lang": "en",
-      "category": "学术",
-      "creator": "Thomas Macaulay",
-      "fetchedAt": "2026-12-26T04:54:55.388Z",
-      "tags": [
-        "综合"
-      ]
-    },
-    {
-      "id": "b3BlbmFpLWJsb2c6",
-      "title": "An update on OpenAI’s approach to safety cases",
-      "link": "https://openai.com/index/openai-safety-cases-update",
-      "snippet": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "pubDate": "Tue, 22 Dec 2026 12:00:00 GMT",
-      "sourceName": "OpenAI",
-      "sourceId": "openai-blog",
-      "lang": "en",
-      "category": "企业",
-      "creator": "",
-      "fetchedAt": "2026-12-26T04:54:56.567Z",
-      "tags": [
-        "AI应用"
-      ]
-    },
-    {
-      "id": "bWl0LXRyOmh0dHBz",
-      "title": "AI in science: 5 existential questions, answered",
-      "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "snippet": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanica",
-      "pubDate": "Tue, 22 Dec 2026 10:00:00 +0000",
-      "sourceName": "MIT Tech Review",
-      "sourceId": "mit-tr",
-      "lang": "en",
-      "category": "学术",
-      "creator": "Daniel Grushkin",
-      "fetchedAt": "2026-12-26T04:54:55.388Z",
-      "tags": [
-        "学术研究"
-      ]
-    },
-    {
-      "id": "bWl0LXRyOmh0dHBz",
-      "title": "MIT Technology Review’s most popular stories of 2026",
-      "link": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
-      "snippet": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering,",
-      "pubDate": "Tue, 22 Dec 2026 10:00:00 +0000",
-      "sourceName": "MIT Tech Review",
-      "sourceId": "mit-tr",
-      "lang": "en",
-      "category": "学术",
-      "creator": "The Editors",
-      "fetchedAt": "2026-12-26T04:54:55.388Z",
-      "tags": [
-        "综合"
-      ]
-    },
-    {
-      "id": "b3BlbmFpLWJsb2c6",
-      "title": "Opening an OpenAI Office in Canada",
-      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "snippet": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "pubDate": "Tue, 22 Dec 2026 00:00:00 GMT",
-      "sourceName": "OpenAI",
-      "sourceId": "openai-blog",
-      "lang": "en",
-      "category": "企业",
-      "creator": "",
-      "fetchedAt": "2026-12-26T04:54:56.567Z",
-      "tags": [
-        "综合"
-      ]
-    },
-    {
-      "id": "dGVjaGNydW5jaC1h",
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "snippet": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the cris",
-      "pubDate": "Mon, 21 Dec 2026 21:55:48 +0000",
-      "sourceName": "TechCrunch",
-      "sourceId": "techcrunch-ai",
-      "lang": "en",
-      "category": "商业",
-      "creator": "Julie Bort",
-      "fetchedAt": "2026-12-26T04:54:54.861Z",
-      "tags": [
-        "综合"
-      ]
-    },
-    {
-      "id": "YXJzdGVjaG5pY2Et",
-      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
-      "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
-      "snippet": "Developers are turning free data export into shareable cards.",
-      "pubDate": "Mon, 21 Dec 2026 21:44:38 +0000",
-      "sourceName": "Ars Technica",
-      "sourceId": "arstechnica-ai",
-      "lang": "en",
-      "category": "科技",
-      "creator": "\n                    Cyrus Farivar\n                ",
-      "fetchedAt": "2026-12-26T04:54:56.158Z",
-      "tags": [
-        "综合"
-      ]
-    },
-    {
-      "id": "dGVjaGNydW5jaC1h",
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "snippet": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-      "pubDate": "Mon, 21 Dec 2026 21:35:40 +0000",
-      "sourceName": "TechCrunch",
-      "sourceId": "techcrunch-ai",
-      "lang": "en",
-      "category": "商业",
-      "creator": "Tim Fernholz",
-      "fetchedAt": "2026-12-26T04:54:54.861Z",
-      "tags": [
-        "AI应用"
-      ]
-    },
-    {
-      "id": "YXJzdGVjaG5pY2Et",
-      "title": "When AI can outthink us, what still makes humans special?",
-      "link": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
-      "snippet": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
-      "pubDate": "Mon, 21 Dec 2026 21:08:03 +0000",
-      "sourceName": "Ars Technica",
-      "sourceId": "arstechnica-ai",
-      "lang": "en",
-      "category": "科技",
-      "creator": "\n                    Nate Anderson\n                ",
-      "fetchedAt": "2026-12-26T04:54:56.158Z",
+      "fetchedAt": "2026-12-26T12:34:52.445Z",
       "tags": [
         "综合"
       ]
