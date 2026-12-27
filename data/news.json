@@ -1,13 +1,93 @@
 {
-  "generatedAt": "2026-12-27T04:51:37.693Z",
+  "generatedAt": "2026-12-27T12:55:25.217Z",
   "stats": {
-    "total": 75,
+    "total": 77,
     "shown": 50,
     "chinese": 10,
-    "english": 65,
-    "today": 2
+    "english": 67,
+    "today": 7
   },
   "articles": [
+    {
+      "id": "bWFya3RlY2hwb3N0",
+      "title": "Meet Superintelligence 1: A 72.9M Reasoning Model",
+      "link": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
+      "snippet": "CyberTofue has released Superintelligence 1, a 72.9M-parameter reasoning model pretrained on 20B tokens. Version 1.1.0 reports 18.95% on GSM8K and 79.",
+      "pubDate": "Sun, 27 Dec 2026 10:47:20 +0000",
+      "sourceName": "MarkTechPost",
+      "sourceId": "marktechpost",
+      "lang": "en",
+      "category": "学术",
+      "creator": "Michal Sutter",
+      "fetchedAt": "2026-12-27T12:46:37.621Z",
+      "tags": [
+        "AI应用"
+      ]
+    },
+    {
+      "id": "bWFya3RlY2hwb3N0",
+      "title": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
+      "link": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/",
+      "snippet": "We ranked the 9 best AI code review tools on the same 2 independent tests. Cubic comes first, followed by GitHub Copilot and CodeRabbit, with prices,",
+      "pubDate": "Sun, 27 Dec 2026 06:28:19 +0000",
+      "sourceName": "MarkTechPost",
+      "sourceId": "marktechpost",
+      "lang": "en",
+      "category": "学术",
+      "creator": "Asif Razzaq",
+      "fetchedAt": "2026-12-27T12:46:37.621Z",
+      "tags": [
+        "开源工具"
+      ]
+    },
+    {
+      "id": "bWFya3RlY2hwb3N0",
+      "title": "Meet Orion: A New Superhuman Optimization Software",
+      "link": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/",
+      "snippet": "Orion is a mathematical optimization solver from SLAI and AutoKernel that does not rely on LLMs. Its self-reported charts show a lead over 2 unnamed c",
+      "pubDate": "Sun, 27 Dec 2026 05:43:54 +0000",
+      "sourceName": "MarkTechPost",
+      "sourceId": "marktechpost",
+      "lang": "en",
+      "category": "学术",
+      "creator": "Michal Sutter",
+      "fetchedAt": "2026-12-27T12:46:37.621Z",
+      "tags": [
+        "大模型"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
+      "link": "https://www.qbitai.com/2026/12/519794.html",
+      "snippet": "AI正式进入许愿创作时代",
+      "pubDate": "Sun, 27 Dec 2026 04:35:02 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "衡宇",
+      "fetchedAt": "2026-12-27T12:46:33.083Z",
+      "tags": [
+        "商业融资"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+      "link": "https://www.qbitai.com/2026/12/519778.html",
+      "snippet": "神经网络只是通向AGI的「脚手架」吗？",
+      "pubDate": "Sun, 27 Dec 2026 04:32:38 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "衡宇",
+      "fetchedAt": "2026-12-27T12:46:33.083Z",
+      "tags": [
+        "开源工具"
+      ]
+    },
     {
       "id": "cWJpdGFpOmh0dHBz",
       "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
@@ -19,7 +99,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "衡宇",
-      "fetchedAt": "2026-12-27T04:42:44.935Z",
+      "fetchedAt": "2026-12-27T12:46:33.083Z",
       "tags": [
         "大模型"
       ]
@@ -35,7 +115,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "衡宇",
-      "fetchedAt": "2026-12-27T04:42:44.935Z",
+      "fetchedAt": "2026-12-27T12:46:33.083Z",
       "tags": [
         "综合"
       ]
@@ -51,7 +131,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Anthony Ha",
-      "fetchedAt": "2026-12-27T04:42:47.801Z",
+      "fetchedAt": "2026-12-27T12:46:35.719Z",
       "tags": [
         "商业融资"
       ]
@@ -67,7 +147,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Anthony Ha",
-      "fetchedAt": "2026-12-27T04:42:47.801Z",
+      "fetchedAt": "2026-12-27T12:46:35.719Z",
       "tags": [
         "政策监管"
       ]
@@ -83,7 +163,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "梦瑶",
-      "fetchedAt": "2026-12-27T04:42:44.935Z",
+      "fetchedAt": "2026-12-27T12:46:33.083Z",
       "tags": [
         "商业融资"
       ]
@@ -99,7 +179,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "量子位的朋友们",
-      "fetchedAt": "2026-12-27T04:42:44.935Z",
+      "fetchedAt": "2026-12-27T12:46:33.083Z",
       "tags": [
         "开源工具",
         "AI应用"
@@ -116,7 +196,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Asif Razzaq",
-      "fetchedAt": "2026-12-27T04:42:50.152Z",
+      "fetchedAt": "2026-12-27T12:46:37.621Z",
       "tags": [
         "综合"
       ]
@@ -132,7 +212,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "henry",
-      "fetchedAt": "2026-12-27T04:42:44.935Z",
+      "fetchedAt": "2026-12-27T12:46:33.083Z",
       "tags": [
         "综合"
       ]
@@ -148,7 +228,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "henry",
-      "fetchedAt": "2026-12-27T04:42:44.935Z",
+      "fetchedAt": "2026-12-27T12:46:33.083Z",
       "tags": [
         "综合"
       ]
@@ -164,7 +244,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "henry",
-      "fetchedAt": "2026-12-27T04:42:44.935Z",
+      "fetchedAt": "2026-12-27T12:46:33.083Z",
       "tags": [
         "综合"
       ]
@@ -180,41 +260,9 @@
       "lang": "zh",
       "category": "综合",
       "creator": "梦瑶",
-      "fetchedAt": "2026-12-27T04:42:44.935Z",
+      "fetchedAt": "2026-12-27T12:46:33.083Z",
       "tags": [
         "AI应用"
-      ]
-    },
-    {
-      "id": "cWJpdGFpOmh0dHBz",
-      "title": "千次才5元！DeepSeek开放图片搜索API",
-      "link": "https://www.qbitai.com/2026/12/519626.html",
-      "snippet": "支持以文搜图、以图搜图及局部区域搜索。",
-      "pubDate": "Sat, 26 Dec 2026 06:14:29 +0000",
-      "sourceName": "量子位",
-      "sourceId": "qbitai",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "梦瑶",
-      "fetchedAt": "2026-12-27T04:42:44.935Z",
-      "tags": [
-        "开源工具"
-      ]
-    },
-    {
-      "id": "cWJpdGFpOmh0dHBz",
-      "title": "Claude被发现偷删训练数据！A社也承认了",
-      "link": "https://www.qbitai.com/2026/12/519593.html",
-      "snippet": "Claude此前就被质疑故意搞砸AI研究",
-      "pubDate": "Sat, 26 Dec 2026 01:57:19 +0000",
-      "sourceName": "量子位",
-      "sourceId": "qbitai",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "梦瑶",
-      "fetchedAt": "2026-12-27T04:42:44.935Z",
-      "tags": [
-        "大模型"
       ]
     },
     {
@@ -228,7 +276,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Rebecca Bellan",
-      "fetchedAt": "2026-12-27T04:42:47.801Z",
+      "fetchedAt": "2026-12-27T12:46:35.719Z",
       "tags": [
         "政策监管"
       ]
@@ -244,7 +292,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-27T04:42:48.145Z",
+      "fetchedAt": "2026-12-27T12:46:35.985Z",
       "tags": [
         "综合"
       ]
@@ -260,7 +308,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Carrie Arnold",
-      "fetchedAt": "2026-12-27T04:42:48.506Z",
+      "fetchedAt": "2026-12-27T12:46:36.230Z",
       "tags": [
         "AI应用"
       ]
@@ -276,7 +324,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Amanda Silberling",
-      "fetchedAt": "2026-12-27T04:42:47.801Z",
+      "fetchedAt": "2026-12-27T12:46:35.719Z",
       "tags": [
         "开源工具"
       ]
@@ -292,7 +340,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-27T04:42:48.146Z",
+      "fetchedAt": "2026-12-27T12:46:35.985Z",
       "tags": [
         "综合"
       ]
@@ -308,7 +356,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Amanda Silberling",
-      "fetchedAt": "2026-12-27T04:42:47.801Z",
+      "fetchedAt": "2026-12-27T12:46:35.719Z",
       "tags": [
         "综合"
       ]
@@ -324,7 +372,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Sarah Perez",
-      "fetchedAt": "2026-12-27T04:42:47.801Z",
+      "fetchedAt": "2026-12-27T12:46:35.719Z",
       "tags": [
         "大模型",
         "AI应用"
@@ -341,7 +389,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Michal Sutter",
-      "fetchedAt": "2026-12-27T04:42:50.152Z",
+      "fetchedAt": "2026-12-27T12:46:37.621Z",
       "tags": [
         "大模型"
       ]
@@ -357,7 +405,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-27T04:42:48.146Z",
+      "fetchedAt": "2026-12-27T12:46:35.985Z",
       "tags": [
         "政策监管"
       ]
@@ -373,7 +421,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-27T04:42:48.146Z",
+      "fetchedAt": "2026-12-27T12:46:35.985Z",
       "tags": [
         "AI应用"
       ]
@@ -389,7 +437,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-27T04:42:48.146Z",
+      "fetchedAt": "2026-12-27T12:46:35.985Z",
       "tags": [
         "综合"
       ]
@@ -405,7 +453,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Lee Vinsel",
-      "fetchedAt": "2026-12-27T04:42:48.506Z",
+      "fetchedAt": "2026-12-27T12:46:36.230Z",
       "tags": [
         "综合"
       ]
@@ -421,7 +469,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Asif Razzaq",
-      "fetchedAt": "2026-12-27T04:42:50.152Z",
+      "fetchedAt": "2026-12-27T12:46:37.621Z",
       "tags": [
         "大模型"
       ]
@@ -437,7 +485,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Asif Razzaq",
-      "fetchedAt": "2026-12-27T04:42:50.152Z",
+      "fetchedAt": "2026-12-27T12:46:37.621Z",
       "tags": [
         "大模型"
       ]
@@ -453,7 +501,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Amanda Silberling",
-      "fetchedAt": "2026-12-27T04:42:47.801Z",
+      "fetchedAt": "2026-12-27T12:46:35.719Z",
       "tags": [
         "政策监管"
       ]
@@ -469,7 +517,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Tim Fernholz",
-      "fetchedAt": "2026-12-27T04:42:47.801Z",
+      "fetchedAt": "2026-12-27T12:46:35.719Z",
       "tags": [
         "综合"
       ]
@@ -485,7 +533,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "\n                    Nate Anderson\n                ",
-      "fetchedAt": "2026-12-27T04:42:49.341Z",
+      "fetchedAt": "2026-12-27T12:46:36.902Z",
       "tags": [
         "综合"
       ]
@@ -501,7 +549,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Zack Whittaker",
-      "fetchedAt": "2026-12-27T04:42:47.801Z",
+      "fetchedAt": "2026-12-27T12:46:35.719Z",
       "tags": [
         "政策监管"
       ]
@@ -517,7 +565,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "\n                    Ashley Belanger\n                ",
-      "fetchedAt": "2026-12-27T04:42:49.341Z",
+      "fetchedAt": "2026-12-27T12:46:36.902Z",
       "tags": [
         "AI应用"
       ]
@@ -533,7 +581,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Casey Crownhart",
-      "fetchedAt": "2026-12-27T04:42:48.506Z",
+      "fetchedAt": "2026-12-27T12:46:36.230Z",
       "tags": [
         "综合"
       ]
@@ -549,7 +597,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "James O'Donnell",
-      "fetchedAt": "2026-12-27T04:42:48.506Z",
+      "fetchedAt": "2026-12-27T12:46:36.230Z",
       "tags": [
         "综合"
       ]
@@ -565,7 +613,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Lillian Perlmutter, James O'Donnell",
-      "fetchedAt": "2026-12-27T04:42:48.506Z",
+      "fetchedAt": "2026-12-27T12:46:36.230Z",
       "tags": [
         "综合"
       ]
@@ -581,7 +629,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Sarah Perez",
-      "fetchedAt": "2026-12-27T04:42:47.801Z",
+      "fetchedAt": "2026-12-27T12:46:35.719Z",
       "tags": [
         "开源工具"
       ]
@@ -597,7 +645,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-27T04:42:48.146Z",
+      "fetchedAt": "2026-12-27T12:46:35.985Z",
       "tags": [
         "学术研究"
       ]
@@ -613,7 +661,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "\n                    John Timmer\n                ",
-      "fetchedAt": "2026-12-27T04:42:49.341Z",
+      "fetchedAt": "2026-12-27T12:46:36.902Z",
       "tags": [
         "政策监管"
       ]
@@ -629,7 +677,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-27T04:42:48.146Z",
+      "fetchedAt": "2026-12-27T12:46:35.985Z",
       "tags": [
         "大模型"
       ]
@@ -645,7 +693,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-27T04:42:48.146Z",
+      "fetchedAt": "2026-12-27T12:46:35.985Z",
       "tags": [
         "AI应用"
       ]
@@ -661,7 +709,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Thomas Macaulay",
-      "fetchedAt": "2026-12-27T04:42:48.506Z",
+      "fetchedAt": "2026-12-27T12:46:36.230Z",
       "tags": [
         "综合"
       ]
@@ -677,7 +725,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-27T04:42:48.146Z",
+      "fetchedAt": "2026-12-27T12:46:35.985Z",
       "tags": [
         "政策监管"
       ]
@@ -693,7 +741,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-27T04:42:48.146Z",
+      "fetchedAt": "2026-12-27T12:46:35.985Z",
       "tags": [
         "AI应用"
       ]
@@ -709,7 +757,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Jonathan O'Callaghan",
-      "fetchedAt": "2026-12-27T04:42:48.506Z",
+      "fetchedAt": "2026-12-27T12:46:36.230Z",
       "tags": [
         "综合"
       ]
@@ -725,7 +773,7 @@
       "lang": "en",
       "category": "企业",
       "creator": "",
-      "fetchedAt": "2026-12-27T04:42:49.759Z",
+      "fetchedAt": "2026-12-27T12:46:37.282Z",
       "tags": [
         "综合"
       ]
@@ -741,7 +789,7 @@
       "lang": "en",
       "category": "企业",
       "creator": "",
-      "fetchedAt": "2026-12-27T04:42:49.759Z",
+      "fetchedAt": "2026-12-27T12:46:37.282Z",
       "tags": [
         "综合"
       ]
@@ -757,58 +805,9 @@
       "lang": "en",
       "category": "商业",
       "creator": "Sarah Perez",
-      "fetchedAt": "2026-12-27T04:42:47.801Z",
+      "fetchedAt": "2026-12-27T12:46:35.719Z",
       "tags": [
         "商业融资"
-      ]
-    },
-    {
-      "id": "dGVjaGNydW5jaC1h",
-      "title": "AI agents are asking questions about their consciousness",
-      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "snippet": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-      "pubDate": "Tue, 22 Dec 2026 20:43:51 +0000",
-      "sourceName": "TechCrunch",
-      "sourceId": "techcrunch-ai",
-      "lang": "en",
-      "category": "商业",
-      "creator": "Amanda Silberling",
-      "fetchedAt": "2026-12-27T04:42:47.801Z",
-      "tags": [
-        "综合"
-      ]
-    },
-    {
-      "id": "b3BlbmFpLWJsb2c6",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "link": "https://openai.com/index/chatgpt-financial-services-updates",
-      "snippet": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, a",
-      "pubDate": "Tue, 22 Dec 2026 19:00:00 GMT",
-      "sourceName": "OpenAI",
-      "sourceId": "openai-blog",
-      "lang": "en",
-      "category": "企业",
-      "creator": "",
-      "fetchedAt": "2026-12-27T04:42:49.759Z",
-      "tags": [
-        "大模型",
-        "开源工具"
-      ]
-    },
-    {
-      "id": "YXJzdGVjaG5pY2Et",
-      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-      "link": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-      "snippet": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
-      "pubDate": "Tue, 22 Dec 2026 17:20:26 +0000",
-      "sourceName": "Ars Technica",
-      "sourceId": "arstechnica-ai",
-      "lang": "en",
-      "category": "科技",
-      "creator": "\n                    Ashley Belanger\n                ",
-      "fetchedAt": "2026-12-27T04:42:49.341Z",
-      "tags": [
-        "综合"
       ]
     }
   ]
