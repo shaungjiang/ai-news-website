@@ -1,13 +1,77 @@
 {
-  "generatedAt": "2026-12-30T13:57:07.972Z",
+  "generatedAt": "2026-12-30T20:43:24.798Z",
   "stats": {
-    "total": 64,
+    "total": 59,
     "shown": 50,
     "chinese": 10,
-    "english": 54,
-    "today": 15
+    "english": 49,
+    "today": 19
   },
   "articles": [
+    {
+      "id": "bWFya3RlY2hwb3N0",
+      "title": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
+      "link": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
+      "snippet": "SpannerCG is an open-source code graph from Google Cloud that AI coding agents query over MCP instead of searching files. Google claims up to 50% fewe",
+      "pubDate": "Wed, 30 Dec 2026 18:15:29 +0000",
+      "sourceName": "MarkTechPost",
+      "sourceId": "marktechpost",
+      "lang": "en",
+      "category": "学术",
+      "creator": "Asif Razzaq",
+      "fetchedAt": "2026-12-30T20:34:37.257Z",
+      "tags": [
+        "综合"
+      ]
+    },
+    {
+      "id": "dGVjaGNydW5jaC1h",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "snippet": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "pubDate": "Wed, 30 Dec 2026 15:27:00 +0000",
+      "sourceName": "TechCrunch",
+      "sourceId": "techcrunch-ai",
+      "lang": "en",
+      "category": "商业",
+      "creator": "Amanda Silberling",
+      "fetchedAt": "2026-12-30T20:34:35.185Z",
+      "tags": [
+        "大模型"
+      ]
+    },
+    {
+      "id": "dGhldmVyZ2UtYWk6",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "snippet": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Cit",
+      "pubDate": "2026-12-30T14:28:47.000Z",
+      "sourceName": "The Verge",
+      "sourceId": "theverge-ai",
+      "lang": "en",
+      "category": "科技",
+      "creator": "",
+      "fetchedAt": "2026-12-30T20:34:35.491Z",
+      "tags": [
+        "大模型"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+      "link": "https://www.qbitai.com/2026/12/520243.html",
+      "snippet": "鸡蛋大小，5毫米精度，30米测距不衰减",
+      "pubDate": "Wed, 30 Dec 2026 13:32:06 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "杰西卡",
+      "fetchedAt": "2026-12-30T20:34:32.195Z",
+      "tags": [
+        "综合"
+      ]
+    },
     {
       "id": "dGhldmVyZ2UtYWk6",
       "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
@@ -19,7 +83,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-30T13:47:14.238Z",
+      "fetchedAt": "2026-12-30T20:34:35.491Z",
       "tags": [
         "综合"
       ]
@@ -35,7 +99,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-30T13:47:14.238Z",
+      "fetchedAt": "2026-12-30T20:34:35.491Z",
       "tags": [
         "综合"
       ]
@@ -51,7 +115,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "十三",
-      "fetchedAt": "2026-12-30T13:47:10.482Z",
+      "fetchedAt": "2026-12-30T20:34:32.195Z",
       "tags": [
         "综合"
       ]
@@ -67,7 +131,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-30T13:47:14.238Z",
+      "fetchedAt": "2026-12-30T20:34:35.491Z",
       "tags": [
         "AI应用"
       ]
@@ -83,7 +147,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Asif Razzaq",
-      "fetchedAt": "2026-12-30T13:47:15.895Z",
+      "fetchedAt": "2026-12-30T20:34:37.257Z",
       "tags": [
         "开源工具"
       ]
@@ -99,7 +163,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Michal Sutter",
-      "fetchedAt": "2026-12-30T13:47:15.895Z",
+      "fetchedAt": "2026-12-30T20:34:37.257Z",
       "tags": [
         "AI应用"
       ]
@@ -115,7 +179,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "量子位的朋友们",
-      "fetchedAt": "2026-12-30T13:47:10.482Z",
+      "fetchedAt": "2026-12-30T20:34:32.195Z",
       "tags": [
         "综合"
       ]
@@ -131,7 +195,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Christina Szalinski",
-      "fetchedAt": "2026-12-30T13:47:14.524Z",
+      "fetchedAt": "2026-12-30T20:34:35.766Z",
       "tags": [
         "综合"
       ]
@@ -147,7 +211,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Casey Crownhart, James Temple",
-      "fetchedAt": "2026-12-30T13:47:14.524Z",
+      "fetchedAt": "2026-12-30T20:34:35.766Z",
       "tags": [
         "综合"
       ]
@@ -163,7 +227,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "MIT Technology Review",
-      "fetchedAt": "2026-12-30T13:47:14.524Z",
+      "fetchedAt": "2026-12-30T20:34:35.766Z",
       "tags": [
         "综合"
       ]
@@ -179,7 +243,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "量子位的朋友们",
-      "fetchedAt": "2026-12-30T13:47:10.482Z",
+      "fetchedAt": "2026-12-30T20:34:32.195Z",
       "tags": [
         "AI应用"
       ]
@@ -195,7 +259,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "量子位的朋友们",
-      "fetchedAt": "2026-12-30T13:47:10.482Z",
+      "fetchedAt": "2026-12-30T20:34:32.195Z",
       "tags": [
         "AI应用"
       ]
@@ -211,7 +275,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "量子位的朋友们",
-      "fetchedAt": "2026-12-30T13:47:10.482Z",
+      "fetchedAt": "2026-12-30T20:34:32.195Z",
       "tags": [
         "AI应用"
       ]
@@ -227,7 +291,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "量子位的朋友们",
-      "fetchedAt": "2026-12-30T13:47:10.482Z",
+      "fetchedAt": "2026-12-30T20:34:32.195Z",
       "tags": [
         "AI应用"
       ]
@@ -243,7 +307,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Connie Loizos",
-      "fetchedAt": "2026-12-30T13:47:13.997Z",
+      "fetchedAt": "2026-12-30T20:34:35.185Z",
       "tags": [
         "综合"
       ]
@@ -259,7 +323,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Kirsten Korosec",
-      "fetchedAt": "2026-12-30T13:47:13.997Z",
+      "fetchedAt": "2026-12-30T20:34:35.185Z",
       "tags": [
         "开源工具"
       ]
@@ -275,7 +339,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-30T13:47:14.238Z",
+      "fetchedAt": "2026-12-30T20:34:35.491Z",
       "tags": [
         "学术研究"
       ]
@@ -291,7 +355,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Asif Razzaq",
-      "fetchedAt": "2026-12-30T13:47:15.895Z",
+      "fetchedAt": "2026-12-30T20:34:37.257Z",
       "tags": [
         "AI应用"
       ]
@@ -307,7 +371,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Kate Park",
-      "fetchedAt": "2026-12-30T13:47:13.997Z",
+      "fetchedAt": "2026-12-30T20:34:35.185Z",
       "tags": [
         "综合"
       ]
@@ -323,7 +387,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Amanda Silberling",
-      "fetchedAt": "2026-12-30T13:47:13.997Z",
+      "fetchedAt": "2026-12-30T20:34:35.185Z",
       "tags": [
         "商业融资"
       ]
@@ -339,7 +403,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Rebecca Bellan",
-      "fetchedAt": "2026-12-30T13:47:13.997Z",
+      "fetchedAt": "2026-12-30T20:34:35.185Z",
       "tags": [
         "开源工具"
       ]
@@ -355,7 +419,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-30T13:47:14.238Z",
+      "fetchedAt": "2026-12-30T20:34:35.491Z",
       "tags": [
         "综合"
       ]
@@ -371,7 +435,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-30T13:47:14.238Z",
+      "fetchedAt": "2026-12-30T20:34:35.491Z",
       "tags": [
         "大模型"
       ]
@@ -387,7 +451,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-30T13:47:14.238Z",
+      "fetchedAt": "2026-12-30T20:34:35.491Z",
       "tags": [
         "政策监管"
       ]
@@ -403,7 +467,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-30T13:47:14.238Z",
+      "fetchedAt": "2026-12-30T20:34:35.491Z",
       "tags": [
         "AI应用",
         "大模型"
@@ -420,7 +484,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Michael Marshall",
-      "fetchedAt": "2026-12-30T13:47:14.524Z",
+      "fetchedAt": "2026-12-30T20:34:35.766Z",
       "tags": [
         "综合"
       ]
@@ -436,7 +500,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Matthew King",
-      "fetchedAt": "2026-12-30T13:47:14.524Z",
+      "fetchedAt": "2026-12-30T20:34:35.766Z",
       "tags": [
         "综合"
       ]
@@ -452,7 +516,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "量子位的朋友们",
-      "fetchedAt": "2026-12-30T13:47:10.482Z",
+      "fetchedAt": "2026-12-30T20:34:32.195Z",
       "tags": [
         "AI应用"
       ]
@@ -468,7 +532,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "听雨",
-      "fetchedAt": "2026-12-30T13:47:10.482Z",
+      "fetchedAt": "2026-12-30T20:34:32.195Z",
       "tags": [
         "大模型"
       ]
@@ -484,25 +548,9 @@
       "lang": "zh",
       "category": "综合",
       "creator": "henry",
-      "fetchedAt": "2026-12-30T13:47:10.482Z",
+      "fetchedAt": "2026-12-30T20:34:32.195Z",
       "tags": [
         "大模型"
-      ]
-    },
-    {
-      "id": "cWJpdGFpOmh0dHBz",
-      "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
-      "link": "https://www.qbitai.com/2026/12/520025.html",
-      "snippet": "国产算力快速适配",
-      "pubDate": "Tue, 29 Dec 2026 06:47:36 +0000",
-      "sourceName": "量子位",
-      "sourceId": "qbitai",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "衡宇",
-      "fetchedAt": "2026-12-30T13:47:10.482Z",
-      "tags": [
-        "开源工具"
       ]
     },
     {
@@ -516,7 +564,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Michal Sutter",
-      "fetchedAt": "2026-12-30T13:47:15.895Z",
+      "fetchedAt": "2026-12-30T20:34:37.257Z",
       "tags": [
         "大模型"
       ]
@@ -532,7 +580,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Connie Loizos",
-      "fetchedAt": "2026-12-30T13:47:13.997Z",
+      "fetchedAt": "2026-12-30T20:34:35.185Z",
       "tags": [
         "综合"
       ]
@@ -548,7 +596,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Asif Razzaq",
-      "fetchedAt": "2026-12-30T13:47:15.895Z",
+      "fetchedAt": "2026-12-30T20:34:37.257Z",
       "tags": [
         "开源工具"
       ]
@@ -564,7 +612,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Aditya Mehta",
-      "fetchedAt": "2026-12-30T13:47:13.997Z",
+      "fetchedAt": "2026-12-30T20:34:35.185Z",
       "tags": [
         "综合"
       ]
@@ -580,7 +628,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Rebecca Bellan",
-      "fetchedAt": "2026-12-30T13:47:13.997Z",
+      "fetchedAt": "2026-12-30T20:34:35.185Z",
       "tags": [
         "开源工具"
       ]
@@ -596,7 +644,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Asif Razzaq",
-      "fetchedAt": "2026-12-30T13:47:15.895Z",
+      "fetchedAt": "2026-12-30T20:34:37.257Z",
       "tags": [
         "AI应用"
       ]
@@ -612,7 +660,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2026-12-30T13:47:14.238Z",
+      "fetchedAt": "2026-12-30T20:34:35.491Z",
       "tags": [
         "政策监管"
       ]
@@ -628,23 +676,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "\n                    Dan Goodin\n                ",
-      "fetchedAt": "2026-12-30T13:47:15.220Z",
-      "tags": [
-        "综合"
-      ]
-    },
-    {
-      "id": "dGhldmVyZ2UtYWk6",
-      "title": "I’m ready to hand my inbox over to AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "snippet": "If we can’t abolish email, then let’s just leave it to the robots. | Image: Cath Virginia / The Verge\t  I never want to look directly into my email in",
-      "pubDate": "2026-12-28T13:00:00.000Z",
-      "sourceName": "The Verge",
-      "sourceId": "theverge-ai",
-      "lang": "en",
-      "category": "科技",
-      "creator": "",
-      "fetchedAt": "2026-12-30T13:47:14.238Z",
+      "fetchedAt": "2026-12-30T20:34:36.470Z",
       "tags": [
         "综合"
       ]
@@ -660,7 +692,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Niba",
-      "fetchedAt": "2026-12-30T13:47:14.524Z",
+      "fetchedAt": "2026-12-30T20:34:35.766Z",
       "tags": [
         "综合"
       ]
@@ -676,7 +708,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Jenna Ahart",
-      "fetchedAt": "2026-12-30T13:47:14.524Z",
+      "fetchedAt": "2026-12-30T20:34:35.766Z",
       "tags": [
         "AI应用"
       ]
@@ -692,7 +724,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Asif Razzaq",
-      "fetchedAt": "2026-12-30T13:47:15.895Z",
+      "fetchedAt": "2026-12-30T20:34:37.257Z",
       "tags": [
         "综合"
       ]
@@ -708,7 +740,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Anthony Ha",
-      "fetchedAt": "2026-12-30T13:47:13.997Z",
+      "fetchedAt": "2026-12-30T20:34:35.185Z",
       "tags": [
         "综合"
       ]
@@ -724,7 +756,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Asif Razzaq",
-      "fetchedAt": "2026-12-30T13:47:15.895Z",
+      "fetchedAt": "2026-12-30T20:34:37.257Z",
       "tags": [
         "综合"
       ]
@@ -740,7 +772,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Anthony Ha",
-      "fetchedAt": "2026-12-30T13:47:13.997Z",
+      "fetchedAt": "2026-12-30T20:34:35.185Z",
       "tags": [
         "大模型"
       ]
@@ -756,7 +788,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Kate Park",
-      "fetchedAt": "2026-12-30T13:47:13.997Z",
+      "fetchedAt": "2026-12-30T20:34:35.185Z",
       "tags": [
         "商业融资"
       ]
@@ -772,41 +804,9 @@
       "lang": "en",
       "category": "学术",
       "creator": "Michal Sutter",
-      "fetchedAt": "2026-12-30T13:47:15.895Z",
+      "fetchedAt": "2026-12-30T20:34:37.257Z",
       "tags": [
         "AI应用"
-      ]
-    },
-    {
-      "id": "bWFya3RlY2hwb3N0",
-      "title": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
-      "link": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/",
-      "snippet": "We ranked the 9 best AI code review tools on the same 2 independent tests. Cubic comes first, followed by GitHub Copilot and CodeRabbit, with prices,",
-      "pubDate": "Sun, 27 Dec 2026 06:28:19 +0000",
-      "sourceName": "MarkTechPost",
-      "sourceId": "marktechpost",
-      "lang": "en",
-      "category": "学术",
-      "creator": "Asif Razzaq",
-      "fetchedAt": "2026-12-30T13:47:15.895Z",
-      "tags": [
-        "开源工具"
-      ]
-    },
-    {
-      "id": "dGVjaGNydW5jaC1h",
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "snippet": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the",
-      "pubDate": "Sat, 26 Dec 2026 21:30:32 +0000",
-      "sourceName": "TechCrunch",
-      "sourceId": "techcrunch-ai",
-      "lang": "en",
-      "category": "商业",
-      "creator": "Anthony Ha",
-      "fetchedAt": "2026-12-30T13:47:13.997Z",
-      "tags": [
-        "商业融资"
       ]
     }
   ]
