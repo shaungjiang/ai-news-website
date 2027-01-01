@@ -1,92 +1,107 @@
 {
-  "generatedAt": "2027-01-01T09:34:22.743Z",
+  "generatedAt": "2027-01-01T18:06:26.009Z",
   "stats": {
-    "total": 57,
+    "total": 58,
     "shown": 50,
     "chinese": 10,
-    "english": 47,
-    "today": 5
+    "english": 48,
+    "today": 6
   },
   "articles": [
     {
-      "id": "cWJpdGFpOmh0dHBz",
-      "title": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
-      "link": "https://www.qbitai.com/2027/01/520603.html",
-      "snippet": "16张卡单月抠出10万利润",
-      "pubDate": "Fri, 01 Jan 2027 08:22:55 +0000",
-      "sourceName": "量子位",
-      "sourceId": "qbitai",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "听雨",
-      "fetchedAt": "2027-01-01T09:24:24.446Z",
-      "tags": [
-        "开源工具"
-      ]
-    },
-    {
-      "id": "cWJpdGFpOmh0dHBz",
-      "title": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器",
-      "link": "https://www.qbitai.com/2027/01/520542.html",
-      "snippet": "刚道歉又翻车了……",
-      "pubDate": "Fri, 01 Jan 2027 07:36:24 +0000",
-      "sourceName": "量子位",
-      "sourceId": "qbitai",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "田, 晏林",
-      "fetchedAt": "2027-01-01T09:24:24.446Z",
+      "id": "dGhldmVyZ2UtYWk6",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "snippet": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two ye",
+      "pubDate": "2027-01-01T16:56:47.000Z",
+      "sourceName": "The Verge",
+      "sourceId": "theverge-ai",
+      "lang": "en",
+      "category": "科技",
+      "creator": "",
+      "fetchedAt": "2027-01-01T17:57:36.714Z",
       "tags": [
         "大模型"
       ]
     },
     {
-      "id": "cWJpdGFpOmh0dHBz",
-      "title": "OpenAI也在偷偷回传用户隐私数据……",
-      "link": "https://www.qbitai.com/2027/01/520518.html",
-      "snippet": "敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。",
-      "pubDate": "Fri, 01 Jan 2027 07:35:00 +0000",
-      "sourceName": "量子位",
-      "sourceId": "qbitai",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "田, 晏林",
-      "fetchedAt": "2027-01-01T09:24:24.446Z",
+      "id": "bWFya3RlY2hwb3N0",
+      "title": "Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input",
+      "link": "https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/",
+      "snippet": "Sabi has detailed Nimbus-1, a non-contact EEG chip that reads brain signals through hair without gel. Its 0.5 pF input capacitance is 40x lower than T",
+      "pubDate": "Fri, 01 Jan 2027 13:30:39 +0000",
+      "sourceName": "MarkTechPost",
+      "sourceId": "marktechpost",
+      "lang": "en",
+      "category": "学术",
+      "creator": "Michal Sutter",
+      "fetchedAt": "2027-01-01T17:57:38.393Z",
       "tags": [
-        "大模型",
+        "综合"
+      ]
+    },
+    {
+      "id": "dGhldmVyZ2UtYWk6",
+      "title": "Meet the new tech laws of 2027",
+      "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "snippet": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, und",
+      "pubDate": "2027-01-01T13:00:00.000Z",
+      "sourceName": "The Verge",
+      "sourceId": "theverge-ai",
+      "lang": "en",
+      "category": "科技",
+      "creator": "",
+      "fetchedAt": "2027-01-01T17:57:36.714Z",
+      "tags": [
         "政策监管"
       ]
     },
     {
-      "id": "cWJpdGFpOmh0dHBz",
-      "title": "中科院「返老还童」新研究：少吃三成，多个器官衰老指标改善",
-      "link": "https://www.qbitai.com/2027/01/520502.html",
-      "snippet": "每天摄入的热量少了，身体里的什么变了？",
-      "pubDate": "Fri, 01 Jan 2027 07:33:15 +0000",
-      "sourceName": "量子位",
-      "sourceId": "qbitai",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "田, 晏林",
-      "fetchedAt": "2027-01-01T09:24:24.446Z",
+      "id": "bWFya3RlY2hwb3N0",
+      "title": "What Is a Distillation Attack? How It Works and Defenses",
+      "link": "https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/",
+      "snippet": "A distillation attack copies an AI model's abilities without permission. Someone sends the model huge numbers of prompts, saves the answers and trains",
+      "pubDate": "Fri, 01 Jan 2027 12:28:34 +0000",
+      "sourceName": "MarkTechPost",
+      "sourceId": "marktechpost",
+      "lang": "en",
+      "category": "学术",
+      "creator": "Asif Razzaq",
+      "fetchedAt": "2027-01-01T17:57:38.393Z",
       "tags": [
-        "学术研究"
+        "综合"
       ]
     },
     {
-      "id": "cWJpdGFpOmh0dHBz",
-      "title": "开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行",
-      "link": "https://www.qbitai.com/2027/01/520456.html",
-      "snippet": "Siri这下怕是真要提前退休了。",
-      "pubDate": "Fri, 01 Jan 2027 07:31:09 +0000",
-      "sourceName": "量子位",
-      "sourceId": "qbitai",
-      "lang": "zh",
-      "category": "综合",
-      "creator": "田, 晏林",
-      "fetchedAt": "2027-01-01T09:24:24.446Z",
+      "id": "YXJzdGVjaG5pY2Et",
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "snippet": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+      "pubDate": "Fri, 01 Jan 2027 12:00:59 +0000",
+      "sourceName": "Ars Technica",
+      "sourceId": "arstechnica-ai",
+      "lang": "en",
+      "category": "科技",
+      "creator": "\n                    Jeremy Hsu\n                ",
+      "fetchedAt": "2027-01-01T17:57:37.663Z",
       "tags": [
-        "开源工具"
+        "综合"
+      ]
+    },
+    {
+      "id": "bWl0LXRyOmh0dHBz",
+      "title": "Until breathing feels good",
+      "link": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+      "snippet": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you go",
+      "pubDate": "Fri, 01 Jan 2027 10:00:00 +0000",
+      "sourceName": "MIT Tech Review",
+      "sourceId": "mit-tr",
+      "lang": "en",
+      "category": "学术",
+      "creator": "Rich Larson",
+      "fetchedAt": "2027-01-01T17:57:36.994Z",
+      "tags": [
+        "综合"
       ]
     },
     {
@@ -100,7 +115,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Connie Loizos",
-      "fetchedAt": "2027-01-01T09:24:27.156Z",
+      "fetchedAt": "2027-01-01T17:57:36.464Z",
       "tags": [
         "综合"
       ]
@@ -116,7 +131,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Lauren Forristal",
-      "fetchedAt": "2027-01-01T09:24:27.156Z",
+      "fetchedAt": "2027-01-01T17:57:36.464Z",
       "tags": [
         "AI应用",
         "商业融资"
@@ -133,7 +148,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Asif Razzaq",
-      "fetchedAt": "2027-01-01T09:24:29.172Z",
+      "fetchedAt": "2027-01-01T17:57:38.393Z",
       "tags": [
         "大模型"
       ]
@@ -149,7 +164,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2027-01-01T09:24:27.396Z",
+      "fetchedAt": "2027-01-01T17:57:36.714Z",
       "tags": [
         "综合"
       ]
@@ -165,7 +180,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Asif Razzaq",
-      "fetchedAt": "2027-01-01T09:24:29.172Z",
+      "fetchedAt": "2027-01-01T17:57:38.393Z",
       "tags": [
         "综合"
       ]
@@ -181,7 +196,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Amy Nordrum",
-      "fetchedAt": "2027-01-01T09:24:27.661Z",
+      "fetchedAt": "2027-01-01T17:57:36.994Z",
       "tags": [
         "综合"
       ]
@@ -197,7 +212,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Asif Razzaq",
-      "fetchedAt": "2027-01-01T09:24:29.172Z",
+      "fetchedAt": "2027-01-01T17:57:38.393Z",
       "tags": [
         "AI应用"
       ]
@@ -213,7 +228,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "梦瑶",
-      "fetchedAt": "2027-01-01T09:24:24.446Z",
+      "fetchedAt": "2027-01-01T17:57:33.378Z",
       "tags": [
         "大模型"
       ]
@@ -229,7 +244,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "程浅",
-      "fetchedAt": "2027-01-01T09:24:24.446Z",
+      "fetchedAt": "2027-01-01T17:57:33.378Z",
       "tags": [
         "商业融资"
       ]
@@ -245,7 +260,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "程浅",
-      "fetchedAt": "2027-01-01T09:24:24.446Z",
+      "fetchedAt": "2027-01-01T17:57:33.378Z",
       "tags": [
         "综合"
       ]
@@ -261,7 +276,7 @@
       "lang": "zh",
       "category": "综合",
       "creator": "闻乐",
-      "fetchedAt": "2027-01-01T09:24:24.446Z",
+      "fetchedAt": "2027-01-01T17:57:33.378Z",
       "tags": [
         "大模型"
       ]
@@ -277,9 +292,73 @@
       "lang": "zh",
       "category": "综合",
       "creator": "衡宇",
-      "fetchedAt": "2027-01-01T09:24:24.446Z",
+      "fetchedAt": "2027-01-01T17:57:33.378Z",
       "tags": [
         "综合"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+      "link": "https://www.qbitai.com/2026/12/520317.html",
+      "snippet": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资",
+      "pubDate": "Thu, 31 Dec 2026 05:28:39 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "量子位的朋友们",
+      "fetchedAt": "2027-01-01T17:57:33.378Z",
+      "tags": [
+        "商业融资"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
+      "link": "https://www.qbitai.com/2026/12/520306.html",
+      "snippet": "Halo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测",
+      "pubDate": "Thu, 31 Dec 2026 05:21:39 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "量子位的朋友们",
+      "fetchedAt": "2027-01-01T17:57:33.378Z",
+      "tags": [
+        "AI应用"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+      "link": "https://www.qbitai.com/2026/12/520277.html",
+      "snippet": "",
+      "pubDate": "Thu, 31 Dec 2026 03:41:23 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "林, 方舟",
+      "fetchedAt": "2027-01-01T17:57:33.378Z",
+      "tags": [
+        "大模型"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+      "link": "https://www.qbitai.com/2026/12/520260.html",
+      "snippet": "让前沿模型真正服务于生产",
+      "pubDate": "Thu, 31 Dec 2026 03:16:53 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "量子位的朋友们",
+      "fetchedAt": "2027-01-01T17:57:33.378Z",
+      "tags": [
+        "AI应用"
       ]
     },
     {
@@ -293,7 +372,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Asif Razzaq",
-      "fetchedAt": "2027-01-01T09:24:29.172Z",
+      "fetchedAt": "2027-01-01T17:57:38.393Z",
       "tags": [
         "综合"
       ]
@@ -309,7 +388,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Asif Razzaq",
-      "fetchedAt": "2027-01-01T09:24:29.172Z",
+      "fetchedAt": "2027-01-01T17:57:38.393Z",
       "tags": [
         "综合"
       ]
@@ -325,7 +404,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Amanda Silberling",
-      "fetchedAt": "2027-01-01T09:24:27.156Z",
+      "fetchedAt": "2027-01-01T17:57:36.464Z",
       "tags": [
         "大模型"
       ]
@@ -341,9 +420,25 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2027-01-01T09:24:27.396Z",
+      "fetchedAt": "2027-01-01T17:57:36.714Z",
       "tags": [
         "大模型"
+      ]
+    },
+    {
+      "id": "cWJpdGFpOmh0dHBz",
+      "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+      "link": "https://www.qbitai.com/2026/12/520243.html",
+      "snippet": "鸡蛋大小，5毫米精度，30米测距不衰减",
+      "pubDate": "Wed, 30 Dec 2026 13:32:06 +0000",
+      "sourceName": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "category": "综合",
+      "creator": "杰西卡",
+      "fetchedAt": "2027-01-01T17:57:33.378Z",
+      "tags": [
+        "综合"
       ]
     },
     {
@@ -357,7 +452,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2027-01-01T09:24:27.396Z",
+      "fetchedAt": "2027-01-01T17:57:36.714Z",
       "tags": [
         "综合"
       ]
@@ -373,7 +468,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2027-01-01T09:24:27.396Z",
+      "fetchedAt": "2027-01-01T17:57:36.714Z",
       "tags": [
         "综合"
       ]
@@ -389,7 +484,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2027-01-01T09:24:27.396Z",
+      "fetchedAt": "2027-01-01T17:57:36.714Z",
       "tags": [
         "AI应用"
       ]
@@ -405,7 +500,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Asif Razzaq",
-      "fetchedAt": "2027-01-01T09:24:29.172Z",
+      "fetchedAt": "2027-01-01T17:57:38.393Z",
       "tags": [
         "开源工具"
       ]
@@ -421,7 +516,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Michal Sutter",
-      "fetchedAt": "2027-01-01T09:24:29.172Z",
+      "fetchedAt": "2027-01-01T17:57:38.393Z",
       "tags": [
         "AI应用"
       ]
@@ -437,7 +532,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Christina Szalinski",
-      "fetchedAt": "2027-01-01T09:24:27.661Z",
+      "fetchedAt": "2027-01-01T17:57:36.994Z",
       "tags": [
         "综合"
       ]
@@ -453,7 +548,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Casey Crownhart, James Temple",
-      "fetchedAt": "2027-01-01T09:24:27.661Z",
+      "fetchedAt": "2027-01-01T17:57:36.994Z",
       "tags": [
         "综合"
       ]
@@ -469,7 +564,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "MIT Technology Review",
-      "fetchedAt": "2027-01-01T09:24:27.661Z",
+      "fetchedAt": "2027-01-01T17:57:36.994Z",
       "tags": [
         "综合"
       ]
@@ -485,7 +580,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Connie Loizos",
-      "fetchedAt": "2027-01-01T09:24:27.156Z",
+      "fetchedAt": "2027-01-01T17:57:36.464Z",
       "tags": [
         "综合"
       ]
@@ -501,7 +596,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Kirsten Korosec",
-      "fetchedAt": "2027-01-01T09:24:27.156Z",
+      "fetchedAt": "2027-01-01T17:57:36.464Z",
       "tags": [
         "开源工具"
       ]
@@ -517,7 +612,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2027-01-01T09:24:27.396Z",
+      "fetchedAt": "2027-01-01T17:57:36.714Z",
       "tags": [
         "学术研究"
       ]
@@ -533,7 +628,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Asif Razzaq",
-      "fetchedAt": "2027-01-01T09:24:29.172Z",
+      "fetchedAt": "2027-01-01T17:57:38.393Z",
       "tags": [
         "AI应用"
       ]
@@ -549,7 +644,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Kate Park",
-      "fetchedAt": "2027-01-01T09:24:27.156Z",
+      "fetchedAt": "2027-01-01T17:57:36.464Z",
       "tags": [
         "综合"
       ]
@@ -565,7 +660,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Amanda Silberling",
-      "fetchedAt": "2027-01-01T09:24:27.156Z",
+      "fetchedAt": "2027-01-01T17:57:36.464Z",
       "tags": [
         "商业融资"
       ]
@@ -581,7 +676,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Rebecca Bellan",
-      "fetchedAt": "2027-01-01T09:24:27.156Z",
+      "fetchedAt": "2027-01-01T17:57:36.464Z",
       "tags": [
         "开源工具"
       ]
@@ -597,7 +692,7 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2027-01-01T09:24:27.396Z",
+      "fetchedAt": "2027-01-01T17:57:36.714Z",
       "tags": [
         "综合"
       ]
@@ -613,41 +708,8 @@
       "lang": "en",
       "category": "科技",
       "creator": "",
-      "fetchedAt": "2027-01-01T09:24:27.396Z",
+      "fetchedAt": "2027-01-01T17:57:36.714Z",
       "tags": [
-        "大模型"
-      ]
-    },
-    {
-      "id": "dGhldmVyZ2UtYWk6",
-      "title": "A guide to Congress’ big plans for Big Tech",
-      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "snippet": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans",
-      "pubDate": "2026-12-29T13:00:00.000Z",
-      "sourceName": "The Verge",
-      "sourceId": "theverge-ai",
-      "lang": "en",
-      "category": "科技",
-      "creator": "",
-      "fetchedAt": "2027-01-01T09:24:27.396Z",
-      "tags": [
-        "政策监管"
-      ]
-    },
-    {
-      "id": "dGhldmVyZ2UtYWk6",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "snippet": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, followin",
-      "pubDate": "2026-12-29T11:11:29.000Z",
-      "sourceName": "The Verge",
-      "sourceId": "theverge-ai",
-      "lang": "en",
-      "category": "科技",
-      "creator": "",
-      "fetchedAt": "2027-01-01T09:24:27.396Z",
-      "tags": [
-        "AI应用",
         "大模型"
       ]
     },
@@ -662,7 +724,7 @@
       "lang": "en",
       "category": "学术",
       "creator": "Michael Marshall",
-      "fetchedAt": "2027-01-01T09:24:27.661Z",
+      "fetchedAt": "2027-01-01T17:57:36.994Z",
       "tags": [
         "综合"
       ]
@@ -678,25 +740,9 @@
       "lang": "en",
       "category": "学术",
       "creator": "Matthew King",
-      "fetchedAt": "2027-01-01T09:24:27.661Z",
+      "fetchedAt": "2027-01-01T17:57:36.994Z",
       "tags": [
         "综合"
-      ]
-    },
-    {
-      "id": "bWFya3RlY2hwb3N0",
-      "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
-      "link": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
-      "snippet": "Google DeepMind is rolling out Gemini cryptanalysis safeguards on Carbon and Neon to stop help with breaking widely used cryptography. Post-quantum mi",
-      "pubDate": "Tue, 29 Dec 2026 03:48:13 +0000",
-      "sourceName": "MarkTechPost",
-      "sourceId": "marktechpost",
-      "lang": "en",
-      "category": "学术",
-      "creator": "Michal Sutter",
-      "fetchedAt": "2027-01-01T09:24:29.172Z",
-      "tags": [
-        "大模型"
       ]
     },
     {
@@ -710,25 +756,9 @@
       "lang": "en",
       "category": "商业",
       "creator": "Connie Loizos",
-      "fetchedAt": "2027-01-01T09:24:27.156Z",
+      "fetchedAt": "2027-01-01T17:57:36.464Z",
       "tags": [
         "综合"
-      ]
-    },
-    {
-      "id": "bWFya3RlY2hwb3N0",
-      "title": "What Is a Token Factory? How It Works, Costs and Limits",
-      "link": "https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/",
-      "snippet": "A token factory is computing infrastructure that turns power and prompts into AI tokens at volume. The name covers data centers, hosted APIs and softw",
-      "pubDate": "Mon, 28 Dec 2026 21:47:17 +0000",
-      "sourceName": "MarkTechPost",
-      "sourceId": "marktechpost",
-      "lang": "en",
-      "category": "学术",
-      "creator": "Asif Razzaq",
-      "fetchedAt": "2027-01-01T09:24:29.172Z",
-      "tags": [
-        "开源工具"
       ]
     },
     {
@@ -742,7 +772,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Aditya Mehta",
-      "fetchedAt": "2027-01-01T09:24:27.156Z",
+      "fetchedAt": "2027-01-01T17:57:36.464Z",
       "tags": [
         "综合"
       ]
@@ -758,7 +788,7 @@
       "lang": "en",
       "category": "商业",
       "creator": "Rebecca Bellan",
-      "fetchedAt": "2027-01-01T09:24:27.156Z",
+      "fetchedAt": "2027-01-01T17:57:36.464Z",
       "tags": [
         "开源工具"
       ]
@@ -774,41 +804,9 @@
       "lang": "en",
       "category": "科技",
       "creator": "\n                    Dan Goodin\n                ",
-      "fetchedAt": "2027-01-01T09:24:28.401Z",
+      "fetchedAt": "2027-01-01T17:57:37.663Z",
       "tags": [
         "综合"
-      ]
-    },
-    {
-      "id": "bWl0LXRyOmh0dHBz",
-      "title": "This invisible light could make indoor air safer",
-      "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
-      "snippet": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in,",
-      "pubDate": "Mon, 28 Dec 2026 10:00:00 +0000",
-      "sourceName": "MIT Tech Review",
-      "sourceId": "mit-tr",
-      "lang": "en",
-      "category": "学术",
-      "creator": "Niba",
-      "fetchedAt": "2027-01-01T09:24:27.661Z",
-      "tags": [
-        "综合"
-      ]
-    },
-    {
-      "id": "bWl0LXRyOmh0dHBz",
-      "title": "What’s next in space for 2027",
-      "link": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
-      "snippet": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human",
-      "pubDate": "Mon, 28 Dec 2026 10:00:00 +0000",
-      "sourceName": "MIT Tech Review",
-      "sourceId": "mit-tr",
-      "lang": "en",
-      "category": "学术",
-      "creator": "Jenna Ahart",
-      "fetchedAt": "2027-01-01T09:24:27.661Z",
-      "tags": [
-        "AI应用"
       ]
     }
   ]
